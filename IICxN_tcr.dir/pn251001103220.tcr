@@ -1,0 +1,4 @@
+#Start recording tcl command: 10/1/2025 09:04:05
+#Project Location: F:/wu/LATTICE/IICxN; Project name: IICxN
+prj_project open "F:/wu/LATTICE/IICxN/IICxN.ldf"
+#Stop recording: 10/1/2025 10:32:20

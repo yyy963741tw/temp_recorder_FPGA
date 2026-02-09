@@ -1,0 +1,2 @@
+@W: FX474 |User-specified initial value defined for some sequential elements which can prevent optimum synthesis results from being achieved. 
+@W: MT529 :"f:\wu\lattice\iicxn\one_shot_rst_v2.v":59:0:59:5|Found inferred clock Top_V|osc_int_inferred_clock which controls 2783 sequential elements including SPI1.DOXP_rst.cnt[3:0]. This clock has no specified timing constraint which may prevent conversion of gated or generated clocks and may adversely impact design performance. 

@@ -1,0 +1,7 @@
+C:\lscc\diamond\3.12\synpbase\bin64\syn_nfilter.exe  -link  -top  Top_V  -multisrs  F:\wu\LATTICE\IICxN\impl1\synwork\IICxN_impl1_comp.srs  -osyn  F:\wu\LATTICE\IICxN\impl1\synwork\IICxN_impl1_mult.srs  -log  F:\wu\LATTICE\IICxN\impl1\synlog\IICxN_impl1_multi_srs_gen.srr 
+relcom:C:\lscc\diamond\3.12\synpbase\bin64\syn_nfilter.exe -link -top Top_V -multisrs ..\synwork\IICxN_impl1_comp.srs -osyn ..\synwork\IICxN_impl1_mult.srs -log ..\synlog\IICxN_impl1_multi_srs_gen.srr
+rc:0 success:1 runtime:0
+file:..\synwork\IICxN_impl1_comp.srs|io:i|time:1759225571|size:28027|exec:0|csum:469C364F86E637849003BC4BB9FA1235
+file:..\synwork\IICxN_impl1_mult.srs|io:o|time:1759225572|size:7422|exec:0|csum:
+file:..\synlog\IICxN_impl1_multi_srs_gen.srr|io:o|time:1759225572|size:1119|exec:0|csum:
+file:C:\lscc\diamond\3.12\synpbase\bin64\syn_nfilter.exe|io:i|time:1628558558|size:8899584|exec:1|csum:163057E8B8449A642661642A20A2247D

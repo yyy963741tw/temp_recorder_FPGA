@@ -1,0 +1,1 @@
+project -fileorder "F:/wu/LATTICE/IICxN/CY22150/i2c_master.vhd" 

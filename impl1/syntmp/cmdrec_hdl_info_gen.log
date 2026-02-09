@@ -1,0 +1,7 @@
+C:\lscc\diamond\3.12\synpbase\bin64\c_vhdl.exe  -osyn  F:\wu\LATTICE\IICxN\impl1\synwork\IICxN_impl1_hdl_.srs  -top  Top_V  -prodtype  synplify_pro  -dspmac -fixsmult -infer_seqShift -nram -sdff_counter -divnmod -nostructver  -encrypt  -pro  -dmgen  F:\wu\LATTICE\IICxN\impl1\dm  -lite -ui -fid2 -ram -sharing on -ll 2000 -autosm  -ignore_undefined_lib  -lib work F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd  -log  F:\wu\LATTICE\IICxN\impl1\syntax.log  -fileorder  F:\wu\LATTICE\IICxN\impl1\syntmp\hdlorder.tcl  -jobname  "hdl_info_gen" 
+relcom:C:\lscc\diamond\3.12\synpbase\bin64\c_vhdl.exe -osyn ..\synwork\IICxN_impl1_hdl_.srs -top Top_V -prodtype synplify_pro -dspmac -fixsmult -infer_seqShift -nram -sdff_counter -divnmod -nostructver -encrypt -pro -dmgen ..\dm -lite -ui -fid2 -ram -sharing on -ll 2000 -autosm -ignore_undefined_lib -lib work ..\..\CY22150\i2c_master.vhd -log ..\syntax.log -fileorder hdlorder.tcl -jobname "hdl_info_gen"
+rc:0 success:1 runtime:1
+file:..\synwork\IICxN_impl1_hdl_.srs|io:o|time:0|size:-1|exec:0|csum:
+file:..\..\CY22150\i2c_master.vhd|io:i|time:1526032387|size:14513|exec:0|csum:D6D4658C1F3693FA561DA57E92003822
+file:..\syntax.log|io:o|time:1759225567|size:1120|exec:0|csum:
+file:C:\lscc\diamond\3.12\synpbase\bin64\c_vhdl.exe|io:i|time:1628558442|size:6134272|exec:1|csum:65DA383A660EC57D303C52E0F81D8A7E

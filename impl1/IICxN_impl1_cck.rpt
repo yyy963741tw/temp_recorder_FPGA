@@ -1,0 +1,158 @@
+
+Copyright (C) 1994-2021 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: R-2021.03L-SP1
+Install: C:\lscc\diamond\3.12\synpbase
+OS: Windows 6.2
+
+Hostname: WOONDER-PC
+
+Implementation : impl1
+
+# Written on Tue Sep 30 17:46:16 2025
+
+##### DESIGN INFO #######################################################
+
+Top View:                "Top_V"
+Constraint File(s):      (none)
+
+
+
+
+##### SUMMARY ############################################################
+
+Found 0 issues in 0 out of 0 constraints
+
+
+##### DETAILS ############################################################
+
+
+
+Clock Relationships
+*******************
+
+Starting                         Ending                           |     rise to rise     |     fall to fall     |     rise to fall     |     fall to rise                     
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Top_V|osc_int_inferred_clock     Top_V|osc_int_inferred_clock     |     480.769          |     No paths         |     No paths         |     No paths                         
+=============================================================================================================================================================================
+ Note: 'No paths' indicates there are no paths in the design for that pair of clock edges.
+       'Diff grp' indicates that paths exist but the starting clock and ending clock are in different clock groups.
+
+
+Unconstrained Start/End Points
+******************************
+
+p:ALT[0]
+p:ALT[1]
+p:ALT[2]
+p:ALT[3]
+p:ALT[4]
+p:ALT[5]
+p:ALT[6]
+p:ALT[7]
+p:ALT[8]
+p:ALT[9]
+p:ALT[10]
+p:ALT[11]
+p:ALT[12]
+p:ALT[13]
+p:ALT[14]
+p:ALT[15]
+p:CS
+p:MISO
+p:MOSI
+p:SCLK
+p:SCL[0] (bidir end point)
+p:SCL[0] (bidir start point)
+p:SCL[1] (bidir end point)
+p:SCL[1] (bidir start point)
+p:SCL[2] (bidir end point)
+p:SCL[2] (bidir start point)
+p:SCL[3] (bidir end point)
+p:SCL[3] (bidir start point)
+p:SCL[4] (bidir end point)
+p:SCL[4] (bidir start point)
+p:SCL[5] (bidir end point)
+p:SCL[5] (bidir start point)
+p:SCL[6] (bidir end point)
+p:SCL[6] (bidir start point)
+p:SCL[7] (bidir end point)
+p:SCL[7] (bidir start point)
+p:SCL[8] (bidir end point)
+p:SCL[8] (bidir start point)
+p:SCL[9] (bidir end point)
+p:SCL[9] (bidir start point)
+p:SCL[10] (bidir end point)
+p:SCL[10] (bidir start point)
+p:SCL[11] (bidir end point)
+p:SCL[11] (bidir start point)
+p:SCL[12] (bidir end point)
+p:SCL[12] (bidir start point)
+p:SCL[13] (bidir end point)
+p:SCL[13] (bidir start point)
+p:SCL[14] (bidir end point)
+p:SCL[14] (bidir start point)
+p:SCL[15] (bidir end point)
+p:SCL[15] (bidir start point)
+p:SDA[0] (bidir end point)
+p:SDA[0] (bidir start point)
+p:SDA[1] (bidir end point)
+p:SDA[1] (bidir start point)
+p:SDA[2] (bidir end point)
+p:SDA[2] (bidir start point)
+p:SDA[3] (bidir end point)
+p:SDA[3] (bidir start point)
+p:SDA[4] (bidir end point)
+p:SDA[4] (bidir start point)
+p:SDA[5] (bidir end point)
+p:SDA[5] (bidir start point)
+p:SDA[6] (bidir end point)
+p:SDA[6] (bidir start point)
+p:SDA[7] (bidir end point)
+p:SDA[7] (bidir start point)
+p:SDA[8] (bidir end point)
+p:SDA[8] (bidir start point)
+p:SDA[9] (bidir end point)
+p:SDA[9] (bidir start point)
+p:SDA[10] (bidir end point)
+p:SDA[10] (bidir start point)
+p:SDA[11] (bidir end point)
+p:SDA[11] (bidir start point)
+p:SDA[12] (bidir end point)
+p:SDA[12] (bidir start point)
+p:SDA[13] (bidir end point)
+p:SDA[13] (bidir start point)
+p:SDA[14] (bidir end point)
+p:SDA[14] (bidir start point)
+p:SDA[15] (bidir end point)
+p:SDA[15] (bidir start point)
+p:rst
+
+
+Inapplicable constraints
+************************
+
+(none)
+
+
+Applicable constraints with issues
+**********************************
+
+(none)
+
+
+Constraints with matching wildcard expressions
+**********************************************
+
+(none)
+
+
+Library Report
+**************
+
+
+# End of Constraint Checker Report

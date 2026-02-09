@@ -1,0 +1,21 @@
+
+
+@S |Clock Optimization Summary
+
+
+
+#### START OF PREMAP CLOCK OPTIMIZATION REPORT #####[
+
+0 non-gated/non-generated clock tree(s) driving 0 clock pin(s) of sequential element(s)
+1 gated/generated clock tree(s) driving 2783 clock pin(s) of sequential element(s)
+0 instances converted, 2783 sequential instances remain driven by gated/generated clocks
+
+============================================================ Gated/Generated Clocks ============================================================
+Clock Tree ID     Driving Element     Drive Element Type     Unconverted Fanout     Sample Instance              Explanation                    
+------------------------------------------------------------------------------------------------------------------------------------------------
+@KP:ckid0_1       OSCH_INT.OSC        OSCH                   2783                   temp_data_for_spi[255:0]     Clock source is invalid for GCC
+================================================================================================================================================
+
+
+##### END OF CLOCK OPTIMIZATION REPORT ######
+

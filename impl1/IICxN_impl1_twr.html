@@ -1,0 +1,1271 @@
+<HTML>
+<HEAD><TITLE>Lattice TRACE Report</TITLE>
+<STYLE TYPE="text/css">
+<!--
+ body,pre{    font-family:'Courier New', monospace;    color: #000000;    font-size:88%;    background-color: #ffffff;}h1 {    font-weight: bold;    margin-top: 24px;    margin-bottom: 10px;    border-bottom: 3px solid #000;    font-size: 1em;}h2 {    font-weight: bold;    margin-top: 18px;    margin-bottom: 5px;    font-size: 0.90em;}h3 {    font-weight: bold;    margin-top: 12px;    margin-bottom: 5px;    font-size: 0.80em;}p {    font-size:78%;}P.Table {    margin-top: 4px;    margin-bottom: 4px;    margin-right: 4px;    margin-left: 4px;}table{    border-width: 1px 1px 1px 1px;    border-style: solid solid solid solid;    border-color: black black black black;    border-collapse: collapse;}th {    font-weight:bold;    padding: 4px;    border-width: 1px 1px 1px 1px;    border-style: solid solid solid solid;    border-color: black black black black;    vertical-align:top;    text-align:left;    font-size:78%;}td {    padding: 4px;    border-width: 1px 1px 1px 1px;    border-style: solid solid solid solid;    border-color: black black black black;    vertical-align:top;    font-size:78%;}a {    color:#013C9A;    text-decoration:none;}a:visited {    color:#013C9A;}a:hover, a:active {    text-decoration:underline;    color:#5BAFD4;}.pass{background-color: #00ff00;}.fail{background-color: #ff0000;}.comment{    font-size: 90%;    font-style: italic;}
+-->
+</STYLE>
+</HEAD>
+<PRE><A name="Par_Twr"></A><B><U><big>Place & Route TRACE Report</big></U></B>
+
+Loading design for application trce from file iicxn_impl1.ncd.
+Design name: Top_V
+NCD version: 3.3
+Vendor:      LATTICE
+Device:      LCMXO2-4000HC
+Package:     TQFP144
+Performance: 4
+Loading device for application trce from file 'xo2c4000.nph' in environment: C:/lscc/diamond/3.12/ispfpga.
+Package Status:                     Final          Version 1.44.
+Performance Hardware Data Status:   Final          Version 34.4.
+Setup and Hold Report
+
+--------------------------------------------------------------------------------
+<A name="Par_Twr_setup"></A><B><U><big>Lattice TRACE Report - Setup, Version Diamond (64-bit) 3.12.1.454</big></U></B>
+Tue Sep 30 17:47:30 2025
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2020 Lattice Semiconductor Corporation,  All rights reserved.
+
+<A name="ptwr_set_ri"></A><B><U><big>Report Information</big></U></B>
+------------------
+Command line:    trce -v 10 -gt -sethld -sp 4 -sphld m -o IICxN_impl1.twr -gui -msgset F:/wu/LATTICE/IICxN/promote.xml IICxN_impl1.ncd IICxN_impl1.prf 
+Design file:     iicxn_impl1.ncd
+Preference file: iicxn_impl1.prf
+Device,speed:    LCMXO2-4000HC,4
+Report level:    verbose report, limited to 10 items per preference
+--------------------------------------------------------------------------------
+
+<A name="ptwr_set_ps"></A><B><U><big>Preference Summary</big></U></B>
+
+<LI><A href='#par_twr_pref_0_0' Target='right'>FREQUENCY NET "osc_int" 2.080000 MHz (0 errors)</A></LI>            4096 items scored, 0 timing errors detected.
+Report:   44.500MHz is the maximum frequency for this preference.
+
+BLOCK ASYNCPATHS
+BLOCK RESETPATHS
+--------------------------------------------------------------------------------
+
+
+
+================================================================================
+<A name="par_twr_pref_0_0"></A>Preference: FREQUENCY NET "osc_int" 2.080000 MHz ;
+            4096 items scored, 0 timing errors detected.
+--------------------------------------------------------------------------------
+
+
+Passed: The following path meets requirements by 458.297ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              SPI1/temp_data_bit_count_pipe_2  (from osc_int +)
+   Destination:    FF         Data in        SPI1/data_out[2]  (to osc_int +)
+
+   Delay:              22.306ns  (22.0% logic, 78.0% route), 10 logic levels.
+
+ Constraint Details:
+
+     22.306ns physical path delay SPI1/SLICE_253 to SPI1/SLICE_236 meets
+    480.769ns delay constraint less
+      0.000ns skew and
+      0.166ns DIN_SET requirement (totaling 480.603ns) by 458.297ns
+
+ Physical Path Details:
+
+      Data path SPI1/SLICE_253 to SPI1/SLICE_236:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.452    R15C18C.CLK to     R15C18C.Q0 SPI1/SLICE_253 (from osc_int)
+ROUTE         3     1.011     R15C18C.Q0 to     R15C18C.B0 SPI1/temp_data_bit_countf[2]
+CTOF_DEL    ---     0.495     R15C18C.B0 to     R15C18C.F0 SPI1/SLICE_253
+ROUTE         2     0.973     R15C18C.F0 to     R15C17D.A1 SPI1/temp_data_bit_count[2]
+CTOF_DEL    ---     0.495     R15C17D.A1 to     R15C17D.F1 SPI1/SLICE_2173
+ROUTE         2     0.978     R15C17D.F1 to     R15C18B.A1 SPI1/data_out_ns108_1
+CTOF_DEL    ---     0.495     R15C18B.A1 to     R15C18B.F1 SLICE_1998
+ROUTE        15     2.935     R15C18B.F1 to      R7C17B.A0 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1164
+CTOF_DEL    ---     0.495      R7C17B.A0 to      R7C17B.F0 SLICE_2099
+ROUTE         1     3.112      R7C17B.F0 to     R12C19C.B1 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1530
+CTOF_DEL    ---     0.495     R12C19C.B1 to     R12C19C.F1 SLICE_2092
+ROUTE        31     4.875     R12C19C.F1 to     R12C20C.B1 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1576
+CTOF_DEL    ---     0.495     R12C20C.B1 to     R12C20C.F1 SLICE_2052
+ROUTE         1     0.967     R12C20C.F1 to     R12C20C.A0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_4[2]
+CTOF_DEL    ---     0.495     R12C20C.A0 to     R12C20C.F0 SLICE_2052
+ROUTE         1     1.079     R12C20C.F0 to     R14C20C.C0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_9[2]
+CTOF_DEL    ---     0.495     R14C20C.C0 to     R14C20C.F0 SLICE_2005
+ROUTE         1     1.469     R14C20C.F0 to     R14C17A.D0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_11[2]
+CTOF_DEL    ---     0.495     R14C17A.D0 to     R14C17A.F0 SPI1/SLICE_236
+ROUTE         1     0.000     R14C17A.F0 to    R14C17A.DI0 SPI1/data_out_ns_0_iv_i[2] (to osc_int)
+                  --------
+                   22.306   (22.0% logic, 78.0% route), 10 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path OSCH_INT to SPI1/SLICE_253:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     4.084        OSC.OSC to    R15C18C.CLK osc_int
+                  --------
+                    4.084   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path OSCH_INT to SPI1/SLICE_236:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     4.084        OSC.OSC to    R14C17A.CLK osc_int
+                  --------
+                    4.084   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 458.317ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              SPI1/temp_data_bit_count_pipe  (from osc_int +)
+   Destination:    FF         Data in        SPI1/data_out[2]  (to osc_int +)
+
+   Delay:              22.286ns  (22.0% logic, 78.0% route), 10 logic levels.
+
+ Constraint Details:
+
+     22.286ns physical path delay SPI1/SLICE_252 to SPI1/SLICE_236 meets
+    480.769ns delay constraint less
+      0.000ns skew and
+      0.166ns DIN_SET requirement (totaling 480.603ns) by 458.317ns
+
+ Physical Path Details:
+
+      Data path SPI1/SLICE_252 to SPI1/SLICE_236:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.452    R16C18A.CLK to     R16C18A.Q0 SPI1/SLICE_252 (from osc_int)
+ROUTE         5     0.991     R16C18A.Q0 to     R15C18C.A0 SPI1/temp_data_bit_countf[0]
+CTOF_DEL    ---     0.495     R15C18C.A0 to     R15C18C.F0 SPI1/SLICE_253
+ROUTE         2     0.973     R15C18C.F0 to     R15C17D.A1 SPI1/temp_data_bit_count[2]
+CTOF_DEL    ---     0.495     R15C17D.A1 to     R15C17D.F1 SPI1/SLICE_2173
+ROUTE         2     0.978     R15C17D.F1 to     R15C18B.A1 SPI1/data_out_ns108_1
+CTOF_DEL    ---     0.495     R15C18B.A1 to     R15C18B.F1 SLICE_1998
+ROUTE        15     2.935     R15C18B.F1 to      R7C17B.A0 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1164
+CTOF_DEL    ---     0.495      R7C17B.A0 to      R7C17B.F0 SLICE_2099
+ROUTE         1     3.112      R7C17B.F0 to     R12C19C.B1 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1530
+CTOF_DEL    ---     0.495     R12C19C.B1 to     R12C19C.F1 SLICE_2092
+ROUTE        31     4.875     R12C19C.F1 to     R12C20C.B1 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1576
+CTOF_DEL    ---     0.495     R12C20C.B1 to     R12C20C.F1 SLICE_2052
+ROUTE         1     0.967     R12C20C.F1 to     R12C20C.A0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_4[2]
+CTOF_DEL    ---     0.495     R12C20C.A0 to     R12C20C.F0 SLICE_2052
+ROUTE         1     1.079     R12C20C.F0 to     R14C20C.C0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_9[2]
+CTOF_DEL    ---     0.495     R14C20C.C0 to     R14C20C.F0 SLICE_2005
+ROUTE         1     1.469     R14C20C.F0 to     R14C17A.D0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_11[2]
+CTOF_DEL    ---     0.495     R14C17A.D0 to     R14C17A.F0 SPI1/SLICE_236
+ROUTE         1     0.000     R14C17A.F0 to    R14C17A.DI0 SPI1/data_out_ns_0_iv_i[2] (to osc_int)
+                  --------
+                   22.286   (22.0% logic, 78.0% route), 10 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path OSCH_INT to SPI1/SLICE_252:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     4.084        OSC.OSC to    R16C18A.CLK osc_int
+                  --------
+                    4.084   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path OSCH_INT to SPI1/SLICE_236:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     4.084        OSC.OSC to    R14C17A.CLK osc_int
+                  --------
+                    4.084   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 458.405ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              SPI1/data_in[31]  (from osc_int +)
+   Destination:    FF         Data in        SPI1/data_out[14]  (to osc_int +)
+
+   Delay:              22.198ns  (26.6% logic, 73.4% route), 12 logic levels.
+
+ Constraint Details:
+
+     22.198ns physical path delay SLICE_1775 to SPI1/SLICE_242 meets
+    480.769ns delay constraint less
+      0.000ns skew and
+      0.166ns DIN_SET requirement (totaling 480.603ns) by 458.405ns
+
+ Physical Path Details:
+
+      Data path SLICE_1775 to SPI1/SLICE_242:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.452     R8C15A.CLK to      R8C15A.Q0 SLICE_1775 (from osc_int)
+ROUTE         1     1.420      R8C15A.Q0 to      R8C13B.B0 SPI1/data_in[31]
+CTOF_DEL    ---     0.495      R8C13B.B0 to      R8C13B.F0 SLICE_1536
+ROUTE         1     1.023      R8C13B.F0 to      R8C11B.B0 SPI1/I2C_ADDR_REGS[10].addr_inst/DataOut_ns_1_sqmuxa_i_0_0_a2_4_3
+CTOF_DEL    ---     0.495      R8C11B.B0 to      R8C11B.F0 SPI1/SLICE_1989
+ROUTE         5     0.445      R8C11B.F0 to      R8C11B.C1 SPI1/N_1538
+CTOF_DEL    ---     0.495      R8C11B.C1 to      R8C11B.F1 SPI1/SLICE_1989
+ROUTE         3     1.295      R8C11B.F1 to      R8C16B.C1 SPI1/N_1549
+CTOF_DEL    ---     0.495      R8C16B.C1 to      R8C16B.F1 SLICE_2098
+ROUTE         4     1.573      R8C16B.F1 to     R14C17D.B1 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1555
+CTOF_DEL    ---     0.495     R14C17D.B1 to     R14C17D.F1 SPI1/I2C_ADDR_REGS[12].addr_inst/SLICE_1755
+ROUTE        16     1.388     R14C17D.F1 to     R14C20A.B0 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1557
+CTOF_DEL    ---     0.495     R14C20A.B0 to     R14C20A.F0 SLICE_1999
+ROUTE         8     3.599     R14C20A.F0 to      R7C21C.B0 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1609
+CTOF_DEL    ---     0.495      R7C21C.B0 to      R7C21C.F0 SLICE_2282
+ROUTE         1     1.712      R7C21C.F0 to     R12C19B.D0 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1300
+CTOF_DEL    ---     0.495     R12C19B.D0 to     R12C19B.F0 SLICE_2093
+ROUTE         1     1.336     R12C19B.F0 to     R12C22C.B0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_1[14]
+CTOF_DEL    ---     0.495     R12C22C.B0 to     R12C22C.F0 SLICE_2054
+ROUTE         1     0.436     R12C22C.F0 to     R12C23A.C0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_9[14]
+CTOF_DEL    ---     0.495     R12C23A.C0 to     R12C23A.F0 SLICE_2030
+ROUTE         1     2.074     R12C23A.F0 to     R10C16B.B0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_10[14]
+CTOF_DEL    ---     0.495     R10C16B.B0 to     R10C16B.F0 SPI1/SLICE_242
+ROUTE         1     0.000     R10C16B.F0 to    R10C16B.DI0 SPI1/data_out_ns[14] (to osc_int)
+                  --------
+                   22.198   (26.6% logic, 73.4% route), 12 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path OSCH_INT to SLICE_1775:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     4.084        OSC.OSC to     R8C15A.CLK osc_int
+                  --------
+                    4.084   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path OSCH_INT to SPI1/SLICE_242:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     4.084        OSC.OSC to    R10C16B.CLK osc_int
+                  --------
+                    4.084   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 458.529ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              SPI1/temp_data_bit_count_pipe_5  (from osc_int +)
+   Destination:    FF         Data in        SPI1/data_out[2]  (to osc_int +)
+
+   Delay:              22.074ns  (22.2% logic, 77.8% route), 10 logic levels.
+
+ Constraint Details:
+
+     22.074ns physical path delay SPI1/SLICE_251 to SPI1/SLICE_236 meets
+    480.769ns delay constraint less
+      0.000ns skew and
+      0.166ns DIN_SET requirement (totaling 480.603ns) by 458.529ns
+
+ Physical Path Details:
+
+      Data path SPI1/SLICE_251 to SPI1/SLICE_236:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.452    R15C17A.CLK to     R15C17A.Q0 SPI1/SLICE_251 (from osc_int)
+ROUTE         5     0.779     R15C17A.Q0 to     R15C18C.C0 SPI1/temp_data_bit_count_pipe_5
+CTOF_DEL    ---     0.495     R15C18C.C0 to     R15C18C.F0 SPI1/SLICE_253
+ROUTE         2     0.973     R15C18C.F0 to     R15C17D.A1 SPI1/temp_data_bit_count[2]
+CTOF_DEL    ---     0.495     R15C17D.A1 to     R15C17D.F1 SPI1/SLICE_2173
+ROUTE         2     0.978     R15C17D.F1 to     R15C18B.A1 SPI1/data_out_ns108_1
+CTOF_DEL    ---     0.495     R15C18B.A1 to     R15C18B.F1 SLICE_1998
+ROUTE        15     2.935     R15C18B.F1 to      R7C17B.A0 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1164
+CTOF_DEL    ---     0.495      R7C17B.A0 to      R7C17B.F0 SLICE_2099
+ROUTE         1     3.112      R7C17B.F0 to     R12C19C.B1 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1530
+CTOF_DEL    ---     0.495     R12C19C.B1 to     R12C19C.F1 SLICE_2092
+ROUTE        31     4.875     R12C19C.F1 to     R12C20C.B1 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1576
+CTOF_DEL    ---     0.495     R12C20C.B1 to     R12C20C.F1 SLICE_2052
+ROUTE         1     0.967     R12C20C.F1 to     R12C20C.A0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_4[2]
+CTOF_DEL    ---     0.495     R12C20C.A0 to     R12C20C.F0 SLICE_2052
+ROUTE         1     1.079     R12C20C.F0 to     R14C20C.C0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_9[2]
+CTOF_DEL    ---     0.495     R14C20C.C0 to     R14C20C.F0 SLICE_2005
+ROUTE         1     1.469     R14C20C.F0 to     R14C17A.D0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_11[2]
+CTOF_DEL    ---     0.495     R14C17A.D0 to     R14C17A.F0 SPI1/SLICE_236
+ROUTE         1     0.000     R14C17A.F0 to    R14C17A.DI0 SPI1/data_out_ns_0_iv_i[2] (to osc_int)
+                  --------
+                   22.074   (22.2% logic, 77.8% route), 10 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path OSCH_INT to SPI1/SLICE_251:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     4.084        OSC.OSC to    R15C17A.CLK osc_int
+                  --------
+                    4.084   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path OSCH_INT to SPI1/SLICE_236:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     4.084        OSC.OSC to    R14C17A.CLK osc_int
+                  --------
+                    4.084   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 458.548ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              SPI1/temp_data_bit_count_pipe_1  (from osc_int +)
+   Destination:    FF         Data in        SPI1/data_out[2]  (to osc_int +)
+
+   Delay:              22.055ns  (22.2% logic, 77.8% route), 10 logic levels.
+
+ Constraint Details:
+
+     22.055ns physical path delay SPI1/SLICE_252 to SPI1/SLICE_236 meets
+    480.769ns delay constraint less
+      0.000ns skew and
+      0.166ns DIN_SET requirement (totaling 480.603ns) by 458.548ns
+
+ Physical Path Details:
+
+      Data path SPI1/SLICE_252 to SPI1/SLICE_236:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.452    R16C18A.CLK to     R16C18A.Q1 SPI1/SLICE_252 (from osc_int)
+ROUTE         4     1.364     R16C18A.Q1 to     R15C17D.B0 SPI1/temp_data_bit_countf[1]
+CTOF_DEL    ---     0.495     R15C17D.B0 to     R15C17D.F0 SPI1/SLICE_2173
+ROUTE         2     0.637     R15C17D.F0 to     R15C18D.D0 SPI1/un1_temp_data_bit_count_c2
+CTOF_DEL    ---     0.495     R15C18D.D0 to     R15C18D.F0 SPI1/SLICE_254
+ROUTE         3     0.710     R15C18D.F0 to     R15C18B.B1 SPI1/temp_data_bit_count[4]
+CTOF_DEL    ---     0.495     R15C18B.B1 to     R15C18B.F1 SLICE_1998
+ROUTE        15     2.935     R15C18B.F1 to      R7C17B.A0 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1164
+CTOF_DEL    ---     0.495      R7C17B.A0 to      R7C17B.F0 SLICE_2099
+ROUTE         1     3.112      R7C17B.F0 to     R12C19C.B1 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1530
+CTOF_DEL    ---     0.495     R12C19C.B1 to     R12C19C.F1 SLICE_2092
+ROUTE        31     4.875     R12C19C.F1 to     R12C20C.B1 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1576
+CTOF_DEL    ---     0.495     R12C20C.B1 to     R12C20C.F1 SLICE_2052
+ROUTE         1     0.967     R12C20C.F1 to     R12C20C.A0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_4[2]
+CTOF_DEL    ---     0.495     R12C20C.A0 to     R12C20C.F0 SLICE_2052
+ROUTE         1     1.079     R12C20C.F0 to     R14C20C.C0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_9[2]
+CTOF_DEL    ---     0.495     R14C20C.C0 to     R14C20C.F0 SLICE_2005
+ROUTE         1     1.469     R14C20C.F0 to     R14C17A.D0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_11[2]
+CTOF_DEL    ---     0.495     R14C17A.D0 to     R14C17A.F0 SPI1/SLICE_236
+ROUTE         1     0.000     R14C17A.F0 to    R14C17A.DI0 SPI1/data_out_ns_0_iv_i[2] (to osc_int)
+                  --------
+                   22.055   (22.2% logic, 77.8% route), 10 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path OSCH_INT to SPI1/SLICE_252:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     4.084        OSC.OSC to    R16C18A.CLK osc_int
+                  --------
+                    4.084   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path OSCH_INT to SPI1/SLICE_236:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     4.084        OSC.OSC to    R14C17A.CLK osc_int
+                  --------
+                    4.084   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 458.548ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              SPI1/temp_data_bit_count_pipe_1  (from osc_int +)
+   Destination:    FF         Data in        SPI1/data_out[2]  (to osc_int +)
+
+   Delay:              22.055ns  (22.2% logic, 77.8% route), 10 logic levels.
+
+ Constraint Details:
+
+     22.055ns physical path delay SPI1/SLICE_252 to SPI1/SLICE_236 meets
+    480.769ns delay constraint less
+      0.000ns skew and
+      0.166ns DIN_SET requirement (totaling 480.603ns) by 458.548ns
+
+ Physical Path Details:
+
+      Data path SPI1/SLICE_252 to SPI1/SLICE_236:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.452    R16C18A.CLK to     R16C18A.Q1 SPI1/SLICE_252 (from osc_int)
+ROUTE         4     1.364     R16C18A.Q1 to     R15C17D.B0 SPI1/temp_data_bit_countf[1]
+CTOF_DEL    ---     0.495     R15C17D.B0 to     R15C17D.F0 SPI1/SLICE_2173
+ROUTE         2     1.015     R15C17D.F0 to     R15C18C.B1 SPI1/un1_temp_data_bit_count_c2
+CTOF_DEL    ---     0.495     R15C18C.B1 to     R15C18C.F1 SPI1/SLICE_253
+ROUTE         3     0.332     R15C18C.F1 to     R15C18B.D1 SPI1/temp_data_bit_count[3]
+CTOF_DEL    ---     0.495     R15C18B.D1 to     R15C18B.F1 SLICE_1998
+ROUTE        15     2.935     R15C18B.F1 to      R7C17B.A0 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1164
+CTOF_DEL    ---     0.495      R7C17B.A0 to      R7C17B.F0 SLICE_2099
+ROUTE         1     3.112      R7C17B.F0 to     R12C19C.B1 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1530
+CTOF_DEL    ---     0.495     R12C19C.B1 to     R12C19C.F1 SLICE_2092
+ROUTE        31     4.875     R12C19C.F1 to     R12C20C.B1 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1576
+CTOF_DEL    ---     0.495     R12C20C.B1 to     R12C20C.F1 SLICE_2052
+ROUTE         1     0.967     R12C20C.F1 to     R12C20C.A0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_4[2]
+CTOF_DEL    ---     0.495     R12C20C.A0 to     R12C20C.F0 SLICE_2052
+ROUTE         1     1.079     R12C20C.F0 to     R14C20C.C0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_9[2]
+CTOF_DEL    ---     0.495     R14C20C.C0 to     R14C20C.F0 SLICE_2005
+ROUTE         1     1.469     R14C20C.F0 to     R14C17A.D0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_11[2]
+CTOF_DEL    ---     0.495     R14C17A.D0 to     R14C17A.F0 SPI1/SLICE_236
+ROUTE         1     0.000     R14C17A.F0 to    R14C17A.DI0 SPI1/data_out_ns_0_iv_i[2] (to osc_int)
+                  --------
+                   22.055   (22.2% logic, 77.8% route), 10 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path OSCH_INT to SPI1/SLICE_252:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     4.084        OSC.OSC to    R16C18A.CLK osc_int
+                  --------
+                    4.084   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path OSCH_INT to SPI1/SLICE_236:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     4.084        OSC.OSC to    R14C17A.CLK osc_int
+                  --------
+                    4.084   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 458.621ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              SPI1/temp_data_bit_count_pipe_2  (from osc_int +)
+   Destination:    FF         Data in        SPI1/data_out[9]  (to osc_int +)
+
+   Delay:              21.982ns  (24.6% logic, 75.4% route), 11 logic levels.
+
+ Constraint Details:
+
+     21.982ns physical path delay SPI1/SLICE_253 to SPI1/SLICE_239 meets
+    480.769ns delay constraint less
+      0.000ns skew and
+      0.166ns DIN_SET requirement (totaling 480.603ns) by 458.621ns
+
+ Physical Path Details:
+
+      Data path SPI1/SLICE_253 to SPI1/SLICE_239:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.452    R15C18C.CLK to     R15C18C.Q0 SPI1/SLICE_253 (from osc_int)
+ROUTE         3     1.011     R15C18C.Q0 to     R15C18C.B0 SPI1/temp_data_bit_countf[2]
+CTOF_DEL    ---     0.495     R15C18C.B0 to     R15C18C.F0 SPI1/SLICE_253
+ROUTE         2     0.973     R15C18C.F0 to     R15C17D.A1 SPI1/temp_data_bit_count[2]
+CTOF_DEL    ---     0.495     R15C17D.A1 to     R15C17D.F1 SPI1/SLICE_2173
+ROUTE         2     0.978     R15C17D.F1 to     R15C18B.A1 SPI1/data_out_ns108_1
+CTOF_DEL    ---     0.495     R15C18B.A1 to     R15C18B.F1 SLICE_1998
+ROUTE        15     2.935     R15C18B.F1 to      R7C17B.A0 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1164
+CTOF_DEL    ---     0.495      R7C17B.A0 to      R7C17B.F0 SLICE_2099
+ROUTE         1     3.112      R7C17B.F0 to     R12C19C.B1 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1530
+CTOF_DEL    ---     0.495     R12C19C.B1 to     R12C19C.F1 SLICE_2092
+ROUTE        31     2.135     R12C19C.F1 to      R9C21C.D1 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1576
+CTOF_DEL    ---     0.495      R9C21C.D1 to      R9C21C.F1 SLICE_2265
+ROUTE         1     1.363      R9C21C.F1 to     R12C21A.A0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_4[9]
+CTOF_DEL    ---     0.495     R12C21A.A0 to     R12C21A.F0 SLICE_2084
+ROUTE         1     1.336     R12C21A.F0 to     R13C22B.B1 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_7[9]
+CTOF_DEL    ---     0.495     R13C22B.B1 to     R13C22B.F1 SLICE_2015
+ROUTE         1     0.436     R13C22B.F1 to     R13C22B.C0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_9[9]
+CTOF_DEL    ---     0.495     R13C22B.C0 to     R13C22B.F0 SLICE_2015
+ROUTE         1     2.301     R13C22B.F0 to     R10C18A.C1 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_11[9]
+CTOF_DEL    ---     0.495     R10C18A.C1 to     R10C18A.F1 SPI1/SLICE_239
+ROUTE         1     0.000     R10C18A.F1 to    R10C18A.DI1 SPI1/data_out_ns[9] (to osc_int)
+                  --------
+                   21.982   (24.6% logic, 75.4% route), 11 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path OSCH_INT to SPI1/SLICE_253:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     4.084        OSC.OSC to    R15C18C.CLK osc_int
+                  --------
+                    4.084   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path OSCH_INT to SPI1/SLICE_239:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     4.084        OSC.OSC to    R10C18A.CLK osc_int
+                  --------
+                    4.084   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 458.641ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              SPI1/temp_data_bit_count_pipe  (from osc_int +)
+   Destination:    FF         Data in        SPI1/data_out[9]  (to osc_int +)
+
+   Delay:              21.962ns  (24.6% logic, 75.4% route), 11 logic levels.
+
+ Constraint Details:
+
+     21.962ns physical path delay SPI1/SLICE_252 to SPI1/SLICE_239 meets
+    480.769ns delay constraint less
+      0.000ns skew and
+      0.166ns DIN_SET requirement (totaling 480.603ns) by 458.641ns
+
+ Physical Path Details:
+
+      Data path SPI1/SLICE_252 to SPI1/SLICE_239:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.452    R16C18A.CLK to     R16C18A.Q0 SPI1/SLICE_252 (from osc_int)
+ROUTE         5     0.991     R16C18A.Q0 to     R15C18C.A0 SPI1/temp_data_bit_countf[0]
+CTOF_DEL    ---     0.495     R15C18C.A0 to     R15C18C.F0 SPI1/SLICE_253
+ROUTE         2     0.973     R15C18C.F0 to     R15C17D.A1 SPI1/temp_data_bit_count[2]
+CTOF_DEL    ---     0.495     R15C17D.A1 to     R15C17D.F1 SPI1/SLICE_2173
+ROUTE         2     0.978     R15C17D.F1 to     R15C18B.A1 SPI1/data_out_ns108_1
+CTOF_DEL    ---     0.495     R15C18B.A1 to     R15C18B.F1 SLICE_1998
+ROUTE        15     2.935     R15C18B.F1 to      R7C17B.A0 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1164
+CTOF_DEL    ---     0.495      R7C17B.A0 to      R7C17B.F0 SLICE_2099
+ROUTE         1     3.112      R7C17B.F0 to     R12C19C.B1 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1530
+CTOF_DEL    ---     0.495     R12C19C.B1 to     R12C19C.F1 SLICE_2092
+ROUTE        31     2.135     R12C19C.F1 to      R9C21C.D1 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1576
+CTOF_DEL    ---     0.495      R9C21C.D1 to      R9C21C.F1 SLICE_2265
+ROUTE         1     1.363      R9C21C.F1 to     R12C21A.A0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_4[9]
+CTOF_DEL    ---     0.495     R12C21A.A0 to     R12C21A.F0 SLICE_2084
+ROUTE         1     1.336     R12C21A.F0 to     R13C22B.B1 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_7[9]
+CTOF_DEL    ---     0.495     R13C22B.B1 to     R13C22B.F1 SLICE_2015
+ROUTE         1     0.436     R13C22B.F1 to     R13C22B.C0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_9[9]
+CTOF_DEL    ---     0.495     R13C22B.C0 to     R13C22B.F0 SLICE_2015
+ROUTE         1     2.301     R13C22B.F0 to     R10C18A.C1 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_11[9]
+CTOF_DEL    ---     0.495     R10C18A.C1 to     R10C18A.F1 SPI1/SLICE_239
+ROUTE         1     0.000     R10C18A.F1 to    R10C18A.DI1 SPI1/data_out_ns[9] (to osc_int)
+                  --------
+                   21.962   (24.6% logic, 75.4% route), 11 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path OSCH_INT to SPI1/SLICE_252:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     4.084        OSC.OSC to    R16C18A.CLK osc_int
+                  --------
+                    4.084   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path OSCH_INT to SPI1/SLICE_239:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     4.084        OSC.OSC to    R10C18A.CLK osc_int
+                  --------
+                    4.084   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 458.664ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              SPI1/temp_data_bit_count_pipe_1  (from osc_int +)
+   Destination:    FF         Data in        SPI1/data_out[2]  (to osc_int +)
+
+   Delay:              21.939ns  (22.4% logic, 77.6% route), 10 logic levels.
+
+ Constraint Details:
+
+     21.939ns physical path delay SPI1/SLICE_252 to SPI1/SLICE_236 meets
+    480.769ns delay constraint less
+      0.000ns skew and
+      0.166ns DIN_SET requirement (totaling 480.603ns) by 458.664ns
+
+ Physical Path Details:
+
+      Data path SPI1/SLICE_252 to SPI1/SLICE_236:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.452    R16C18A.CLK to     R16C18A.Q1 SPI1/SLICE_252 (from osc_int)
+ROUTE         4     0.644     R16C18A.Q1 to     R15C18C.D0 SPI1/temp_data_bit_countf[1]
+CTOF_DEL    ---     0.495     R15C18C.D0 to     R15C18C.F0 SPI1/SLICE_253
+ROUTE         2     0.973     R15C18C.F0 to     R15C17D.A1 SPI1/temp_data_bit_count[2]
+CTOF_DEL    ---     0.495     R15C17D.A1 to     R15C17D.F1 SPI1/SLICE_2173
+ROUTE         2     0.978     R15C17D.F1 to     R15C18B.A1 SPI1/data_out_ns108_1
+CTOF_DEL    ---     0.495     R15C18B.A1 to     R15C18B.F1 SLICE_1998
+ROUTE        15     2.935     R15C18B.F1 to      R7C17B.A0 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1164
+CTOF_DEL    ---     0.495      R7C17B.A0 to      R7C17B.F0 SLICE_2099
+ROUTE         1     3.112      R7C17B.F0 to     R12C19C.B1 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1530
+CTOF_DEL    ---     0.495     R12C19C.B1 to     R12C19C.F1 SLICE_2092
+ROUTE        31     4.875     R12C19C.F1 to     R12C20C.B1 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1576
+CTOF_DEL    ---     0.495     R12C20C.B1 to     R12C20C.F1 SLICE_2052
+ROUTE         1     0.967     R12C20C.F1 to     R12C20C.A0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_4[2]
+CTOF_DEL    ---     0.495     R12C20C.A0 to     R12C20C.F0 SLICE_2052
+ROUTE         1     1.079     R12C20C.F0 to     R14C20C.C0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_9[2]
+CTOF_DEL    ---     0.495     R14C20C.C0 to     R14C20C.F0 SLICE_2005
+ROUTE         1     1.469     R14C20C.F0 to     R14C17A.D0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_11[2]
+CTOF_DEL    ---     0.495     R14C17A.D0 to     R14C17A.F0 SPI1/SLICE_236
+ROUTE         1     0.000     R14C17A.F0 to    R14C17A.DI0 SPI1/data_out_ns_0_iv_i[2] (to osc_int)
+                  --------
+                   21.939   (22.4% logic, 77.6% route), 10 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path OSCH_INT to SPI1/SLICE_252:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     4.084        OSC.OSC to    R16C18A.CLK osc_int
+                  --------
+                    4.084   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path OSCH_INT to SPI1/SLICE_236:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     4.084        OSC.OSC to    R14C17A.CLK osc_int
+                  --------
+                    4.084   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 458.848ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              SPI1/temp_data_bit_count_pipe_2  (from osc_int +)
+   Destination:    FF         Data in        SPI1/data_out[8]  (to osc_int +)
+
+   Delay:              21.755ns  (22.6% logic, 77.4% route), 10 logic levels.
+
+ Constraint Details:
+
+     21.755ns physical path delay SPI1/SLICE_253 to SPI1/SLICE_239 meets
+    480.769ns delay constraint less
+      0.000ns skew and
+      0.166ns DIN_SET requirement (totaling 480.603ns) by 458.848ns
+
+ Physical Path Details:
+
+      Data path SPI1/SLICE_253 to SPI1/SLICE_239:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.452    R15C18C.CLK to     R15C18C.Q0 SPI1/SLICE_253 (from osc_int)
+ROUTE         3     1.011     R15C18C.Q0 to     R15C18C.B0 SPI1/temp_data_bit_countf[2]
+CTOF_DEL    ---     0.495     R15C18C.B0 to     R15C18C.F0 SPI1/SLICE_253
+ROUTE         2     0.973     R15C18C.F0 to     R15C17D.A1 SPI1/temp_data_bit_count[2]
+CTOF_DEL    ---     0.495     R15C17D.A1 to     R15C17D.F1 SPI1/SLICE_2173
+ROUTE         2     0.978     R15C17D.F1 to     R15C18B.A1 SPI1/data_out_ns108_1
+CTOF_DEL    ---     0.495     R15C18B.A1 to     R15C18B.F1 SLICE_1998
+ROUTE        15     2.935     R15C18B.F1 to      R7C17B.A0 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1164
+CTOF_DEL    ---     0.495      R7C17B.A0 to      R7C17B.F0 SLICE_2099
+ROUTE         1     3.112      R7C17B.F0 to     R12C19C.B1 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1530
+CTOF_DEL    ---     0.495     R12C19C.B1 to     R12C19C.F1 SLICE_2092
+ROUTE        31     2.513     R12C19C.F1 to      R8C21A.B1 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1576
+CTOF_DEL    ---     0.495      R8C21A.B1 to      R8C21A.F1 SLICE_2260
+ROUTE         1     3.818      R8C21A.F1 to      R9C16B.B1 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_1_iv_0_4[8]
+CTOF_DEL    ---     0.495      R9C16B.B1 to      R9C16B.F1 SLICE_2017
+ROUTE         1     0.436      R9C16B.F1 to      R9C16B.C0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_1_iv_0_9[8]
+CTOF_DEL    ---     0.495      R9C16B.C0 to      R9C16B.F0 SLICE_2017
+ROUTE         1     1.072      R9C16B.F0 to     R10C18A.D0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_1_iv_0_12[8]
+CTOF_DEL    ---     0.495     R10C18A.D0 to     R10C18A.F0 SPI1/SLICE_239
+ROUTE         1     0.000     R10C18A.F0 to    R10C18A.DI0 SPI1/data_out_ns_1_iv_i[8] (to osc_int)
+                  --------
+                   21.755   (22.6% logic, 77.4% route), 10 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path OSCH_INT to SPI1/SLICE_253:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     4.084        OSC.OSC to    R15C18C.CLK osc_int
+                  --------
+                    4.084   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path OSCH_INT to SPI1/SLICE_239:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     4.084        OSC.OSC to    R10C18A.CLK osc_int
+                  --------
+                    4.084   (0.0% logic, 100.0% route), 0 logic levels.
+
+Report:   44.500MHz is the maximum frequency for this preference.
+
+<A name="ptwr_set_rs"></A><B><U><big>Report Summary</big></U></B>
+--------------
+----------------------------------------------------------------------------
+Preference                              |   Constraint|       Actual|Levels
+----------------------------------------------------------------------------
+                                        |             |             |
+FREQUENCY NET "osc_int" 2.080000 MHz ;  |    2.080 MHz|   44.500 MHz|  10  
+                                        |             |             |
+----------------------------------------------------------------------------
+
+
+All preferences were met.
+
+
+<A name="ptwr_set_clkda"></A><B><U><big>Clock Domains Analysis</big></U></B>
+------------------------
+
+Found 1 clocks:
+
+Clock Domain: osc_int   Source: OSCH_INT.OSC   Loads: 1444
+   Covered under: FREQUENCY NET "osc_int" 2.080000 MHz ;
+
+
+<A name="ptwr_set_ts"></A><B><U><big>Timing summary (Setup):</big></U></B>
+---------------
+
+Timing errors: 0  Score: 0
+Cumulative negative slack: 0
+
+Constraints cover 58740 paths, 1 nets, and 15253 connections (97.91% coverage)
+
+--------------------------------------------------------------------------------
+<A name="Par_Twr_hold"></A><B><U><big>Lattice TRACE Report - Hold, Version Diamond (64-bit) 3.12.1.454</big></U></B>
+Tue Sep 30 17:47:30 2025
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2020 Lattice Semiconductor Corporation,  All rights reserved.
+
+<A name="ptwr_hold_ri"></A><B><U><big>Report Information</big></U></B>
+------------------
+Command line:    trce -v 10 -gt -sethld -sp 4 -sphld m -o IICxN_impl1.twr -gui -msgset F:/wu/LATTICE/IICxN/promote.xml IICxN_impl1.ncd IICxN_impl1.prf 
+Design file:     iicxn_impl1.ncd
+Preference file: iicxn_impl1.prf
+Device,speed:    LCMXO2-4000HC,m
+Report level:    verbose report, limited to 10 items per preference
+--------------------------------------------------------------------------------
+
+<A name="ptwr_hold_ps"></A><B><U><big>Preference Summary</big></U></B>
+
+<LI><A href='#par_twr_pref_1_0' Target='right'>FREQUENCY NET "osc_int" 2.080000 MHz (0 errors)</A></LI>            4096 items scored, 0 timing errors detected.
+
+BLOCK ASYNCPATHS
+BLOCK RESETPATHS
+--------------------------------------------------------------------------------
+
+
+
+================================================================================
+<A name="par_twr_pref_1_0"></A>Preference: FREQUENCY NET "osc_int" 2.080000 MHz ;
+            4096 items scored, 0 timing errors detected.
+--------------------------------------------------------------------------------
+
+
+Passed: The following path meets requirements by 0.304ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              i2c_gen[12].i2c_inst/temp_data[14]  (from osc_int +)
+   Destination:    FF         Data in        temp_data_for_spi[206]  (to osc_int +)
+
+   Delay:               0.285ns  (46.7% logic, 53.3% route), 1 logic levels.
+
+ Constraint Details:
+
+      0.285ns physical path delay SLICE_1539 to SLICE_2085 meets
+     -0.019ns M_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling -0.019ns) by 0.304ns
+
+ Physical Path Details:
+
+      Data path SLICE_1539 to SLICE_2085:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.133     R6C17C.CLK to      R6C17C.Q0 SLICE_1539 (from osc_int)
+ROUTE         1     0.152      R6C17C.Q0 to      R6C17D.M0 temp_data_from_i2c[206] (to osc_int)
+                  --------
+                    0.285   (46.7% logic, 53.3% route), 1 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path OSCH_INT to SLICE_1539:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     1.424        OSC.OSC to     R6C17C.CLK osc_int
+                  --------
+                    1.424   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path OSCH_INT to SLICE_2085:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     1.424        OSC.OSC to     R6C17D.CLK osc_int
+                  --------
+                    1.424   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.304ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              i2c_gen[12].i2c_inst/temp_data[15]  (from osc_int +)
+   Destination:    FF         Data in        temp_data_for_spi[207]  (to osc_int +)
+
+   Delay:               0.285ns  (46.7% logic, 53.3% route), 1 logic levels.
+
+ Constraint Details:
+
+      0.285ns physical path delay SLICE_1539 to SLICE_2085 meets
+     -0.019ns M_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling -0.019ns) by 0.304ns
+
+ Physical Path Details:
+
+      Data path SLICE_1539 to SLICE_2085:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.133     R6C17C.CLK to      R6C17C.Q1 SLICE_1539 (from osc_int)
+ROUTE         1     0.152      R6C17C.Q1 to      R6C17D.M1 temp_data_from_i2c[207] (to osc_int)
+                  --------
+                    0.285   (46.7% logic, 53.3% route), 1 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path OSCH_INT to SLICE_1539:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     1.424        OSC.OSC to     R6C17C.CLK osc_int
+                  --------
+                    1.424   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path OSCH_INT to SLICE_2085:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     1.424        OSC.OSC to     R6C17D.CLK osc_int
+                  --------
+                    1.424   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.304ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              i2c_gen[0].i2c_inst/temp_lsb[2]  (from osc_int +)
+   Destination:    FF         Data in        i2c_gen[0].i2c_inst/temp_data[10]  (to osc_int +)
+
+   Delay:               0.285ns  (46.7% logic, 53.3% route), 1 logic levels.
+
+ Constraint Details:
+
+      0.285ns physical path delay SLICE_1728 to SLICE_1856 meets
+     -0.019ns M_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling -0.019ns) by 0.304ns
+
+ Physical Path Details:
+
+      Data path SLICE_1728 to SLICE_1856:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.133     R5C12B.CLK to      R5C12B.Q0 SLICE_1728 (from osc_int)
+ROUTE         1     0.152      R5C12B.Q0 to      R5C12D.M1 i2c_gen[0].i2c_inst/temp_lsb[2] (to osc_int)
+                  --------
+                    0.285   (46.7% logic, 53.3% route), 1 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path OSCH_INT to SLICE_1728:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     1.424        OSC.OSC to     R5C12B.CLK osc_int
+                  --------
+                    1.424   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path OSCH_INT to SLICE_1856:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     1.424        OSC.OSC to     R5C12D.CLK osc_int
+                  --------
+                    1.424   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.304ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              i2c_gen[10].i2c_inst/temp_lsb[0]  (from osc_int +)
+   Destination:    FF         Data in        i2c_gen[10].i2c_inst/temp_data[8]  (to osc_int +)
+
+   Delay:               0.285ns  (46.7% logic, 53.3% route), 1 logic levels.
+
+ Constraint Details:
+
+      0.285ns physical path delay SLICE_1752 to SLICE_2311 meets
+     -0.019ns M_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling -0.019ns) by 0.304ns
+
+ Physical Path Details:
+
+      Data path SLICE_1752 to SLICE_2311:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.133     R7C10A.CLK to      R7C10A.Q0 SLICE_1752 (from osc_int)
+ROUTE         1     0.152      R7C10A.Q0 to      R7C10B.M0 i2c_gen[10].i2c_inst/temp_lsb[0] (to osc_int)
+                  --------
+                    0.285   (46.7% logic, 53.3% route), 1 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path OSCH_INT to SLICE_1752:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     1.424        OSC.OSC to     R7C10A.CLK osc_int
+                  --------
+                    1.424   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path OSCH_INT to SLICE_2311:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     1.424        OSC.OSC to     R7C10B.CLK osc_int
+                  --------
+                    1.424   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.304ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              i2c_gen[10].i2c_inst/temp_lsb[1]  (from osc_int +)
+   Destination:    FF         Data in        i2c_gen[10].i2c_inst/temp_data[9]  (to osc_int +)
+
+   Delay:               0.285ns  (46.7% logic, 53.3% route), 1 logic levels.
+
+ Constraint Details:
+
+      0.285ns physical path delay SLICE_1752 to SLICE_2311 meets
+     -0.019ns M_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling -0.019ns) by 0.304ns
+
+ Physical Path Details:
+
+      Data path SLICE_1752 to SLICE_2311:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.133     R7C10A.CLK to      R7C10A.Q1 SLICE_1752 (from osc_int)
+ROUTE         1     0.152      R7C10A.Q1 to      R7C10B.M1 i2c_gen[10].i2c_inst/temp_lsb[1] (to osc_int)
+                  --------
+                    0.285   (46.7% logic, 53.3% route), 1 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path OSCH_INT to SLICE_1752:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     1.424        OSC.OSC to     R7C10A.CLK osc_int
+                  --------
+                    1.424   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path OSCH_INT to SLICE_2311:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     1.424        OSC.OSC to     R7C10B.CLK osc_int
+                  --------
+                    1.424   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.304ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              i2c_gen[6].i2c_inst/I2C_Master_Temp/data_rx[4]  (from osc_int +)
+   Destination:    FF         Data in        i2c_gen[6].i2c_inst/I2C_Master_Temp/data_rd[4]  (to osc_int +)
+
+   Delay:               0.285ns  (46.7% logic, 53.3% route), 1 logic levels.
+
+ Constraint Details:
+
+      0.285ns physical path delay SLICE_1817 to SLICE_2117 meets
+     -0.019ns M_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling -0.019ns) by 0.304ns
+
+ Physical Path Details:
+
+      Data path SLICE_1817 to SLICE_2117:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.133     R7C26D.CLK to      R7C26D.Q0 SLICE_1817 (from osc_int)
+ROUTE         1     0.152      R7C26D.Q0 to      R7C26A.M0 i2c_gen[6].i2c_inst/I2C_Master_Temp/data_rx[4] (to osc_int)
+                  --------
+                    0.285   (46.7% logic, 53.3% route), 1 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path OSCH_INT to SLICE_1817:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     1.424        OSC.OSC to     R7C26D.CLK osc_int
+                  --------
+                    1.424   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path OSCH_INT to SLICE_2117:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     1.424        OSC.OSC to     R7C26A.CLK osc_int
+                  --------
+                    1.424   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.304ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              i2c_gen[0].i2c_inst/temp_lsb[5]  (from osc_int +)
+   Destination:    FF         Data in        i2c_gen[0].i2c_inst/temp_data[13]  (to osc_int +)
+
+   Delay:               0.285ns  (46.7% logic, 53.3% route), 1 logic levels.
+
+ Constraint Details:
+
+      0.285ns physical path delay SLICE_1859 to SLICE_2128 meets
+     -0.019ns M_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling -0.019ns) by 0.304ns
+
+ Physical Path Details:
+
+      Data path SLICE_1859 to SLICE_2128:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.133     R6C12B.CLK to      R6C12B.Q1 SLICE_1859 (from osc_int)
+ROUTE         1     0.152      R6C12B.Q1 to      R6C12A.M0 i2c_gen[0].i2c_inst/temp_lsb[5] (to osc_int)
+                  --------
+                    0.285   (46.7% logic, 53.3% route), 1 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path OSCH_INT to SLICE_1859:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     1.424        OSC.OSC to     R6C12B.CLK osc_int
+                  --------
+                    1.424   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path OSCH_INT to SLICE_2128:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     1.424        OSC.OSC to     R6C12A.CLK osc_int
+                  --------
+                    1.424   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.304ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              i2c_gen[0].i2c_inst/temp_lsb[4]  (from osc_int +)
+   Destination:    FF         Data in        i2c_gen[0].i2c_inst/temp_data[12]  (to osc_int +)
+
+   Delay:               0.285ns  (46.7% logic, 53.3% route), 1 logic levels.
+
+ Constraint Details:
+
+      0.285ns physical path delay SLICE_1859 to SLICE_2300 meets
+     -0.019ns M_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling -0.019ns) by 0.304ns
+
+ Physical Path Details:
+
+      Data path SLICE_1859 to SLICE_2300:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.133     R6C12B.CLK to      R6C12B.Q0 SLICE_1859 (from osc_int)
+ROUTE         1     0.152      R6C12B.Q0 to      R6C12C.M1 i2c_gen[0].i2c_inst/temp_lsb[4] (to osc_int)
+                  --------
+                    0.285   (46.7% logic, 53.3% route), 1 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path OSCH_INT to SLICE_1859:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     1.424        OSC.OSC to     R6C12B.CLK osc_int
+                  --------
+                    1.424   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path OSCH_INT to SLICE_2300:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     1.424        OSC.OSC to     R6C12C.CLK osc_int
+                  --------
+                    1.424   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.304ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              i2c_gen[10].i2c_inst/temp_lsb[2]  (from osc_int +)
+   Destination:    FF         Data in        i2c_gen[10].i2c_inst/temp_data[10]  (to osc_int +)
+
+   Delay:               0.285ns  (46.7% logic, 53.3% route), 1 logic levels.
+
+ Constraint Details:
+
+      0.285ns physical path delay SLICE_1971 to SLICE_2312 meets
+     -0.019ns M_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling -0.019ns) by 0.304ns
+
+ Physical Path Details:
+
+      Data path SLICE_1971 to SLICE_2312:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.133     R8C10B.CLK to      R8C10B.Q0 SLICE_1971 (from osc_int)
+ROUTE         1     0.152      R8C10B.Q0 to      R8C10C.M1 i2c_gen[10].i2c_inst/temp_lsb[2] (to osc_int)
+                  --------
+                    0.285   (46.7% logic, 53.3% route), 1 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path OSCH_INT to SLICE_1971:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     1.424        OSC.OSC to     R8C10B.CLK osc_int
+                  --------
+                    1.424   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path OSCH_INT to SLICE_2312:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     1.424        OSC.OSC to     R8C10C.CLK osc_int
+                  --------
+                    1.424   (0.0% logic, 100.0% route), 0 logic levels.
+
+
+Passed: The following path meets requirements by 0.304ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              i2c_gen[9].i2c_inst/I2C_Master_Temp/data_rx[3]  (from osc_int +)
+   Destination:    FF         Data in        i2c_gen[9].i2c_inst/I2C_Master_Temp/data_rd[3]  (to osc_int +)
+
+   Delay:               0.285ns  (46.7% logic, 53.3% route), 1 logic levels.
+
+ Constraint Details:
+
+      0.285ns physical path delay SLICE_2012 to SLICE_2241 meets
+     -0.019ns M_HLD and
+      0.000ns delay constraint less
+      0.000ns skew requirement (totaling -0.019ns) by 0.304ns
+
+ Physical Path Details:
+
+      Data path SLICE_2012 to SLICE_2241:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.133    R13C16B.CLK to     R13C16B.Q0 SLICE_2012 (from osc_int)
+ROUTE         1     0.152     R13C16B.Q0 to     R13C16A.M1 i2c_gen[9].i2c_inst/I2C_Master_Temp/data_rx[3] (to osc_int)
+                  --------
+                    0.285   (46.7% logic, 53.3% route), 1 logic levels.
+
+ Clock Skew Details: 
+
+      Source Clock Path OSCH_INT to SLICE_2012:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     1.424        OSC.OSC to    R13C16B.CLK osc_int
+                  --------
+                    1.424   (0.0% logic, 100.0% route), 0 logic levels.
+
+      Destination Clock Path OSCH_INT to SLICE_2241:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+ROUTE       999     1.424        OSC.OSC to    R13C16A.CLK osc_int
+                  --------
+                    1.424   (0.0% logic, 100.0% route), 0 logic levels.
+
+<A name="ptwr_hold_rs"></A><B><U><big>Report Summary</big></U></B>
+--------------
+----------------------------------------------------------------------------
+Preference(MIN Delays)                  |   Constraint|       Actual|Levels
+----------------------------------------------------------------------------
+                                        |             |             |
+FREQUENCY NET "osc_int" 2.080000 MHz ;  |     0.000 ns|     0.304 ns|   1  
+                                        |             |             |
+----------------------------------------------------------------------------
+
+
+All preferences were met.
+
+
+<A name="ptwr_hold_clkda"></A><B><U><big>Clock Domains Analysis</big></U></B>
+------------------------
+
+Found 1 clocks:
+
+Clock Domain: osc_int   Source: OSCH_INT.OSC   Loads: 1444
+   Covered under: FREQUENCY NET "osc_int" 2.080000 MHz ;
+
+
+<A name="ptwr_hold_ts"></A><B><U><big>Timing summary (Hold):</big></U></B>
+---------------
+
+Timing errors: 0  Score: 0
+Cumulative negative slack: 0
+
+Constraints cover 58740 paths, 1 nets, and 15253 connections (97.91% coverage)
+
+
+
+<A name="ptwr_ts"></A><B><U><big>Timing summary (Setup and Hold):</big></U></B>
+---------------
+
+Timing errors: 0 (setup), 0 (hold)
+Score: 0 (setup), 0 (hold)
+Cumulative negative slack: 0 (0+0)
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+
+
+
+
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+</PRE></FONT>
+</BODY>
+</HTML>

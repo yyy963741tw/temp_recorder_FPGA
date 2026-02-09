@@ -1,0 +1,26 @@
+@N|Running in 64-bit mode
+@N|Running in 64-bit mode
+@N:"F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd":36:7:36:16|Top entity is set to i2c_master.
+@N: CD140 :	| Using the VHDL 1993 Standard for file 'F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd'.
+@N|Running in 64-bit mode
+@N: CG1349 :	| Running Verilog Compiler in System Verilog mode
+@N: CG1350 :	| Running Verilog Compiler in Multiple File Compilation Unit mode
+@N: CG1349 :	| Running Verilog Compiler in System Verilog mode
+@N: CG1350 :	| Running Verilog Compiler in Multiple File Compilation Unit mode
+@N: CG364 :"C:\lscc\diamond\3.12\synpbase\lib\lucent\machxo2.v":1793:7:1793:10|Synthesizing module OSCH in library work.
+@N: CG364 :"F:\wu\LATTICE\IICxN\One_Shot_Rst_V2.v":21:7:21:21|Synthesizing module One_Shot_Rst_V2 in library work.
+@N: CG364 :"F:\wu\LATTICE\IICxN\impl1\source\spi.v":1:7:1:9|Synthesizing module SPI in library work.
+@N: CG364 :"F:\wu\LATTICE\IICxN\impl1\source\SPI_Data_Get.v":1:7:1:18|Synthesizing module SPI_Data_Get in library work.
+@N: CG364 :"F:\wu\LATTICE\IICxN\Top.v":1:7:1:11|Synthesizing module Top_V in library work.
+@N: CG364 :"F:\wu\LATTICE\IICxN\i2c_top.v":10:7:10:21|Synthesizing module i2c_temp_sensor in library work.
+@N: CG794 :"F:\wu\LATTICE\IICxN\i2c_top.v":287:0:287:14|Using module i2c_master from library work
+@N: CL201 :"F:\wu\LATTICE\IICxN\i2c_top.v":86:0:86:5|Trying to extract state machine for register current_state.
+@N:"F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd":36:7:36:16|Top entity is set to i2c_master.
+@N: CD140 :	| Using the VHDL 1993 Standard for file 'F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd'.
+@N: Setting default value for generic input_clk to 2080000;
+@N: Setting default value for generic bus_clk to 20000;
+@N: CD630 :"F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd":36:7:36:16|Synthesizing work.i2c_master.logic.
+@N: CD231 :"F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd":56:15:56:16|Using onehot encoding for type machine. For example, enumeration ready is mapped to "100000000".
+@N: CL201 :"F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd":110:4:110:5|Trying to extract state machine for register state.
+@N|Running in 64-bit mode
+

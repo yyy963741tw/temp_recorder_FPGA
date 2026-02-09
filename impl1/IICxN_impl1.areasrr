@@ -1,0 +1,960 @@
+----------------------------------------------------------------------
+Report for cell Top_V.verilog
+
+Register bits: 2481 of 4320 (57%)
+PIC Latch:       0
+I/O cells:       53
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                                 BB       32       100.0
+                              CCU2D      208       100.0
+                            FD1P3AX      448       100.0
+                            FD1P3BX       32       100.0
+                            FD1P3DX     1370       100.0
+                            FD1P3IX       33       100.0
+                            FD1S3BX       64       100.0
+                            FD1S3DX      464       100.0
+                            FD1S3IX       51       100.0
+                                GSR        1       100.0
+                                 IB       20       100.0
+                           IFS1P3DX       16       100.0
+                           IFS1P3IX        3       100.0
+                                INV       17       100.0
+                            L6MUX21       33       100.0
+                                OBZ        1       100.0
+                           ORCALUT4     2688       100.0
+                               OSCH        1       100.0
+                              PFUMX      143       100.0
+                                PUR        1       100.0
+                                VHI       51       100.0
+                                VLO       51       100.0
+SUB MODULES 
+             One_Shot_Rst_V2_10s_4s        1       100.0
+                                SPI        1       100.0
+                     SPI_Data_Get_0        1       100.0
+                     SPI_Data_Get_1        1       100.0
+                    SPI_Data_Get_10        1       100.0
+                    SPI_Data_Get_11        1       100.0
+                    SPI_Data_Get_12        1       100.0
+                    SPI_Data_Get_13        1       100.0
+                    SPI_Data_Get_14        1       100.0
+                    SPI_Data_Get_15        1       100.0
+                     SPI_Data_Get_2        1       100.0
+                     SPI_Data_Get_3        1       100.0
+                     SPI_Data_Get_4        1       100.0
+                     SPI_Data_Get_5        1       100.0
+                     SPI_Data_Get_6        1       100.0
+                     SPI_Data_Get_7        1       100.0
+                     SPI_Data_Get_8        1       100.0
+                     SPI_Data_Get_9        1       100.0
+                  i2c_temp_sensor_0        1       100.0
+                 i2c_temp_sensor_29        1       100.0
+               i2c_temp_sensor_29_0        1       100.0
+               i2c_temp_sensor_29_1        1       100.0
+              i2c_temp_sensor_29_10        1       100.0
+              i2c_temp_sensor_29_11        1       100.0
+              i2c_temp_sensor_29_12        1       100.0
+              i2c_temp_sensor_29_13        1       100.0
+               i2c_temp_sensor_29_2        1       100.0
+               i2c_temp_sensor_29_3        1       100.0
+               i2c_temp_sensor_29_4        1       100.0
+               i2c_temp_sensor_29_5        1       100.0
+               i2c_temp_sensor_29_6        1       100.0
+               i2c_temp_sensor_29_7        1       100.0
+               i2c_temp_sensor_29_8        1       100.0
+               i2c_temp_sensor_29_9        1       100.0
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14        1       100.0
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_0        1       100.0
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_1        1       100.0
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_10        1       100.0
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_11        1       100.0
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_12        1       100.0
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_13        1       100.0
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_14        1       100.0
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_2        1       100.0
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_3        1       100.0
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_4        1       100.0
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_5        1       100.0
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_6        1       100.0
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_7        1       100.0
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_8        1       100.0
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_9        1       100.0
+                            
+                         TOTAL          5778           
+----------------------------------------------------------------------
+Report for cell i2c_temp_sensor_0.netlist
+  Original Cell name i2c_temp_sensor
+     Instance path:  i2c_gen[15].i2c_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D       13         6.3
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       79         5.8
+                            FD1S3BX        4         6.3
+                            FD1S3DX       26         5.6
+                                INV        1         5.9
+                           ORCALUT4      142         5.3
+                              PFUMX        5         3.5
+                                VHI        2         3.9
+                                VLO        2         3.9
+SUB MODULES 
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_14        1       100.0
+                            
+                         TOTAL           298           
+----------------------------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_14.netlist
+  Original Cell name work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14
+     Instance path:  i2c_gen[15].i2c_inst.I2C_Master_Temp
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D        7         3.4
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       20         1.5
+                            FD1S3BX        3         4.7
+                            FD1S3DX        7         1.5
+                                INV        1         5.9
+                           ORCALUT4       80         3.0
+                              PFUMX        5         3.5
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL           148           
+----------------------------------------------------------------------
+Report for cell i2c_temp_sensor_29_13.netlist
+  Original Cell name i2c_temp_sensor_29
+     Instance path:  i2c_gen[10].i2c_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D       13         6.3
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       69         5.0
+                            FD1S3BX        4         6.3
+                            FD1S3DX       26         5.6
+                                INV        1         5.9
+                           ORCALUT4      129         4.8
+                              PFUMX        5         3.5
+                                VHI        2         3.9
+                                VLO        2         3.9
+SUB MODULES 
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_13        1       100.0
+                            
+                         TOTAL           275           
+----------------------------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_13.netlist
+  Original Cell name work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14
+     Instance path:  i2c_gen[10].i2c_inst.I2C_Master_Temp
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D        7         3.4
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       20         1.5
+                            FD1S3BX        3         4.7
+                            FD1S3DX        7         1.5
+                                INV        1         5.9
+                           ORCALUT4       80         3.0
+                              PFUMX        5         3.5
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL           148           
+----------------------------------------------------------------------
+Report for cell i2c_temp_sensor_29_12.netlist
+  Original Cell name i2c_temp_sensor_29
+     Instance path:  i2c_gen[6].i2c_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D       13         6.3
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       69         5.0
+                            FD1S3BX        4         6.3
+                            FD1S3DX       26         5.6
+                                INV        1         5.9
+                           ORCALUT4      129         4.8
+                              PFUMX        5         3.5
+                                VHI        2         3.9
+                                VLO        2         3.9
+SUB MODULES 
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_12        1       100.0
+                            
+                         TOTAL           275           
+----------------------------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_12.netlist
+  Original Cell name work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14
+     Instance path:  i2c_gen[6].i2c_inst.I2C_Master_Temp
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D        7         3.4
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       20         1.5
+                            FD1S3BX        3         4.7
+                            FD1S3DX        7         1.5
+                                INV        1         5.9
+                           ORCALUT4       80         3.0
+                              PFUMX        5         3.5
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL           148           
+----------------------------------------------------------------------
+Report for cell i2c_temp_sensor_29_11.netlist
+  Original Cell name i2c_temp_sensor_29
+     Instance path:  i2c_gen[14].i2c_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D       13         6.3
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       69         5.0
+                            FD1S3BX        4         6.3
+                            FD1S3DX       26         5.6
+                                INV        1         5.9
+                           ORCALUT4      129         4.8
+                              PFUMX        5         3.5
+                                VHI        2         3.9
+                                VLO        2         3.9
+SUB MODULES 
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_11        1       100.0
+                            
+                         TOTAL           275           
+----------------------------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_11.netlist
+  Original Cell name work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14
+     Instance path:  i2c_gen[14].i2c_inst.I2C_Master_Temp
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D        7         3.4
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       20         1.5
+                            FD1S3BX        3         4.7
+                            FD1S3DX        7         1.5
+                                INV        1         5.9
+                           ORCALUT4       80         3.0
+                              PFUMX        5         3.5
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL           148           
+----------------------------------------------------------------------
+Report for cell i2c_temp_sensor_29_10.netlist
+  Original Cell name i2c_temp_sensor_29
+     Instance path:  i2c_gen[7].i2c_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D       13         6.3
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       69         5.0
+                            FD1S3BX        4         6.3
+                            FD1S3DX       26         5.6
+                                INV        1         5.9
+                           ORCALUT4      129         4.8
+                              PFUMX        5         3.5
+                                VHI        2         3.9
+                                VLO        2         3.9
+SUB MODULES 
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_10        1       100.0
+                            
+                         TOTAL           275           
+----------------------------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_10.netlist
+  Original Cell name work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14
+     Instance path:  i2c_gen[7].i2c_inst.I2C_Master_Temp
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D        7         3.4
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       20         1.5
+                            FD1S3BX        3         4.7
+                            FD1S3DX        7         1.5
+                                INV        1         5.9
+                           ORCALUT4       80         3.0
+                              PFUMX        5         3.5
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL           148           
+----------------------------------------------------------------------
+Report for cell i2c_temp_sensor_29_9.netlist
+  Original Cell name i2c_temp_sensor_29
+     Instance path:  i2c_gen[3].i2c_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D       13         6.3
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       69         5.0
+                            FD1S3BX        4         6.3
+                            FD1S3DX       26         5.6
+                                INV        1         5.9
+                           ORCALUT4      129         4.8
+                              PFUMX        5         3.5
+                                VHI        2         3.9
+                                VLO        2         3.9
+SUB MODULES 
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_9        1       100.0
+                            
+                         TOTAL           275           
+----------------------------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_9.netlist
+  Original Cell name work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14
+     Instance path:  i2c_gen[3].i2c_inst.I2C_Master_Temp
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D        7         3.4
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       20         1.5
+                            FD1S3BX        3         4.7
+                            FD1S3DX        7         1.5
+                                INV        1         5.9
+                           ORCALUT4       80         3.0
+                              PFUMX        5         3.5
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL           148           
+----------------------------------------------------------------------
+Report for cell i2c_temp_sensor_29_8.netlist
+  Original Cell name i2c_temp_sensor_29
+     Instance path:  i2c_gen[2].i2c_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D       13         6.3
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       69         5.0
+                            FD1S3BX        4         6.3
+                            FD1S3DX       26         5.6
+                                INV        1         5.9
+                           ORCALUT4      129         4.8
+                              PFUMX        5         3.5
+                                VHI        2         3.9
+                                VLO        2         3.9
+SUB MODULES 
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_8        1       100.0
+                            
+                         TOTAL           275           
+----------------------------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_8.netlist
+  Original Cell name work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14
+     Instance path:  i2c_gen[2].i2c_inst.I2C_Master_Temp
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D        7         3.4
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       20         1.5
+                            FD1S3BX        3         4.7
+                            FD1S3DX        7         1.5
+                                INV        1         5.9
+                           ORCALUT4       80         3.0
+                              PFUMX        5         3.5
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL           148           
+----------------------------------------------------------------------
+Report for cell i2c_temp_sensor_29_7.netlist
+  Original Cell name i2c_temp_sensor_29
+     Instance path:  i2c_gen[11].i2c_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D       13         6.3
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       69         5.0
+                            FD1S3BX        4         6.3
+                            FD1S3DX       26         5.6
+                                INV        1         5.9
+                           ORCALUT4      129         4.8
+                              PFUMX        5         3.5
+                                VHI        2         3.9
+                                VLO        2         3.9
+SUB MODULES 
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_7        1       100.0
+                            
+                         TOTAL           275           
+----------------------------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_7.netlist
+  Original Cell name work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14
+     Instance path:  i2c_gen[11].i2c_inst.I2C_Master_Temp
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D        7         3.4
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       20         1.5
+                            FD1S3BX        3         4.7
+                            FD1S3DX        7         1.5
+                                INV        1         5.9
+                           ORCALUT4       80         3.0
+                              PFUMX        5         3.5
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL           148           
+----------------------------------------------------------------------
+Report for cell i2c_temp_sensor_29_6.netlist
+  Original Cell name i2c_temp_sensor_29
+     Instance path:  i2c_gen[13].i2c_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D       13         6.3
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       69         5.0
+                            FD1S3BX        4         6.3
+                            FD1S3DX       26         5.6
+                                INV        1         5.9
+                           ORCALUT4      129         4.8
+                              PFUMX        5         3.5
+                                VHI        2         3.9
+                                VLO        2         3.9
+SUB MODULES 
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_6        1       100.0
+                            
+                         TOTAL           275           
+----------------------------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_6.netlist
+  Original Cell name work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14
+     Instance path:  i2c_gen[13].i2c_inst.I2C_Master_Temp
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D        7         3.4
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       20         1.5
+                            FD1S3BX        3         4.7
+                            FD1S3DX        7         1.5
+                                INV        1         5.9
+                           ORCALUT4       80         3.0
+                              PFUMX        5         3.5
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL           148           
+----------------------------------------------------------------------
+Report for cell i2c_temp_sensor_29_5.netlist
+  Original Cell name i2c_temp_sensor_29
+     Instance path:  i2c_gen[9].i2c_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D       13         6.3
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       69         5.0
+                            FD1S3BX        4         6.3
+                            FD1S3DX       26         5.6
+                                INV        1         5.9
+                           ORCALUT4      129         4.8
+                              PFUMX        5         3.5
+                                VHI        2         3.9
+                                VLO        2         3.9
+SUB MODULES 
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_5        1       100.0
+                            
+                         TOTAL           275           
+----------------------------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_5.netlist
+  Original Cell name work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14
+     Instance path:  i2c_gen[9].i2c_inst.I2C_Master_Temp
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D        7         3.4
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       20         1.5
+                            FD1S3BX        3         4.7
+                            FD1S3DX        7         1.5
+                                INV        1         5.9
+                           ORCALUT4       80         3.0
+                              PFUMX        5         3.5
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL           148           
+----------------------------------------------------------------------
+Report for cell i2c_temp_sensor_29_4.netlist
+  Original Cell name i2c_temp_sensor_29
+     Instance path:  i2c_gen[5].i2c_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D       13         6.3
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       69         5.0
+                            FD1S3BX        4         6.3
+                            FD1S3DX       26         5.6
+                                INV        1         5.9
+                           ORCALUT4      129         4.8
+                              PFUMX        5         3.5
+                                VHI        2         3.9
+                                VLO        2         3.9
+SUB MODULES 
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_4        1       100.0
+                            
+                         TOTAL           275           
+----------------------------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_4.netlist
+  Original Cell name work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14
+     Instance path:  i2c_gen[5].i2c_inst.I2C_Master_Temp
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D        7         3.4
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       20         1.5
+                            FD1S3BX        3         4.7
+                            FD1S3DX        7         1.5
+                                INV        1         5.9
+                           ORCALUT4       80         3.0
+                              PFUMX        5         3.5
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL           148           
+----------------------------------------------------------------------
+Report for cell i2c_temp_sensor_29_3.netlist
+  Original Cell name i2c_temp_sensor_29
+     Instance path:  i2c_gen[1].i2c_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D       13         6.3
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       69         5.0
+                            FD1S3BX        4         6.3
+                            FD1S3DX       26         5.6
+                                INV        1         5.9
+                           ORCALUT4      129         4.8
+                              PFUMX        5         3.5
+                                VHI        2         3.9
+                                VLO        2         3.9
+SUB MODULES 
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_3        1       100.0
+                            
+                         TOTAL           275           
+----------------------------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_3.netlist
+  Original Cell name work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14
+     Instance path:  i2c_gen[1].i2c_inst.I2C_Master_Temp
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D        7         3.4
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       20         1.5
+                            FD1S3BX        3         4.7
+                            FD1S3DX        7         1.5
+                                INV        1         5.9
+                           ORCALUT4       80         3.0
+                              PFUMX        5         3.5
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL           148           
+----------------------------------------------------------------------
+Report for cell i2c_temp_sensor_29_2.netlist
+  Original Cell name i2c_temp_sensor_29
+     Instance path:  i2c_gen[8].i2c_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D       13         6.3
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       69         5.0
+                            FD1S3BX        4         6.3
+                            FD1S3DX       26         5.6
+                                INV        1         5.9
+                           ORCALUT4      129         4.8
+                              PFUMX        5         3.5
+                                VHI        2         3.9
+                                VLO        2         3.9
+SUB MODULES 
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_2        1       100.0
+                            
+                         TOTAL           275           
+----------------------------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_2.netlist
+  Original Cell name work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14
+     Instance path:  i2c_gen[8].i2c_inst.I2C_Master_Temp
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D        7         3.4
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       20         1.5
+                            FD1S3BX        3         4.7
+                            FD1S3DX        7         1.5
+                                INV        1         5.9
+                           ORCALUT4       80         3.0
+                              PFUMX        5         3.5
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL           148           
+----------------------------------------------------------------------
+Report for cell i2c_temp_sensor_29_1.netlist
+  Original Cell name i2c_temp_sensor_29
+     Instance path:  i2c_gen[4].i2c_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D       13         6.3
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       69         5.0
+                            FD1S3BX        4         6.3
+                            FD1S3DX       26         5.6
+                                INV        1         5.9
+                           ORCALUT4      129         4.8
+                              PFUMX        5         3.5
+                                VHI        2         3.9
+                                VLO        2         3.9
+SUB MODULES 
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_1        1       100.0
+                            
+                         TOTAL           275           
+----------------------------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_1.netlist
+  Original Cell name work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14
+     Instance path:  i2c_gen[4].i2c_inst.I2C_Master_Temp
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D        7         3.4
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       20         1.5
+                            FD1S3BX        3         4.7
+                            FD1S3DX        7         1.5
+                                INV        1         5.9
+                           ORCALUT4       80         3.0
+                              PFUMX        5         3.5
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL           148           
+----------------------------------------------------------------------
+Report for cell i2c_temp_sensor_29_0.netlist
+  Original Cell name i2c_temp_sensor_29
+     Instance path:  i2c_gen[0].i2c_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D       13         6.3
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       69         5.0
+                            FD1S3BX        4         6.3
+                            FD1S3DX       26         5.6
+                                INV        1         5.9
+                           ORCALUT4      129         4.8
+                              PFUMX        5         3.5
+                                VHI        2         3.9
+                                VLO        2         3.9
+SUB MODULES 
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_0        1       100.0
+                            
+                         TOTAL           275           
+----------------------------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_0.netlist
+  Original Cell name work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14
+     Instance path:  i2c_gen[0].i2c_inst.I2C_Master_Temp
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D        7         3.4
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       20         1.5
+                            FD1S3BX        3         4.7
+                            FD1S3DX        7         1.5
+                                INV        1         5.9
+                           ORCALUT4       80         3.0
+                              PFUMX        5         3.5
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL           148           
+----------------------------------------------------------------------
+Report for cell i2c_temp_sensor_29.netlist
+  Original Cell name i2c_temp_sensor
+     Instance path:  i2c_gen[12].i2c_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D       13         6.3
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       69         5.0
+                            FD1S3BX        4         6.3
+                            FD1S3DX       26         5.6
+                                INV        1         5.9
+                           ORCALUT4      129         4.8
+                              PFUMX        5         3.5
+                                VHI        2         3.9
+                                VLO        2         3.9
+SUB MODULES 
+          work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14        1       100.0
+                            
+                         TOTAL           275           
+----------------------------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14.netlist
+  Original Cell name work_i2c_master_logic_2080000_20000_1_input_clkbus_clk
+     Instance path:  i2c_gen[12].i2c_inst.I2C_Master_Temp
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                              CCU2D        7         3.4
+                            FD1P3AX       21         4.7
+                            FD1P3BX        2         6.3
+                            FD1P3DX       20         1.5
+                            FD1S3BX        3         4.7
+                            FD1S3DX        7         1.5
+                                INV        1         5.9
+                           ORCALUT4       80         3.0
+                              PFUMX        5         3.5
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL           148           
+----------------------------------------------------------------------
+Report for cell SPI.netlist
+     Instance path:  SPI1
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3AX      112        25.0
+                            FD1P3IX       33       100.0
+                            FD1S3IX       51       100.0
+                            L6MUX21       33       100.0
+                           ORCALUT4      611        22.7
+                              PFUMX       63        44.1
+                                VHI       18        35.3
+                                VLO       18        35.3
+SUB MODULES 
+             One_Shot_Rst_V2_10s_4s        1       100.0
+                     SPI_Data_Get_0        1       100.0
+                     SPI_Data_Get_1        1       100.0
+                    SPI_Data_Get_10        1       100.0
+                    SPI_Data_Get_11        1       100.0
+                    SPI_Data_Get_12        1       100.0
+                    SPI_Data_Get_13        1       100.0
+                    SPI_Data_Get_14        1       100.0
+                    SPI_Data_Get_15        1       100.0
+                     SPI_Data_Get_2        1       100.0
+                     SPI_Data_Get_3        1       100.0
+                     SPI_Data_Get_4        1       100.0
+                     SPI_Data_Get_5        1       100.0
+                     SPI_Data_Get_6        1       100.0
+                     SPI_Data_Get_7        1       100.0
+                     SPI_Data_Get_8        1       100.0
+                     SPI_Data_Get_9        1       100.0
+                            
+                         TOTAL           956           
+----------------------------------------------------------------------
+Report for cell SPI_Data_Get_0.netlist
+  Original Cell name SPI_Data_Get
+     Instance path:  SPI1.I2C_ADDR_REGS[4].addr_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3AX        7         1.6
+                           ORCALUT4        3         0.1
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL            12           
+----------------------------------------------------------------------
+Report for cell SPI_Data_Get_1.netlist
+  Original Cell name SPI_Data_Get
+     Instance path:  SPI1.I2C_ADDR_REGS[3].addr_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3AX        7         1.6
+                           ORCALUT4        5         0.2
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL            14           
+----------------------------------------------------------------------
+Report for cell SPI_Data_Get_2.netlist
+  Original Cell name SPI_Data_Get
+     Instance path:  SPI1.I2C_ADDR_REGS[15].addr_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3AX        7         1.6
+                           ORCALUT4        1         0.0
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL            10           
+----------------------------------------------------------------------
+Report for cell SPI_Data_Get_3.netlist
+  Original Cell name SPI_Data_Get
+     Instance path:  SPI1.I2C_ADDR_REGS[10].addr_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3AX        7         1.6
+                           ORCALUT4        5         0.2
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL            14           
+----------------------------------------------------------------------
+Report for cell SPI_Data_Get_4.netlist
+  Original Cell name SPI_Data_Get
+     Instance path:  SPI1.I2C_ADDR_REGS[14].addr_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3AX        7         1.6
+                           ORCALUT4        1         0.0
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL            10           
+----------------------------------------------------------------------
+Report for cell SPI_Data_Get_5.netlist
+  Original Cell name SPI_Data_Get
+     Instance path:  SPI1.I2C_ADDR_REGS[13].addr_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3AX        7         1.6
+                           ORCALUT4        5         0.2
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL            14           
+----------------------------------------------------------------------
+Report for cell SPI_Data_Get_6.netlist
+  Original Cell name SPI_Data_Get
+     Instance path:  SPI1.I2C_ADDR_REGS[6].addr_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3AX        7         1.6
+                           ORCALUT4        1         0.0
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL            10           
+----------------------------------------------------------------------
+Report for cell SPI_Data_Get_7.netlist
+  Original Cell name SPI_Data_Get
+     Instance path:  SPI1.I2C_ADDR_REGS[12].addr_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3AX        7         1.6
+                           ORCALUT4      414        15.4
+                              PFUMX        1         0.7
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL           424           
+----------------------------------------------------------------------
+Report for cell SPI_Data_Get_8.netlist
+  Original Cell name SPI_Data_Get
+     Instance path:  SPI1.I2C_ADDR_REGS[5].addr_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3AX        7         1.6
+                           ORCALUT4        1         0.0
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL            10           
+----------------------------------------------------------------------
+Report for cell SPI_Data_Get_9.netlist
+  Original Cell name SPI_Data_Get
+     Instance path:  SPI1.I2C_ADDR_REGS[11].addr_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3AX        7         1.6
+                           ORCALUT4        1         0.0
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL            10           
+----------------------------------------------------------------------
+Report for cell SPI_Data_Get_10.netlist
+  Original Cell name SPI_Data_Get
+     Instance path:  SPI1.I2C_ADDR_REGS[2].addr_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3AX        7         1.6
+                           ORCALUT4        1         0.0
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL            10           
+----------------------------------------------------------------------
+Report for cell SPI_Data_Get_11.netlist
+  Original Cell name SPI_Data_Get
+     Instance path:  SPI1.I2C_ADDR_REGS[8].addr_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3AX        7         1.6
+                           ORCALUT4        1         0.0
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL            10           
+----------------------------------------------------------------------
+Report for cell SPI_Data_Get_12.netlist
+  Original Cell name SPI_Data_Get
+     Instance path:  SPI1.I2C_ADDR_REGS[1].addr_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3AX        7         1.6
+                           ORCALUT4        1         0.0
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL            10           
+----------------------------------------------------------------------
+Report for cell SPI_Data_Get_13.netlist
+  Original Cell name SPI_Data_Get
+     Instance path:  SPI1.I2C_ADDR_REGS[9].addr_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3AX        7         1.6
+                           ORCALUT4        1         0.0
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL            10           
+----------------------------------------------------------------------
+Report for cell SPI_Data_Get_14.netlist
+  Original Cell name SPI_Data_Get
+     Instance path:  SPI1.I2C_ADDR_REGS[0].addr_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3AX        7         1.6
+                           ORCALUT4        8         0.3
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL            17           
+----------------------------------------------------------------------
+Report for cell SPI_Data_Get_15.netlist
+  Original Cell name SPI_Data_Get
+     Instance path:  SPI1.I2C_ADDR_REGS[7].addr_inst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1P3AX        7         1.6
+                           ORCALUT4        1         0.0
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL            10           
+----------------------------------------------------------------------
+Report for cell One_Shot_Rst_V2_10s_4s.netlist
+     Instance path:  SPI1.DOXP_rst
+                                          Cell usage:
+                               cell       count    Res Usage(%)
+                            FD1S3IX        5         9.8
+                           ORCALUT4       24         0.9
+                                VHI        1         2.0
+                                VLO        1         2.0
+                            
+                         TOTAL            31           

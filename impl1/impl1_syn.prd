@@ -1,0 +1,13 @@
+#--  Synopsys, Inc.
+#--  Version R-2021.03L-SP1
+#--  Project file F:\wu\LATTICE\IICxN\impl1\impl1_syn.prd
+#--  Written on Tue Sep 30 15:40:13 2025
+
+#
+### Watch Implementation type ###
+#
+watch_impl -all
+#
+### Watch Implementation properties ###
+#
+watch_prop -clear

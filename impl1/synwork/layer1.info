@@ -1,0 +1,1 @@
+|i2c_master|parameter input_clk 2080000;,parameter bus_clk 20000;|

@@ -1,0 +1,56 @@
+@N: MF916 |Option synthesis_strategy=base is enabled. 
+@N: MF248 |Running in 64-bit mode.
+@N: MF666 |Clock conversion enabled. (Command "set_option -fix_gated_and_generated_clocks 1" in the project file.)
+@N: FX493 |Applying initial value "0" on instance scl_ena.
+@N: FX493 |Applying initial value "111" on instance bit_cnt[2:0].
+@N: FX493 |Applying initial value "1" on instance sda_int.
+@N: FX493 |Applying initial value "0" on instance stretch.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[1:0] (in view: work.i2c_temp_sensor_15(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[3] (in view: work.i2c_temp_sensor_15(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[1:0] (in view: work.i2c_temp_sensor_14(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[3] (in view: work.i2c_temp_sensor_14(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[1:0] (in view: work.i2c_temp_sensor_13(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[3] (in view: work.i2c_temp_sensor_13(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[1:0] (in view: work.i2c_temp_sensor_12(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[3] (in view: work.i2c_temp_sensor_12(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[1:0] (in view: work.i2c_temp_sensor_11(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[3] (in view: work.i2c_temp_sensor_11(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[1:0] (in view: work.i2c_temp_sensor_10(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[3] (in view: work.i2c_temp_sensor_10(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[1:0] (in view: work.i2c_temp_sensor_9(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[3] (in view: work.i2c_temp_sensor_9(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[1:0] (in view: work.i2c_temp_sensor_8(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[3] (in view: work.i2c_temp_sensor_8(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[1:0] (in view: work.i2c_temp_sensor_7(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[3] (in view: work.i2c_temp_sensor_7(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[1:0] (in view: work.i2c_temp_sensor_6(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[3] (in view: work.i2c_temp_sensor_6(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[1:0] (in view: work.i2c_temp_sensor_5(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[3] (in view: work.i2c_temp_sensor_5(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[1:0] (in view: work.i2c_temp_sensor_4(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[3] (in view: work.i2c_temp_sensor_4(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[1:0] (in view: work.i2c_temp_sensor_3(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[3] (in view: work.i2c_temp_sensor_3(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[1:0] (in view: work.i2c_temp_sensor_2(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[3] (in view: work.i2c_temp_sensor_2(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[1:0] (in view: work.i2c_temp_sensor_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[3] (in view: work.i2c_temp_sensor_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[1:0] (in view: work.i2c_temp_sensor_0(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Before_Error_S_1[3] (in view: work.i2c_temp_sensor_0(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Finish_State[9:0] (in view: work.i2c_temp_sensor_1(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Finish_State[9:0] (in view: work.i2c_temp_sensor_2(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Finish_State[9:0] (in view: work.i2c_temp_sensor_3(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Finish_State[9:0] (in view: work.i2c_temp_sensor_4(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Finish_State[9:0] (in view: work.i2c_temp_sensor_5(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Finish_State[9:0] (in view: work.i2c_temp_sensor_6(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Finish_State[9:0] (in view: work.i2c_temp_sensor_7(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Finish_State[9:0] (in view: work.i2c_temp_sensor_8(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Finish_State[9:0] (in view: work.i2c_temp_sensor_9(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Finish_State[9:0] (in view: work.i2c_temp_sensor_10(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Finish_State[9:0] (in view: work.i2c_temp_sensor_11(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Finish_State[9:0] (in view: work.i2c_temp_sensor_12(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Finish_State[9:0] (in view: work.i2c_temp_sensor_13(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Finish_State[9:0] (in view: work.i2c_temp_sensor_14(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":86:0:86:5|Removing sequential instance Finish_State[9:0] (in view: work.i2c_temp_sensor_15(verilog)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: FX1184 |Applying syn_allowed_resources blockrams=10 on top level netlist Top_V 
+@N: FX1143 |Skipping assigning INTERNAL_VREF to iobanks, because the table of mapping from pin to iobank is not initialized.

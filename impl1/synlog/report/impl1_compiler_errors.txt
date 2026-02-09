@@ -1,0 +1,3 @@
+@E: CL172 :"F:\wu\LATTICE\IICxN\impl1\source\spi.v":48:10:48:21|Only one always block can assign a given variable data_in_last[31:0]
+@E::Errors while synthesizing top module Top_V.
+

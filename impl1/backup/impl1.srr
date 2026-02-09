@@ -1,0 +1,801 @@
+#Build: Synplify Pro (R) R-2021.03L-SP1, Build 093R, Aug 10 2021
+#install: C:\lscc\diamond\3.12\synpbase
+#OS: Windows 8 6.2
+#Hostname: WOONDER-PC
+
+# Mon Jul 14 09:46:52 2025
+
+#Implementation: impl1
+
+
+Copyright (C) 1994-2021 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: R-2021.03L-SP1
+Install: C:\lscc\diamond\3.12\synpbase
+OS: Windows 6.2
+
+Hostname: WOONDER-PC
+
+Implementation : impl1
+Synopsys HDL Compiler, Version comp202103synp2, Build 093R, Built Aug 10 2021 09:15:36, @
+
+@N|Running in 64-bit mode
+###########################################################[
+
+Copyright (C) 1994-2021 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: R-2021.03L-SP1
+Install: C:\lscc\diamond\3.12\synpbase
+OS: Windows 6.2
+
+Hostname: WOONDER-PC
+
+Implementation : impl1
+Synopsys VHDL Compiler, Version comp202103synp2, Build 093R, Built Aug 10 2021 09:15:36, @
+
+@N|Running in 64-bit mode
+@N:"F:\wu\LATTICE\IICxN\CY22150\i2c_top.vhd":5:7:5:13|Top entity is set to i2c_top.
+@N: CD140 :	| Using the VHDL 1993 Standard for file 'F:\wu\LATTICE\IICxN\CY22150\clk_src.vhd'.
+@N: CD140 :	| Using the VHDL 1993 Standard for file 'F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd'.
+@N: CD140 :	| Using the VHDL 1993 Standard for file 'F:\wu\LATTICE\IICxN\CY22150\i2c_top.vhd'.
+VHDL syntax check successful!
+
+At c_vhdl Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 89MB peak: 89MB)
+
+
+Process completed successfully.
+# Mon Jul 14 09:46:53 2025
+
+###########################################################]
+###########################################################[
+
+Copyright (C) 1994-2021 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: R-2021.03L-SP1
+Install: C:\lscc\diamond\3.12\synpbase
+OS: Windows 6.2
+
+Hostname: WOONDER-PC
+
+Implementation : impl1
+Synopsys Verilog Compiler, Version comp202103synp2, Build 093R, Built Aug 10 2021 09:15:36, @
+
+@N|Running in 64-bit mode
+@N: CG1349 :	| Running Verilog Compiler in System Verilog mode
+
+@N: CG1350 :	| Running Verilog Compiler in Multiple File Compilation Unit mode
+
+@I::"C:\lscc\diamond\3.12\synpbase\lib\lucent\machxo2.v" (library work)
+@I::"C:\lscc\diamond\3.12\synpbase\lib\lucent\pmi_def.v" (library work)
+@I::"C:\lscc\diamond\3.12\synpbase\lib\vlog\hypermods.v" (library __hyper__lib__)
+@I::"C:\lscc\diamond\3.12\synpbase\lib\vlog\umr_capim.v" (library snps_haps)
+@I::"C:\lscc\diamond\3.12\synpbase\lib\vlog\scemi_objects.v" (library snps_haps)
+@I::"C:\lscc\diamond\3.12\synpbase\lib\vlog\scemi_pipes.svh" (library snps_haps)
+@I::"F:\wu\LATTICE\IICxN\Top.v" (library work)
+@I::"F:\wu\LATTICE\IICxN\impl1\source\One_Shot_Rst.v" (library work)
+@I::"F:\wu\LATTICE\IICxN\impl1\source\spi.v" (library work)
+@W: CG921 :"F:\wu\LATTICE\IICxN\impl1\source\spi.v":238:5:238:21|Power_Ctr_RstOnce is already declared in this scope.
+@I::"F:\wu\LATTICE\IICxN\impl1\source\SPI_Data_Get.v" (library work)
+Verilog syntax check successful!
+
+At c_ver Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 91MB peak: 91MB)
+
+
+Process completed successfully.
+# Mon Jul 14 09:46:53 2025
+
+###########################################################]
+###########################################################[
+@N:"F:\wu\LATTICE\IICxN\CY22150\clk_src.vhd":25:7:25:13|Top entity is set to CLK_SRC.
+@N: CD140 :	| Using the VHDL 1993 Standard for file 'F:\wu\LATTICE\IICxN\CY22150\clk_src.vhd'.
+@N: CD140 :	| Using the VHDL 1993 Standard for file 'F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd'.
+@N: CD140 :	| Using the VHDL 1993 Standard for file 'F:\wu\LATTICE\IICxN\CY22150\i2c_top.vhd'.
+VHDL syntax check successful!
+@N: CD630 :"F:\wu\LATTICE\IICxN\CY22150\clk_src.vhd":25:7:25:13|Synthesizing work.clk_src.arch.
+@N: CD231 :"F:\wu\LATTICE\IICxN\CY22150\clk_src.vhd":44:21:44:22|Using onehot encoding for type pll_state. For example, enumeration kd is mapped to "10000".
+@N: CD233 :"F:\wu\LATTICE\IICxN\CY22150\clk_src.vhd":50:18:50:19|Using sequential encoding for type sm.
+Post processing for work.clk_src.arch
+Running optimization stage 1 on CLK_SRC .......
+Finished optimization stage 1 on CLK_SRC (CPU Time 0h:00m:00s, Memory Used current: 91MB peak: 92MB)
+Running optimization stage 2 on CLK_SRC .......
+@W: CL190 :"F:\wu\LATTICE\IICxN\CY22150\clk_src.vhd":60:5:60:6|Optimizing register bit TM(24) to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"F:\wu\LATTICE\IICxN\CY22150\clk_src.vhd":112:5:112:6|Optimizing register bit cnt(21) to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"F:\wu\LATTICE\IICxN\CY22150\clk_src.vhd":112:5:112:6|Optimizing register bit cnt(22) to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"F:\wu\LATTICE\IICxN\CY22150\clk_src.vhd":112:5:112:6|Optimizing register bit cnt(23) to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"F:\wu\LATTICE\IICxN\CY22150\clk_src.vhd":112:5:112:6|Optimizing register bit cnt(24) to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL279 :"F:\wu\LATTICE\IICxN\CY22150\clk_src.vhd":112:5:112:6|Pruning register bits 24 to 21 of cnt(24 downto 0). If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL260 :"F:\wu\LATTICE\IICxN\CY22150\clk_src.vhd":60:5:60:6|Pruning register bit 24 of TM(24 downto 0). If this is not the intended behavior, drive the input with valid values, or an input from the top level.
+@N: CL201 :"F:\wu\LATTICE\IICxN\CY22150\clk_src.vhd":112:5:112:6|Trying to extract state machine for register DS.
+Extracted state machine for register DS
+State machine has 5 reachable states with original encodings of:
+   00001
+   00010
+   00100
+   01000
+   10000
+Finished optimization stage 2 on CLK_SRC (CPU Time 0h:00m:00s, Memory Used current: 93MB peak: 93MB)
+
+For a summary of runtime and memory usage per design unit, please see file:
+==========================================================
+@L: F:\wu\LATTICE\IICxN\impl1\synwork\layer0.rt.csv
+
+
+At c_vhdl Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 92MB peak: 93MB)
+
+
+Process completed successfully.
+# Mon Jul 14 09:46:54 2025
+
+###########################################################]
+###########################################################[
+
+Copyright (C) 1994-2021 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: R-2021.03L-SP1
+Install: C:\lscc\diamond\3.12\synpbase
+OS: Windows 6.2
+
+Hostname: WOONDER-PC
+
+Implementation : impl1
+Synopsys Synopsys Netlist Linker, Version comp202103synp2, Build 093R, Built Aug 10 2021 09:15:36, @
+
+@N|Running in 64-bit mode
+
+At syn_nfilter Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 92MB peak: 92MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Mon Jul 14 09:46:54 2025
+
+###########################################################]
+
+For a summary of runtime and memory usage for all design units, please see file:
+==========================================================
+@L: F:\wu\LATTICE\IICxN\impl1\synwork\impl1_comp.rt.csv
+
+@END
+
+At c_hdl Exit (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:00s; Memory used current: 25MB peak: 25MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Mon Jul 14 09:46:54 2025
+
+###########################################################]
+###########################################################[
+
+Copyright (C) 1994-2021 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: R-2021.03L-SP1
+Install: C:\lscc\diamond\3.12\synpbase
+OS: Windows 6.2
+
+Hostname: WOONDER-PC
+
+Implementation : impl1
+Synopsys Synopsys Netlist Linker, Version comp202103synp2, Build 093R, Built Aug 10 2021 09:15:36, @
+
+@N|Running in 64-bit mode
+
+At syn_nfilter Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 91MB peak: 92MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Mon Jul 14 09:46:56 2025
+
+###########################################################]
+Premap Report
+
+# Mon Jul 14 09:46:56 2025
+
+
+Copyright (C) 1994-2021 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: R-2021.03L-SP1
+Install: C:\lscc\diamond\3.12\synpbase
+OS: Windows 6.2
+
+Hostname: WOONDER-PC
+
+Implementation : impl1
+Synopsys Lattice Technology Pre-mapping, Version map202103lat, Build 070R, Built Oct  6 2021 11:12:38, @
+
+
+Mapper Startup Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 119MB peak: 119MB)
+
+
+Done reading skeleton netlist (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 123MB peak: 131MB)
+
+@A: MF827 |No constraint file specified.
+@L: F:\wu\LATTICE\IICxN\impl1\impl1_scck.rpt 
+See clock summary report "F:\wu\LATTICE\IICxN\impl1\impl1_scck.rpt"
+@N: MF916 |Option synthesis_strategy=base is enabled. 
+@N: MF248 |Running in 64-bit mode.
+@N: MF666 |Clock conversion enabled. (Command "set_option -fix_gated_and_generated_clocks 1" in the project file.)
+
+Design Input Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 126MB peak: 131MB)
+
+
+Mapper Initialization Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 126MB peak: 131MB)
+
+
+Start loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 139MB peak: 139MB)
+
+
+Finished loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 139MB peak: 141MB)
+
+Encoding state machine DS[0:4] (in view: work.CLK_SRC(arch))
+original code -> new code
+   00001 -> 00001
+   00010 -> 00010
+   00100 -> 00100
+   01000 -> 01000
+   10000 -> 10000
+
+Starting clock optimization phase (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:00s; Memory used current: 173MB peak: 173MB)
+
+
+Finished clock optimization phase (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:00s; Memory used current: 174MB peak: 174MB)
+
+
+Starting clock optimization report phase (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:00s; Memory used current: 174MB peak: 174MB)
+
+
+Finished clock optimization report phase (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:00s; Memory used current: 174MB peak: 174MB)
+
+@N: FX1184 |Applying syn_allowed_resources blockrams=2 on top level netlist CLK_SRC 
+
+Finished netlist restructuring (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:00s; Memory used current: 174MB peak: 175MB)
+
+
+
+Clock Summary
+******************
+
+          Start           Requested     Requested     Clock        Clock                     Clock
+Level     Clock           Frequency     Period        Type         Group                     Load 
+--------------------------------------------------------------------------------------------------
+0 -       CLK_SRC|CLK     4.1 MHz       240.987       inferred     Autoconstr_clkgroup_0     109  
+==================================================================================================
+
+
+
+Clock Load Summary
+***********************
+
+                Clock     Source        Clock Pin       Non-clock Pin     Non-clock Pin    
+Clock           Load      Pin           Seq Example     Seq Example       Comb Example     
+-------------------------------------------------------------------------------------------
+CLK_SRC|CLK     109       CLK(port)     PLL_SDA.C       -                 un1_clk.I[0](inv)
+===========================================================================================
+
+@W: MT529 :"f:\wu\lattice\iicxn\cy22150\clk_src.vhd":112:5:112:6|Found inferred clock CLK_SRC|CLK which controls 109 sequential elements including DS[0]. This clock has no specified timing constraint which may prevent conversion of gated or generated clocks and may adversely impact design performance. 
+
+ICG Latch Removal Summary:
+Number of ICG latches removed: 0
+Number of ICG latches not removed:	0
+For details review file gcc_ICG_report.rpt
+
+
+@S |Clock Optimization Summary
+
+
+
+#### START OF PREMAP CLOCK OPTIMIZATION REPORT #####[
+
+1 non-gated/non-generated clock tree(s) driving 109 clock pin(s) of sequential element(s)
+0 gated/generated clock tree(s) driving 0 clock pin(s) of sequential element(s)
+0 instances converted, 0 sequential instances remain driven by gated/generated clocks
+
+=========================== Non-Gated/Non-Generated Clocks ============================
+Clock Tree ID     Driving Element     Drive Element Type     Fanout     Sample Instance
+---------------------------------------------------------------------------------------
+@KP:ckid0_0       CLK                 port                   109        TM[23:0]       
+=======================================================================================
+
+
+##### END OF CLOCK OPTIMIZATION REPORT ######
+
+@N: FX1143 |Skipping assigning INTERNAL_VREF to iobanks, because the table of mapping from pin to iobank is not initialized.
+Finished Pre Mapping Phase.
+
+Starting constraint checker (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:00s; Memory used current: 174MB peak: 175MB)
+
+
+Finished constraint checker preprocessing (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:00s; Memory used current: 175MB peak: 175MB)
+
+
+Finished constraint checker (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:00s; Memory used current: 176MB peak: 176MB)
+
+Pre-mapping successful!
+
+At Mapper Exit (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:00s; Memory used current: 90MB peak: 176MB)
+
+Process took 0h:00m:02s realtime, 0h:00m:01s cputime
+# Mon Jul 14 09:46:58 2025
+
+###########################################################]
+Map & Optimize Report
+
+# Mon Jul 14 09:46:58 2025
+
+
+Copyright (C) 1994-2021 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: R-2021.03L-SP1
+Install: C:\lscc\diamond\3.12\synpbase
+OS: Windows 6.2
+
+Hostname: WOONDER-PC
+
+Implementation : impl1
+Synopsys Lattice Technology Mapper, Version map202103lat, Build 070R, Built Oct  6 2021 11:12:38, @
+
+
+Mapper Startup Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 119MB peak: 119MB)
+
+@N: MF916 |Option synthesis_strategy=base is enabled. 
+@N: MF248 |Running in 64-bit mode.
+@N: MF666 |Clock conversion enabled. (Command "set_option -fix_gated_and_generated_clocks 1" in the project file.)
+
+Design Input Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 120MB peak: 131MB)
+
+
+Mapper Initialization Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 121MB peak: 131MB)
+
+
+Start loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 134MB peak: 134MB)
+
+
+Finished loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 136MB peak: 138MB)
+
+
+
+Starting Optimization and Mapping (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 168MB peak: 168MB)
+
+@N: MT206 |Auto Constrain mode is enabled
+
+Finished RTL optimizations (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 172MB peak: 172MB)
+
+@N: MO231 :"f:\wu\lattice\iicxn\cy22150\clk_src.vhd":60:5:60:6|Found counter in view:work.CLK_SRC(arch) instance TM[23:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\cy22150\clk_src.vhd":112:5:112:6|Found counter in view:work.CLK_SRC(arch) instance cnt[20:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\cy22150\clk_src.vhd":112:5:112:6|Found counter in view:work.CLK_SRC(arch) instance Timer[4:0] 
+@N: MF179 :"f:\wu\lattice\iicxn\cy22150\clk_src.vhd":79:32:79:46|Found 24 by 24 bit equality operator ('==') un6_clk_db_t (in view: work.CLK_SRC(arch))
+
+Starting factoring (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:01s; Memory used current: 173MB peak: 173MB)
+
+
+Finished factoring (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:01s; Memory used current: 174MB peak: 174MB)
+
+
+Available hyper_sources - for debug and ip models
+	None Found
+
+
+Finished generic timing optimizations - Pass 1 (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:01s; Memory used current: 175MB peak: 175MB)
+
+
+Starting Early Timing Optimization (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:01s; Memory used current: 175MB peak: 176MB)
+
+
+Finished Early Timing Optimization (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:01s; Memory used current: 176MB peak: 176MB)
+
+
+Finished generic timing optimizations - Pass 2 (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:01s; Memory used current: 176MB peak: 177MB)
+
+
+Finished preparing to map (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:01s; Memory used current: 176MB peak: 177MB)
+
+
+Finished technology mapping (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:01s; Memory used current: 177MB peak: 177MB)
+
+Pass		 CPU time		Worst Slack		Luts / Registers
+------------------------------------------------------------
+   1		0h:00m:01s		    -2.12ns		 140 /       109
+   2		0h:00m:01s		    -2.12ns		 139 /       109
+   3		0h:00m:01s		    -1.79ns		 139 /       109
+   4		0h:00m:01s		    -2.12ns		 138 /       109
+   5		0h:00m:01s		    -2.12ns		 138 /       109
+   6		0h:00m:01s		    -2.52ns		 138 /       109
+   7		0h:00m:01s		    -1.79ns		 138 /       109
+@N: FX271 :"f:\wu\lattice\iicxn\cy22150\clk_src.vhd":66:12:66:15|Replicating instance TS_5_mb_mb[0] (in view: work.CLK_SRC(arch)) with 2 loads 1 time(s) to improve timing.
+Timing driven replication report
+Added 0 Registers via timing driven replication
+Added 1 LUTs via timing driven replication
+
+   8		0h:00m:01s		    -1.74ns		 140 /       109
+
+
+   9		0h:00m:01s		    -1.74ns		 139 /       109
+
+Finished technology timing optimizations and critical path resynthesis (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:01s; Memory used current: 177MB peak: 178MB)
+
+@N: FX164 |The option to pack registers in the IOB has not been specified. Please set syn_useioff attribute.  
+
+Finished restoring hierarchy (Real Time elapsed 0h:00m:04s; CPU Time elapsed 0h:00m:01s; Memory used current: 178MB peak: 178MB)
+
+
+Start Writing Netlists (Real Time elapsed 0h:00m:04s; CPU Time elapsed 0h:00m:01s; Memory used current: 142MB peak: 178MB)
+
+Writing Analyst data base F:\wu\LATTICE\IICxN\impl1\synwork\impl1_m.srm
+
+Finished Writing Netlist Databases (Real Time elapsed 0h:00m:04s; CPU Time elapsed 0h:00m:02s; Memory used current: 178MB peak: 178MB)
+
+Writing EDIF Netlist and constraint files
+@N: FX1056 |Writing EDF file: F:\wu\LATTICE\IICxN\impl1\impl1.edi
+@N: BW106 |Synplicity Constraint File capacitance units using default value of 1pF 
+
+Finished Writing EDIF Netlist and constraint files (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:02s; Memory used current: 183MB peak: 183MB)
+
+
+Finished Writing Netlists (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:02s; Memory used current: 183MB peak: 184MB)
+
+
+Start final timing analysis (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:02s; Memory used current: 182MB peak: 184MB)
+
+@W: MT420 |Found inferred clock CLK_SRC|CLK with period 5.30ns. Please declare a user-defined clock on port CLK.
+
+
+##### START OF TIMING REPORT #####[
+# Timing report written on Mon Jul 14 09:47:04 2025
+#
+
+
+Top view:               CLK_SRC
+Requested Frequency:    188.6 MHz
+Wire load mode:         top
+Paths requested:        5
+Constraint File(s):    
+@N: MT320 |This timing report is an estimate of place and route data. For final timing results, use the FPGA vendor place and route report.
+
+@N: MT322 |Clock constraints include only register-to-register paths associated with each individual clock.
+
+
+
+Performance Summary
+*******************
+
+
+Worst slack in design: -0.935
+
+                   Requested     Estimated     Requested     Estimated                Clock        Clock                
+Starting Clock     Frequency     Frequency     Period        Period        Slack      Type         Group                
+------------------------------------------------------------------------------------------------------------------------
+CLK_SRC|CLK        188.6 MHz     160.3 MHz     5.301         6.237         -0.935     inferred     Autoconstr_clkgroup_0
+========================================================================================================================
+
+
+
+
+
+Clock Relationships
+*******************
+
+Clocks                    |    rise  to  rise    |    fall  to  fall    |    rise  to  fall   |    fall  to  rise 
+------------------------------------------------------------------------------------------------------------------
+Starting     Ending       |  constraint  slack   |  constraint  slack   |  constraint  slack  |  constraint  slack
+------------------------------------------------------------------------------------------------------------------
+CLK_SRC|CLK  CLK_SRC|CLK  |  5.301       -0.935  |  5.301       -0.577  |  No paths    -      |  2.651       1.501
+==================================================================================================================
+ Note: 'No paths' indicates there are no paths in the design for that pair of clock edges.
+       'Diff grp' indicates that paths exist but the starting clock and ending clock are in different clock groups.
+
+
+
+Interface Information 
+*********************
+
+No IO constraint found
+
+
+
+====================================
+Detailed Report for Clock: CLK_SRC|CLK
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+             Starting                                       Arrival           
+Instance     Reference       Type        Pin     Net        Time        Slack 
+             Clock                                                            
+------------------------------------------------------------------------------
+TM[0]        CLK_SRC|CLK     FD1P3DX     Q       TM[0]      1.044       -0.935
+TM[1]        CLK_SRC|CLK     FD1P3DX     Q       TM[1]      1.044       -0.935
+TM[2]        CLK_SRC|CLK     FD1P3DX     Q       TM[2]      1.044       -0.935
+TM[3]        CLK_SRC|CLK     FD1P3DX     Q       TM[3]      1.044       -0.935
+TM[4]        CLK_SRC|CLK     FD1P3DX     Q       TM[4]      1.044       -0.935
+TM[5]        CLK_SRC|CLK     FD1P3DX     Q       TM[5]      1.044       -0.935
+TM[6]        CLK_SRC|CLK     FD1P3DX     Q       TM[6]      1.044       -0.935
+cnt[0]       CLK_SRC|CLK     FD1P3DX     Q       cnt[0]     0.972       -0.577
+cnt[1]       CLK_SRC|CLK     FD1P3DX     Q       cnt[1]     0.972       -0.434
+cnt[2]       CLK_SRC|CLK     FD1P3DX     Q       cnt[2]     0.972       -0.434
+==============================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                    Starting                                                   Required           
+Instance            Reference       Type         Pin     Net                   Time         Slack 
+                    Clock                                                                         
+--------------------------------------------------------------------------------------------------
+clk_db_T[0]         CLK_SRC|CLK     FD1P3DX      SP      clk_db_T_0_sqmuxa     4.830        -0.935
+clk_db_T_0io[1]     CLK_SRC|CLK     IFS1P3DX     SP      clk_db_T_0_sqmuxa     4.830        -0.935
+clk_db_T_0io[2]     CLK_SRC|CLK     IFS1P3DX     SP      clk_db_T_0_sqmuxa     4.830        -0.935
+clk_db_T_0io[3]     CLK_SRC|CLK     IFS1P3DX     SP      clk_db_T_0_sqmuxa     4.830        -0.935
+clk_db_T_0io[4]     CLK_SRC|CLK     IFS1P3DX     SP      clk_db_T_0_sqmuxa     4.830        -0.935
+clk_db_T_0io[5]     CLK_SRC|CLK     IFS1P3DX     SP      clk_db_T_0_sqmuxa     4.830        -0.935
+clk_db_T_0io[6]     CLK_SRC|CLK     IFS1P3DX     SP      clk_db_T_0_sqmuxa     4.830        -0.935
+clk_db_T_0io[7]     CLK_SRC|CLK     IFS1P3DX     SP      clk_db_T_0_sqmuxa     4.830        -0.935
+clk_db_T_0io[8]     CLK_SRC|CLK     IFS1P3DX     SP      clk_db_T_0_sqmuxa     4.830        -0.935
+clk_db_T_0io[9]     CLK_SRC|CLK     IFS1P3DX     SP      clk_db_T_0_sqmuxa     4.830        -0.935
+==================================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+      Requested Period:                      5.301
+    - Setup time:                            0.472
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         4.830
+
+    - Propagation time:                      5.765
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (critical) :                     -0.935
+
+    Number of logic level(s):                4
+    Starting point:                          TM[0] / Q
+    Ending point:                            clk_db_T[0] / SP
+    The start point is clocked by            CLK_SRC|CLK [rising] (rise=0.000 fall=2.651 period=5.301) on pin CK
+    The end   point is clocked by            CLK_SRC|CLK [rising] (rise=0.000 fall=2.651 period=5.301) on pin CK
+
+Instance / Net                         Pin      Pin               Arrival     No. of    
+Name                      Type         Name     Dir     Delay     Time        Fan Out(s)
+----------------------------------------------------------------------------------------
+TM[0]                     FD1P3DX      Q        Out     1.044     1.044 r     -         
+TM[0]                     Net          -        -       -         -           2         
+TS_3lto23_a1_N_4L5        ORCALUT4     A        In      0.000     1.044 r     -         
+TS_3lto23_a1_N_4L5        ORCALUT4     Z        Out     1.017     2.061 f     -         
+TS_3lto23_a1_N_4L5        Net          -        -       -         -           1         
+TS_3lto23_a1_1            ORCALUT4     D        In      0.000     2.061 f     -         
+TS_3lto23_a1_1            ORCALUT4     Z        Out     1.017     3.077 f     -         
+TS_3lto23_a1_1            Net          -        -       -         -           1         
+TS_3lto23_a1              ORCALUT4     C        In      0.000     3.077 f     -         
+TS_3lto23_a1              ORCALUT4     Z        Out     1.347     4.425 f     -         
+clk_db_T_0_sqmuxa_N_5     Net          -        -       -         -           26        
+clk_db_T_0_sqmuxa_0       ORCALUT4     D        In      0.000     4.425 f     -         
+clk_db_T_0_sqmuxa_0       ORCALUT4     Z        Out     1.341     5.765 f     -         
+clk_db_T_0_sqmuxa         Net          -        -       -         -           24        
+clk_db_T[0]               FD1P3DX      SP       In      0.000     5.765 f     -         
+========================================================================================
+
+
+Path information for path number 2: 
+      Requested Period:                      5.301
+    - Setup time:                            0.472
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         4.830
+
+    - Propagation time:                      5.765
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (critical) :                     -0.935
+
+    Number of logic level(s):                4
+    Starting point:                          TM[1] / Q
+    Ending point:                            clk_db_T[0] / SP
+    The start point is clocked by            CLK_SRC|CLK [rising] (rise=0.000 fall=2.651 period=5.301) on pin CK
+    The end   point is clocked by            CLK_SRC|CLK [rising] (rise=0.000 fall=2.651 period=5.301) on pin CK
+
+Instance / Net                         Pin      Pin               Arrival     No. of    
+Name                      Type         Name     Dir     Delay     Time        Fan Out(s)
+----------------------------------------------------------------------------------------
+TM[1]                     FD1P3DX      Q        Out     1.044     1.044 r     -         
+TM[1]                     Net          -        -       -         -           2         
+TS_3lto23_a1_N_4L5        ORCALUT4     B        In      0.000     1.044 r     -         
+TS_3lto23_a1_N_4L5        ORCALUT4     Z        Out     1.017     2.061 f     -         
+TS_3lto23_a1_N_4L5        Net          -        -       -         -           1         
+TS_3lto23_a1_1            ORCALUT4     D        In      0.000     2.061 f     -         
+TS_3lto23_a1_1            ORCALUT4     Z        Out     1.017     3.077 f     -         
+TS_3lto23_a1_1            Net          -        -       -         -           1         
+TS_3lto23_a1              ORCALUT4     C        In      0.000     3.077 f     -         
+TS_3lto23_a1              ORCALUT4     Z        Out     1.347     4.425 f     -         
+clk_db_T_0_sqmuxa_N_5     Net          -        -       -         -           26        
+clk_db_T_0_sqmuxa_0       ORCALUT4     D        In      0.000     4.425 f     -         
+clk_db_T_0_sqmuxa_0       ORCALUT4     Z        Out     1.341     5.765 f     -         
+clk_db_T_0_sqmuxa         Net          -        -       -         -           24        
+clk_db_T[0]               FD1P3DX      SP       In      0.000     5.765 f     -         
+========================================================================================
+
+
+Path information for path number 3: 
+      Requested Period:                      5.301
+    - Setup time:                            0.472
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         4.830
+
+    - Propagation time:                      5.765
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (critical) :                     -0.935
+
+    Number of logic level(s):                4
+    Starting point:                          TM[2] / Q
+    Ending point:                            clk_db_T[0] / SP
+    The start point is clocked by            CLK_SRC|CLK [rising] (rise=0.000 fall=2.651 period=5.301) on pin CK
+    The end   point is clocked by            CLK_SRC|CLK [rising] (rise=0.000 fall=2.651 period=5.301) on pin CK
+
+Instance / Net                         Pin      Pin               Arrival     No. of    
+Name                      Type         Name     Dir     Delay     Time        Fan Out(s)
+----------------------------------------------------------------------------------------
+TM[2]                     FD1P3DX      Q        Out     1.044     1.044 r     -         
+TM[2]                     Net          -        -       -         -           2         
+TS_3lto23_a1_N_2L1        ORCALUT4     A        In      0.000     1.044 r     -         
+TS_3lto23_a1_N_2L1        ORCALUT4     Z        Out     1.017     2.061 f     -         
+TS_3lto23_a1_N_2L1        Net          -        -       -         -           1         
+TS_3lto23_a1_1            ORCALUT4     C        In      0.000     2.061 f     -         
+TS_3lto23_a1_1            ORCALUT4     Z        Out     1.017     3.077 f     -         
+TS_3lto23_a1_1            Net          -        -       -         -           1         
+TS_3lto23_a1              ORCALUT4     C        In      0.000     3.077 f     -         
+TS_3lto23_a1              ORCALUT4     Z        Out     1.347     4.425 f     -         
+clk_db_T_0_sqmuxa_N_5     Net          -        -       -         -           26        
+clk_db_T_0_sqmuxa_0       ORCALUT4     D        In      0.000     4.425 f     -         
+clk_db_T_0_sqmuxa_0       ORCALUT4     Z        Out     1.341     5.765 f     -         
+clk_db_T_0_sqmuxa         Net          -        -       -         -           24        
+clk_db_T[0]               FD1P3DX      SP       In      0.000     5.765 f     -         
+========================================================================================
+
+
+Path information for path number 4: 
+      Requested Period:                      5.301
+    - Setup time:                            0.472
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         4.830
+
+    - Propagation time:                      5.765
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (critical) :                     -0.935
+
+    Number of logic level(s):                4
+    Starting point:                          TM[3] / Q
+    Ending point:                            clk_db_T[0] / SP
+    The start point is clocked by            CLK_SRC|CLK [rising] (rise=0.000 fall=2.651 period=5.301) on pin CK
+    The end   point is clocked by            CLK_SRC|CLK [rising] (rise=0.000 fall=2.651 period=5.301) on pin CK
+
+Instance / Net                         Pin      Pin               Arrival     No. of    
+Name                      Type         Name     Dir     Delay     Time        Fan Out(s)
+----------------------------------------------------------------------------------------
+TM[3]                     FD1P3DX      Q        Out     1.044     1.044 r     -         
+TM[3]                     Net          -        -       -         -           2         
+TS_3lto23_a1_N_2L1        ORCALUT4     B        In      0.000     1.044 r     -         
+TS_3lto23_a1_N_2L1        ORCALUT4     Z        Out     1.017     2.061 f     -         
+TS_3lto23_a1_N_2L1        Net          -        -       -         -           1         
+TS_3lto23_a1_1            ORCALUT4     C        In      0.000     2.061 f     -         
+TS_3lto23_a1_1            ORCALUT4     Z        Out     1.017     3.077 f     -         
+TS_3lto23_a1_1            Net          -        -       -         -           1         
+TS_3lto23_a1              ORCALUT4     C        In      0.000     3.077 f     -         
+TS_3lto23_a1              ORCALUT4     Z        Out     1.347     4.425 f     -         
+clk_db_T_0_sqmuxa_N_5     Net          -        -       -         -           26        
+clk_db_T_0_sqmuxa_0       ORCALUT4     D        In      0.000     4.425 f     -         
+clk_db_T_0_sqmuxa_0       ORCALUT4     Z        Out     1.341     5.765 f     -         
+clk_db_T_0_sqmuxa         Net          -        -       -         -           24        
+clk_db_T[0]               FD1P3DX      SP       In      0.000     5.765 f     -         
+========================================================================================
+
+
+Path information for path number 5: 
+      Requested Period:                      5.301
+    - Setup time:                            0.472
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         4.830
+
+    - Propagation time:                      5.765
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (critical) :                     -0.935
+
+    Number of logic level(s):                4
+    Starting point:                          TM[4] / Q
+    Ending point:                            clk_db_T[0] / SP
+    The start point is clocked by            CLK_SRC|CLK [rising] (rise=0.000 fall=2.651 period=5.301) on pin CK
+    The end   point is clocked by            CLK_SRC|CLK [rising] (rise=0.000 fall=2.651 period=5.301) on pin CK
+
+Instance / Net                         Pin      Pin               Arrival     No. of    
+Name                      Type         Name     Dir     Delay     Time        Fan Out(s)
+----------------------------------------------------------------------------------------
+TM[4]                     FD1P3DX      Q        Out     1.044     1.044 r     -         
+TM[4]                     Net          -        -       -         -           2         
+TS_3lto23_a1_N_2L1        ORCALUT4     C        In      0.000     1.044 r     -         
+TS_3lto23_a1_N_2L1        ORCALUT4     Z        Out     1.017     2.061 f     -         
+TS_3lto23_a1_N_2L1        Net          -        -       -         -           1         
+TS_3lto23_a1_1            ORCALUT4     C        In      0.000     2.061 f     -         
+TS_3lto23_a1_1            ORCALUT4     Z        Out     1.017     3.077 f     -         
+TS_3lto23_a1_1            Net          -        -       -         -           1         
+TS_3lto23_a1              ORCALUT4     C        In      0.000     3.077 f     -         
+TS_3lto23_a1              ORCALUT4     Z        Out     1.347     4.425 f     -         
+clk_db_T_0_sqmuxa_N_5     Net          -        -       -         -           26        
+clk_db_T_0_sqmuxa_0       ORCALUT4     D        In      0.000     4.425 f     -         
+clk_db_T_0_sqmuxa_0       ORCALUT4     Z        Out     1.341     5.765 f     -         
+clk_db_T_0_sqmuxa         Net          -        -       -         -           24        
+clk_db_T[0]               FD1P3DX      SP       In      0.000     5.765 f     -         
+========================================================================================
+
+
+
+##### END OF TIMING REPORT #####]
+
+Timing exceptions that could not be applied
+
+Finished final timing analysis (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:02s; Memory used current: 183MB peak: 184MB)
+
+
+Finished timing report (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:02s; Memory used current: 183MB peak: 184MB)
+
+---------------------------------------
+Resource Usage Report
+Part: lcmxo2_640hc-4
+
+Register bits: 109 of 640 (17%)
+PIC Latch:       0
+I/O cells:       30
+
+
+Details:
+CCU2D:          34
+FD1P3DX:        75
+FD1S3BX:        2
+FD1S3DX:        6
+GSR:            1
+IB:             26
+IFS1P3DX:       24
+INV:            3
+OB:             4
+OFS1P3DX:       2
+ORCALUT4:       137
+PUR:            1
+VHI:            1
+VLO:            1
+Mapper successful!
+
+At Mapper Exit (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:02s; Memory used current: 67MB peak: 184MB)
+
+Process took 0h:00m:06s realtime, 0h:00m:02s cputime
+# Mon Jul 14 09:47:04 2025
+
+###########################################################]

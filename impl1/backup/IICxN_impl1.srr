@@ -1,0 +1,1598 @@
+#Build: Synplify Pro (R) R-2021.03L-SP1, Build 093R, Aug 10 2021
+#install: C:\lscc\diamond\3.12\synpbase
+#OS: Windows 8 6.2
+#Hostname: WOONDER-PC
+
+# Mon Jul 14 10:42:43 2025
+
+#Implementation: impl1
+
+
+Copyright (C) 1994-2021 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: R-2021.03L-SP1
+Install: C:\lscc\diamond\3.12\synpbase
+OS: Windows 6.2
+
+Hostname: WOONDER-PC
+
+Implementation : impl1
+Synopsys HDL Compiler, Version comp202103synp2, Build 093R, Built Aug 10 2021 09:15:36, @
+
+@N|Running in 64-bit mode
+###########################################################[
+
+Copyright (C) 1994-2021 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: R-2021.03L-SP1
+Install: C:\lscc\diamond\3.12\synpbase
+OS: Windows 6.2
+
+Hostname: WOONDER-PC
+
+Implementation : impl1
+Synopsys VHDL Compiler, Version comp202103synp2, Build 093R, Built Aug 10 2021 09:15:36, @
+
+@N|Running in 64-bit mode
+@N:"F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd":36:7:36:16|Top entity is set to i2c_master.
+@N: CD140 :	| Using the VHDL 1993 Standard for file 'F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd'.
+VHDL syntax check successful!
+
+At c_vhdl Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 88MB peak: 88MB)
+
+
+Process completed successfully.
+# Mon Jul 14 10:42:43 2025
+
+###########################################################]
+###########################################################[
+
+Copyright (C) 1994-2021 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: R-2021.03L-SP1
+Install: C:\lscc\diamond\3.12\synpbase
+OS: Windows 6.2
+
+Hostname: WOONDER-PC
+
+Implementation : impl1
+Synopsys Verilog Compiler, Version comp202103synp2, Build 093R, Built Aug 10 2021 09:15:36, @
+
+@N|Running in 64-bit mode
+@I::"C:\lscc\diamond\3.12\synpbase\lib\lucent\machxo2.v" (library work)
+@I::"C:\lscc\diamond\3.12\synpbase\lib\lucent\pmi_def.v" (library work)
+@I::"C:\lscc\diamond\3.12\synpbase\lib\vlog\hypermods.v" (library __hyper__lib__)
+@I::"C:\lscc\diamond\3.12\synpbase\lib\vlog\umr_capim.v" (library snps_haps)
+@I::"C:\lscc\diamond\3.12\synpbase\lib\vlog\scemi_objects.v" (library snps_haps)
+@I::"C:\lscc\diamond\3.12\synpbase\lib\vlog\scemi_pipes.svh" (library snps_haps)
+@I::"F:\wu\LATTICE\IICxN\Top.v" (library work)
+@I::"F:\wu\LATTICE\IICxN\impl1\source\spi.v" (library work)
+@W: CG921 :"F:\wu\LATTICE\IICxN\impl1\source\spi.v":285:11:285:17|Data_sy is already declared in this scope.
+@I::"F:\wu\LATTICE\IICxN\i2c_top.v" (library work)
+@W: CG1249 :"F:\wu\LATTICE\IICxN\i2c_top.v":36:5:36:8|Redeclaration of implicit signal busy
+@W: CG1249 :"F:\wu\LATTICE\IICxN\i2c_top.v":39:11:39:16|Redeclaration of implicit signal data_o
+@W: CG1249 :"F:\wu\LATTICE\IICxN\i2c_top.v":40:5:40:13|Redeclaration of implicit signal ack_error
+Verilog syntax check successful!
+
+At c_ver Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 90MB peak: 91MB)
+
+
+Process completed successfully.
+# Mon Jul 14 10:42:43 2025
+
+###########################################################]
+###########################################################[
+@I::"C:\lscc\diamond\3.12\synpbase\lib\lucent\machxo2.v" (library work)
+@I::"C:\lscc\diamond\3.12\synpbase\lib\lucent\pmi_def.v" (library work)
+@I::"C:\lscc\diamond\3.12\synpbase\lib\vlog\hypermods.v" (library __hyper__lib__)
+@I::"C:\lscc\diamond\3.12\synpbase\lib\vlog\umr_capim.v" (library snps_haps)
+@I::"C:\lscc\diamond\3.12\synpbase\lib\vlog\scemi_objects.v" (library snps_haps)
+@I::"C:\lscc\diamond\3.12\synpbase\lib\vlog\scemi_pipes.svh" (library snps_haps)
+@I::"F:\wu\LATTICE\IICxN\Top.v" (library work)
+@I::"F:\wu\LATTICE\IICxN\impl1\source\spi.v" (library work)
+@W: CG921 :"F:\wu\LATTICE\IICxN\impl1\source\spi.v":285:11:285:17|Data_sy is already declared in this scope.
+@I::"F:\wu\LATTICE\IICxN\i2c_top.v" (library work)
+@W: CG1249 :"F:\wu\LATTICE\IICxN\i2c_top.v":36:5:36:8|Redeclaration of implicit signal busy
+@W: CG1249 :"F:\wu\LATTICE\IICxN\i2c_top.v":39:11:39:16|Redeclaration of implicit signal data_o
+@W: CG1249 :"F:\wu\LATTICE\IICxN\i2c_top.v":40:5:40:13|Redeclaration of implicit signal ack_error
+Verilog syntax check successful!
+Options changed - recompiling
+@N: CG364 :"F:\wu\LATTICE\IICxN\impl1\source\spi.v":1:7:1:9|Synthesizing module SPI in library work.
+@W: CG360 :"F:\wu\LATTICE\IICxN\impl1\source\spi.v":11:0:11:6|Removing wire Data_sy, as there is no assignment to it.
+@W: CG360 :"F:\wu\LATTICE\IICxN\impl1\source\spi.v":16:0:16:7|Removing wire OCP_Time, as there is no assignment to it.
+@W: CG360 :"F:\wu\LATTICE\IICxN\impl1\source\spi.v":17:0:17:7|Removing wire OVP_Time, as there is no assignment to it.
+@W: CG360 :"F:\wu\LATTICE\IICxN\impl1\source\spi.v":18:0:18:6|Removing wire ACH_OFF, as there is no assignment to it.
+@W: CG360 :"F:\wu\LATTICE\IICxN\impl1\source\spi.v":20:0:20:16|Removing wire Power_Ctr_RstOnce, as there is no assignment to it.
+@W: CG360 :"F:\wu\LATTICE\IICxN\impl1\source\spi.v":21:0:21:10|Removing wire time_update, as there is no assignment to it.
+Running optimization stage 1 on SPI .......
+@W: CL318 :"F:\wu\LATTICE\IICxN\impl1\source\spi.v":11:0:11:6|*Output Data_sy has undriven bits; assigning undriven bits to 'Z'.  Simulation mismatch possible. Assign all bits of the output.
+@W: CL318 :"F:\wu\LATTICE\IICxN\impl1\source\spi.v":35:7:35:14|*Output DEBUG_EN has undriven bits; assigning undriven bits to 'Z'.  Simulation mismatch possible. Assign all bits of the output.
+@W: CL318 :"F:\wu\LATTICE\IICxN\impl1\source\spi.v":16:0:16:7|*Output OCP_Time has undriven bits; assigning undriven bits to 'Z'.  Simulation mismatch possible. Assign all bits of the output.
+@W: CL318 :"F:\wu\LATTICE\IICxN\impl1\source\spi.v":17:0:17:7|*Output OVP_Time has undriven bits; assigning undriven bits to 'Z'.  Simulation mismatch possible. Assign all bits of the output.
+@W: CL318 :"F:\wu\LATTICE\IICxN\impl1\source\spi.v":18:0:18:6|*Output ACH_OFF has undriven bits; assigning undriven bits to 'Z'.  Simulation mismatch possible. Assign all bits of the output.
+@W: CL318 :"F:\wu\LATTICE\IICxN\impl1\source\spi.v":20:0:20:16|*Output Power_Ctr_RstOnce has undriven bits; assigning undriven bits to 'Z'.  Simulation mismatch possible. Assign all bits of the output.
+@W: CL318 :"F:\wu\LATTICE\IICxN\impl1\source\spi.v":21:0:21:10|*Output time_update has undriven bits; assigning undriven bits to 'Z'.  Simulation mismatch possible. Assign all bits of the output.
+Finished optimization stage 1 on SPI (CPU Time 0h:00m:00s, Memory Used current: 96MB peak: 101MB)
+@N: CG364 :"F:\wu\LATTICE\IICxN\Top.v":1:7:1:11|Synthesizing module Top_V in library work.
+@N: CG364 :"F:\wu\LATTICE\IICxN\i2c_top.v":1:7:1:13|Synthesizing module i2c_top in library work.
+@W: CG532 :"F:\wu\LATTICE\IICxN\i2c_top.v":53:0:53:6|Within an initial block, only Verilog force statements and memory initialization statements and initialization of entire variable are recognized, and all other content is ignored. Simulation mismatch may occur
+@W: CG204 :"F:\wu\LATTICE\IICxN\i2c_top.v":53:0:53:6|Within an initial block, memory initialization statements of entire variable and nested loops are not recognized. Simulation mismatch may occur
+@N: CG794 :"F:\wu\LATTICE\IICxN\i2c_top.v":21:11:21:22|Using module i2c_master from library work
+@W: CG133 :"F:\wu\LATTICE\IICxN\i2c_top.v":83:10:83:17|Object read_num is declared but not assigned. Either assign a value or remove the declaration.
+@W: CG133 :"F:\wu\LATTICE\IICxN\i2c_top.v":86:4:86:10|Object read_go is declared but not assigned. Either assign a value or remove the declaration.
+Running optimization stage 1 on i2c_top .......
+@W: CL265 :"F:\wu\LATTICE\IICxN\i2c_top.v":129:0:129:5|Removing unused bit 7 of addr_var[7:0]. Either assign all bits or reduce the width of the signal.
+@W: CL190 :"F:\wu\LATTICE\IICxN\i2c_top.v":129:0:129:5|Optimizing register bit rw to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL169 :"F:\wu\LATTICE\IICxN\i2c_top.v":129:0:129:5|Pruning unused register rw. Make sure that there are no unused intermediate registers.
+Finished optimization stage 1 on i2c_top (CPU Time 0h:00m:00s, Memory Used current: 100MB peak: 101MB)
+@W: CS263 :"F:\wu\LATTICE\IICxN\Top.v":71:9:71:11|Port-width mismatch for port OCP. The port definition is 32 bits, but the actual port connection bit width is 4. Adjust either the definition or the instantiation of this port.
+@W: CS263 :"F:\wu\LATTICE\IICxN\Top.v":72:9:72:11|Port-width mismatch for port OVP. The port definition is 32 bits, but the actual port connection bit width is 2. Adjust either the definition or the instantiation of this port.
+@W: CG1273 :"F:\wu\LATTICE\IICxN\Top.v":63:14:63:21|An input port (port DEBUG_EN) is the target of an assignment - please check if this is intentional
+@W: CG1273 :"F:\wu\LATTICE\IICxN\Top.v":65:14:65:21|An input port (port OCP_Time) is the target of an assignment - please check if this is intentional
+@W: CG1273 :"F:\wu\LATTICE\IICxN\Top.v":66:14:66:21|An input port (port OVP_Time) is the target of an assignment - please check if this is intentional
+@W: CG1273 :"F:\wu\LATTICE\IICxN\Top.v":67:13:67:19|An input port (port ACH_OFF) is the target of an assignment - please check if this is intentional
+@W: CS263 :"F:\wu\LATTICE\IICxN\Top.v":68:13:68:19|Port-width mismatch for port V_START. The port definition is 8 bits, but the actual port connection bit width is 2. Adjust either the definition or the instantiation of this port.
+@W: CG1273 :"F:\wu\LATTICE\IICxN\Top.v":68:13:68:19|An input port (port V_START) is the target of an assignment - please check if this is intentional
+@W: CG1273 :"F:\wu\LATTICE\IICxN\Top.v":69:23:69:39|An input port (port Power_Ctr_RstOnce) is the target of an assignment - please check if this is intentional
+@W: CG1273 :"F:\wu\LATTICE\IICxN\Top.v":70:17:70:27|An input port (port time_update) is the target of an assignment - please check if this is intentional
+@W: CG360 :"F:\wu\LATTICE\IICxN\Top.v":32:22:32:24|Removing wire OCP, as there is no assignment to it.
+@W: CG360 :"F:\wu\LATTICE\IICxN\Top.v":33:22:33:24|Removing wire OVP, as there is no assignment to it.
+Running optimization stage 1 on Top_V .......
+@W: CL318 :"F:\wu\LATTICE\IICxN\Top.v":32:22:32:24|*Output OCP has undriven bits; assigning undriven bits to 'Z'.  Simulation mismatch possible. Assign all bits of the output.
+@W: CL318 :"F:\wu\LATTICE\IICxN\Top.v":33:22:33:24|*Output OVP has undriven bits; assigning undriven bits to 'Z'.  Simulation mismatch possible. Assign all bits of the output.
+Finished optimization stage 1 on Top_V (CPU Time 0h:00m:00s, Memory Used current: 100MB peak: 101MB)
+Running optimization stage 2 on i2c_top .......
+@W: CL190 :"F:\wu\LATTICE\IICxN\i2c_top.v":129:0:129:5|Optimizing register bit cnt[10] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"F:\wu\LATTICE\IICxN\i2c_top.v":129:0:129:5|Optimizing register bit cnt[11] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"F:\wu\LATTICE\IICxN\i2c_top.v":129:0:129:5|Optimizing register bit cnt[12] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"F:\wu\LATTICE\IICxN\i2c_top.v":129:0:129:5|Optimizing register bit cnt[13] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"F:\wu\LATTICE\IICxN\i2c_top.v":129:0:129:5|Optimizing register bit cnt[14] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"F:\wu\LATTICE\IICxN\i2c_top.v":129:0:129:5|Optimizing register bit cnt[15] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"F:\wu\LATTICE\IICxN\i2c_top.v":129:0:129:5|Optimizing register bit cnt[16] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"F:\wu\LATTICE\IICxN\i2c_top.v":129:0:129:5|Optimizing register bit cnt[17] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"F:\wu\LATTICE\IICxN\i2c_top.v":129:0:129:5|Optimizing register bit cnt[18] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"F:\wu\LATTICE\IICxN\i2c_top.v":129:0:129:5|Optimizing register bit cnt[19] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"F:\wu\LATTICE\IICxN\i2c_top.v":129:0:129:5|Optimizing register bit loop_cnt[6] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL190 :"F:\wu\LATTICE\IICxN\i2c_top.v":129:0:129:5|Optimizing register bit loop_cnt[7] to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL279 :"F:\wu\LATTICE\IICxN\i2c_top.v":129:0:129:5|Pruning register bits 7 to 6 of loop_cnt[7:0]. If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@W: CL279 :"F:\wu\LATTICE\IICxN\i2c_top.v":129:0:129:5|Pruning register bits 19 to 10 of cnt[19:0]. If this is not the intended behavior, drive the inputs with valid values, or inputs from the top level.
+@N: CL201 :"F:\wu\LATTICE\IICxN\i2c_top.v":129:0:129:5|Trying to extract state machine for register iic_st.
+Extracted state machine for register iic_st
+State machine has 9 reachable states with original encodings of:
+   0000
+   0001
+   0010
+   0011
+   0100
+   0101
+   0110
+   0111
+   1000
+Finished optimization stage 2 on i2c_top (CPU Time 0h:00m:00s, Memory Used current: 101MB peak: 102MB)
+Running optimization stage 2 on Top_V .......
+@W: CL156 :"F:\wu\LATTICE\IICxN\Top.v":32:22:32:24|*Input un1_OCP[31:0] to expression [instance] has undriven bits; assigning undriven bits to 0.  Simulation mismatch possible. Assign all bits of the input.
+@W: CL156 :"F:\wu\LATTICE\IICxN\Top.v":33:22:33:24|*Input un1_OVP[31:0] to expression [instance] has undriven bits; assigning undriven bits to 0.  Simulation mismatch possible. Assign all bits of the input.
+@N: CL159 :"F:\wu\LATTICE\IICxN\Top.v":25:16:25:23|Input DEBUG_EN is unused.
+@N: CL159 :"F:\wu\LATTICE\IICxN\Top.v":26:23:26:30|Input OCP_Time is unused.
+@N: CL159 :"F:\wu\LATTICE\IICxN\Top.v":27:23:27:30|Input OVP_Time is unused.
+@N: CL159 :"F:\wu\LATTICE\IICxN\Top.v":28:22:28:28|Input ACH_OFF is unused.
+@N: CL159 :"F:\wu\LATTICE\IICxN\Top.v":29:22:29:28|Input V_START is unused.
+@N: CL159 :"F:\wu\LATTICE\IICxN\Top.v":30:16:30:32|Input Power_Ctr_RstOnce is unused.
+@N: CL159 :"F:\wu\LATTICE\IICxN\Top.v":31:16:31:26|Input time_update is unused.
+Finished optimization stage 2 on Top_V (CPU Time 0h:00m:00s, Memory Used current: 101MB peak: 102MB)
+Running optimization stage 2 on SPI .......
+@N: CL159 :"F:\wu\LATTICE\IICxN\impl1\source\spi.v":44:13:44:15|Input OCP is unused.
+Finished optimization stage 2 on SPI (CPU Time 0h:00m:00s, Memory Used current: 100MB peak: 104MB)
+
+For a summary of runtime and memory usage per design unit, please see file:
+==========================================================
+@L: F:\wu\LATTICE\IICxN\impl1\synwork\layer0.rt.csv
+
+
+At c_ver Exit (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:00s; Memory used current: 100MB peak: 104MB)
+
+
+Process completed successfully.
+# Mon Jul 14 10:42:45 2025
+
+###########################################################]
+###########################################################[
+@N:"F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd":36:7:36:16|Top entity is set to i2c_master.
+Options changed - recompiling
+@N: CD140 :	| Using the VHDL 1993 Standard for file 'F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd'.
+VHDL syntax check successful!
+@N: CD630 :"F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd":36:7:36:16|Synthesizing work.i2c_master.logic.
+@N: CD231 :"F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd":56:15:56:16|Using onehot encoding for type machine. For example, enumeration ready is mapped to "100000000".
+Post processing for work.i2c_master.logic
+Running optimization stage 1 on i2c_master .......
+@A: CL282 :"F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd":75:4:75:5|Feedback mux created for signal data_clk_prev. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd":110:4:110:5|Feedback mux created for signal data_rx[7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd":110:4:110:5|Feedback mux created for signal data_tx[7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd":110:4:110:5|Feedback mux created for signal addr_rw[7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+Finished optimization stage 1 on i2c_master (CPU Time 0h:00m:00s, Memory Used current: 92MB peak: 92MB)
+Running optimization stage 2 on i2c_master .......
+@W: CL190 :"F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd":75:4:75:5|Optimizing register bit count(5) to a constant 0. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: CL260 :"F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd":75:4:75:5|Pruning register bit 5 of count(5 downto 0). If this is not the intended behavior, drive the input with valid values, or an input from the top level.
+@N: CL201 :"F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd":110:4:110:5|Trying to extract state machine for register state.
+Extracted state machine for register state
+State machine has 9 reachable states with original encodings of:
+   000000001
+   000000010
+   000000100
+   000001000
+   000010000
+   000100000
+   001000000
+   010000000
+   100000000
+Finished optimization stage 2 on i2c_master (CPU Time 0h:00m:00s, Memory Used current: 92MB peak: 93MB)
+
+For a summary of runtime and memory usage per design unit, please see file:
+==========================================================
+@L: F:\wu\LATTICE\IICxN\impl1\synwork\layer1.rt.csv
+
+
+At c_vhdl Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 92MB peak: 93MB)
+
+
+Process completed successfully.
+# Mon Jul 14 10:42:45 2025
+
+###########################################################]
+###########################################################[
+
+Copyright (C) 1994-2021 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: R-2021.03L-SP1
+Install: C:\lscc\diamond\3.12\synpbase
+OS: Windows 6.2
+
+Hostname: WOONDER-PC
+
+Implementation : impl1
+Synopsys Synopsys Netlist Linker, Version comp202103synp2, Build 093R, Built Aug 10 2021 09:15:36, @
+
+@N|Running in 64-bit mode
+
+=======================================================================================
+For a summary of linker messages for components that did not bind, please see log file:
+@L: F:\wu\LATTICE\IICxN\impl1\synwork\IICxN_impl1_comp.linkerlog
+=======================================================================================
+
+
+At syn_nfilter Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 92MB peak: 92MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Mon Jul 14 10:42:46 2025
+
+###########################################################]
+
+For a summary of runtime and memory usage for all design units, please see file:
+==========================================================
+@L: F:\wu\LATTICE\IICxN\impl1\synwork\IICxN_impl1_comp.rt.csv
+
+@END
+
+At c_hdl Exit (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:01s; Memory used current: 24MB peak: 25MB)
+
+Process took 0h:00m:02s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Mon Jul 14 10:42:46 2025
+
+###########################################################]
+###########################################################[
+
+Copyright (C) 1994-2021 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: R-2021.03L-SP1
+Install: C:\lscc\diamond\3.12\synpbase
+OS: Windows 6.2
+
+Hostname: WOONDER-PC
+
+Implementation : impl1
+Synopsys Synopsys Netlist Linker, Version comp202103synp2, Build 093R, Built Aug 10 2021 09:15:36, @
+
+@N|Running in 64-bit mode
+
+At syn_nfilter Exit (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 92MB peak: 93MB)
+
+Process took 0h:00m:01s realtime, 0h:00m:01s cputime
+
+Process completed successfully.
+# Mon Jul 14 10:42:47 2025
+
+###########################################################]
+Premap Report
+
+# Mon Jul 14 10:42:47 2025
+
+
+Copyright (C) 1994-2021 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: R-2021.03L-SP1
+Install: C:\lscc\diamond\3.12\synpbase
+OS: Windows 6.2
+
+Hostname: WOONDER-PC
+
+Implementation : impl1
+Synopsys Lattice Technology Pre-mapping, Version map202103lat, Build 070R, Built Oct  6 2021 11:12:38, @
+
+
+Mapper Startup Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 119MB peak: 119MB)
+
+
+Done reading skeleton netlist (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 122MB peak: 131MB)
+
+@A: MF827 |No constraint file specified.
+@L: F:\wu\LATTICE\IICxN\impl1\IICxN_impl1_scck.rpt 
+See clock summary report "F:\wu\LATTICE\IICxN\impl1\IICxN_impl1_scck.rpt"
+@N: MF916 |Option synthesis_strategy=base is enabled. 
+@N: MF248 |Running in 64-bit mode.
+@N: MF666 |Clock conversion enabled. (Command "set_option -fix_gated_and_generated_clocks 1" in the project file.)
+
+Design Input Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 127MB peak: 131MB)
+
+
+Mapper Initialization Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 127MB peak: 131MB)
+
+
+Start loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 140MB peak: 140MB)
+
+
+Finished loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 141MB peak: 142MB)
+
+@N: FX493 |Applying initial value "0" on instance scl_ena.
+@W: FX474 |User-specified initial value defined for some sequential elements which can prevent optimum synthesis results from being achieved. 
+@A: FX681 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Initial value on register bit_cnt[2:0] is non-zero which can prevent the register from being packed into a block RAM or DSP.
+@N: FX493 |Applying initial value "111" on instance bit_cnt[2:0].
+@N: FX493 |Applying initial value "0" on instance stretch.
+@N: FX493 |Applying initial value "1" on instance sda_int.
+@N: MO111 :"f:\wu\lattice\iicxn\impl1\source\spi.v":18:0:18:6|Tristate driver ACH_OFF_1 (in view: work.SPI(verilog)) on net ACH_OFF_1 (in view: work.SPI(verilog)) has its enable tied to GND.
+@N: MO111 :"f:\wu\lattice\iicxn\impl1\source\spi.v":18:0:18:6|Tristate driver ACH_OFF_2 (in view: work.SPI(verilog)) on net ACH_OFF_2 (in view: work.SPI(verilog)) has its enable tied to GND.
+@N: MO111 :"f:\wu\lattice\iicxn\impl1\source\spi.v":18:0:18:6|Tristate driver ACH_OFF_3 (in view: work.SPI(verilog)) on net ACH_OFF_3 (in view: work.SPI(verilog)) has its enable tied to GND.
+@N: MO111 :"f:\wu\lattice\iicxn\impl1\source\spi.v":18:0:18:6|Tristate driver ACH_OFF_4 (in view: work.SPI(verilog)) on net ACH_OFF_4 (in view: work.SPI(verilog)) has its enable tied to GND.
+@N: MO111 :"f:\wu\lattice\iicxn\impl1\source\spi.v":35:7:35:14|Tristate driver DEBUG_EN (in view: work.SPI(verilog)) on net DEBUG_EN (in view: work.SPI(verilog)) has its enable tied to GND.
+@N: MO111 :"f:\wu\lattice\iicxn\impl1\source\spi.v":11:0:11:6|Tristate driver Data_sy_1 (in view: work.SPI(verilog)) on net Data_sy_1 (in view: work.SPI(verilog)) has its enable tied to GND.
+@N: MO111 :"f:\wu\lattice\iicxn\impl1\source\spi.v":11:0:11:6|Tristate driver Data_sy_2 (in view: work.SPI(verilog)) on net Data_sy_2 (in view: work.SPI(verilog)) has its enable tied to GND.
+@N: MO111 :"f:\wu\lattice\iicxn\impl1\source\spi.v":11:0:11:6|Tristate driver Data_sy_3 (in view: work.SPI(verilog)) on net Data_sy_3 (in view: work.SPI(verilog)) has its enable tied to GND.
+@N: MO111 :"f:\wu\lattice\iicxn\impl1\source\spi.v":11:0:11:6|Tristate driver Data_sy_4 (in view: work.SPI(verilog)) on net Data_sy_4 (in view: work.SPI(verilog)) has its enable tied to GND.
+@N: MO111 :"f:\wu\lattice\iicxn\impl1\source\spi.v":11:0:11:6|Tristate driver Data_sy_5 (in view: work.SPI(verilog)) on net Data_sy_5 (in view: work.SPI(verilog)) has its enable tied to GND.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rd[7:0] (in view: work.i2c_master_0(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rd[7:0] (in view: work.i2c_master_1(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rd[7:0] (in view: work.i2c_master_2(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rd[7:0] (in view: work.i2c_master_3(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rd[7:0] (in view: work.i2c_master_4(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rd[7:0] (in view: work.i2c_master_5(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rd[7:0] (in view: work.i2c_master_6(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rd[7:0] (in view: work.i2c_master_7(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rd[7:0] (in view: work.i2c_master_8(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rd[7:0] (in view: work.i2c_master_9(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rd[7:0] (in view: work.i2c_master_10(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rd[7:0] (in view: work.i2c_master_11(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rd[7:0] (in view: work.i2c_master_12(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rd[7:0] (in view: work.i2c_master_13(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rd[7:0] (in view: work.i2c_master_14(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rd[7:0] (in view: work.i2c_master_15(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rx[7:0] (in view: work.i2c_master_0(logic)) of type view:PrimLib.dffe(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rx[7:0] (in view: work.i2c_master_1(logic)) of type view:PrimLib.dffe(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rx[7:0] (in view: work.i2c_master_2(logic)) of type view:PrimLib.dffe(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rx[7:0] (in view: work.i2c_master_3(logic)) of type view:PrimLib.dffe(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rx[7:0] (in view: work.i2c_master_4(logic)) of type view:PrimLib.dffe(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rx[7:0] (in view: work.i2c_master_5(logic)) of type view:PrimLib.dffe(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rx[7:0] (in view: work.i2c_master_6(logic)) of type view:PrimLib.dffe(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rx[7:0] (in view: work.i2c_master_7(logic)) of type view:PrimLib.dffe(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rx[7:0] (in view: work.i2c_master_8(logic)) of type view:PrimLib.dffe(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rx[7:0] (in view: work.i2c_master_9(logic)) of type view:PrimLib.dffe(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rx[7:0] (in view: work.i2c_master_10(logic)) of type view:PrimLib.dffe(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rx[7:0] (in view: work.i2c_master_11(logic)) of type view:PrimLib.dffe(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rx[7:0] (in view: work.i2c_master_12(logic)) of type view:PrimLib.dffe(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rx[7:0] (in view: work.i2c_master_13(logic)) of type view:PrimLib.dffe(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rx[7:0] (in view: work.i2c_master_14(logic)) of type view:PrimLib.dffe(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance data_rx[7:0] (in view: work.i2c_master_15(logic)) of type view:PrimLib.dffe(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance ack_error (in view: work.i2c_master_15(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance ack_error (in view: work.i2c_master_14(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance ack_error (in view: work.i2c_master_13(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance ack_error (in view: work.i2c_master_12(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance ack_error (in view: work.i2c_master_11(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance ack_error (in view: work.i2c_master_10(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance ack_error (in view: work.i2c_master_9(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance ack_error (in view: work.i2c_master_8(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance ack_error (in view: work.i2c_master_7(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance ack_error (in view: work.i2c_master_6(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance ack_error (in view: work.i2c_master_5(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance ack_error (in view: work.i2c_master_4(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance ack_error (in view: work.i2c_master_3(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance ack_error (in view: work.i2c_master_2(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance ack_error (in view: work.i2c_master_1(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance ack_error (in view: work.i2c_master_0(logic)) of type view:PrimLib.dffre(prim) because it does not drive other instances.
+Encoding state machine state[0:8] (in view: work.i2c_master_0(logic))
+original code -> new code
+   000000001 -> 000000001
+   000000010 -> 000000010
+   000000100 -> 000000100
+   000001000 -> 000001000
+   000010000 -> 000010000
+   000100000 -> 000100000
+   001000000 -> 001000000
+   010000000 -> 010000000
+   100000000 -> 100000000
+Encoding state machine iic_st[8:0] (in view: work.i2c_top_15(verilog))
+original code -> new code
+   0000 -> 000000001
+   0001 -> 000000010
+   0010 -> 000000100
+   0011 -> 000001000
+   0100 -> 000010000
+   0101 -> 000100000
+   0110 -> 001000000
+   0111 -> 010000000
+   1000 -> 100000000
+Encoding state machine state[0:8] (in view: work.i2c_master_1(logic))
+original code -> new code
+   000000001 -> 000000001
+   000000010 -> 000000010
+   000000100 -> 000000100
+   000001000 -> 000001000
+   000010000 -> 000010000
+   000100000 -> 000100000
+   001000000 -> 001000000
+   010000000 -> 010000000
+   100000000 -> 100000000
+Encoding state machine iic_st[8:0] (in view: work.i2c_top_14(verilog))
+original code -> new code
+   0000 -> 000000001
+   0001 -> 000000010
+   0010 -> 000000100
+   0011 -> 000001000
+   0100 -> 000010000
+   0101 -> 000100000
+   0110 -> 001000000
+   0111 -> 010000000
+   1000 -> 100000000
+Encoding state machine state[0:8] (in view: work.i2c_master_2(logic))
+original code -> new code
+   000000001 -> 000000001
+   000000010 -> 000000010
+   000000100 -> 000000100
+   000001000 -> 000001000
+   000010000 -> 000010000
+   000100000 -> 000100000
+   001000000 -> 001000000
+   010000000 -> 010000000
+   100000000 -> 100000000
+Encoding state machine iic_st[8:0] (in view: work.i2c_top_13(verilog))
+original code -> new code
+   0000 -> 000000001
+   0001 -> 000000010
+   0010 -> 000000100
+   0011 -> 000001000
+   0100 -> 000010000
+   0101 -> 000100000
+   0110 -> 001000000
+   0111 -> 010000000
+   1000 -> 100000000
+Encoding state machine state[0:8] (in view: work.i2c_master_3(logic))
+original code -> new code
+   000000001 -> 000000001
+   000000010 -> 000000010
+   000000100 -> 000000100
+   000001000 -> 000001000
+   000010000 -> 000010000
+   000100000 -> 000100000
+   001000000 -> 001000000
+   010000000 -> 010000000
+   100000000 -> 100000000
+Encoding state machine iic_st[8:0] (in view: work.i2c_top_12(verilog))
+original code -> new code
+   0000 -> 000000001
+   0001 -> 000000010
+   0010 -> 000000100
+   0011 -> 000001000
+   0100 -> 000010000
+   0101 -> 000100000
+   0110 -> 001000000
+   0111 -> 010000000
+   1000 -> 100000000
+Encoding state machine state[0:8] (in view: work.i2c_master_4(logic))
+original code -> new code
+   000000001 -> 000000001
+   000000010 -> 000000010
+   000000100 -> 000000100
+   000001000 -> 000001000
+   000010000 -> 000010000
+   000100000 -> 000100000
+   001000000 -> 001000000
+   010000000 -> 010000000
+   100000000 -> 100000000
+Encoding state machine iic_st[8:0] (in view: work.i2c_top_11(verilog))
+original code -> new code
+   0000 -> 000000001
+   0001 -> 000000010
+   0010 -> 000000100
+   0011 -> 000001000
+   0100 -> 000010000
+   0101 -> 000100000
+   0110 -> 001000000
+   0111 -> 010000000
+   1000 -> 100000000
+Encoding state machine state[0:8] (in view: work.i2c_master_5(logic))
+original code -> new code
+   000000001 -> 000000001
+   000000010 -> 000000010
+   000000100 -> 000000100
+   000001000 -> 000001000
+   000010000 -> 000010000
+   000100000 -> 000100000
+   001000000 -> 001000000
+   010000000 -> 010000000
+   100000000 -> 100000000
+Encoding state machine iic_st[8:0] (in view: work.i2c_top_10(verilog))
+original code -> new code
+   0000 -> 000000001
+   0001 -> 000000010
+   0010 -> 000000100
+   0011 -> 000001000
+   0100 -> 000010000
+   0101 -> 000100000
+   0110 -> 001000000
+   0111 -> 010000000
+   1000 -> 100000000
+Encoding state machine state[0:8] (in view: work.i2c_master_6(logic))
+original code -> new code
+   000000001 -> 000000001
+   000000010 -> 000000010
+   000000100 -> 000000100
+   000001000 -> 000001000
+   000010000 -> 000010000
+   000100000 -> 000100000
+   001000000 -> 001000000
+   010000000 -> 010000000
+   100000000 -> 100000000
+Encoding state machine iic_st[8:0] (in view: work.i2c_top_9(verilog))
+original code -> new code
+   0000 -> 000000001
+   0001 -> 000000010
+   0010 -> 000000100
+   0011 -> 000001000
+   0100 -> 000010000
+   0101 -> 000100000
+   0110 -> 001000000
+   0111 -> 010000000
+   1000 -> 100000000
+Encoding state machine state[0:8] (in view: work.i2c_master_7(logic))
+original code -> new code
+   000000001 -> 000000001
+   000000010 -> 000000010
+   000000100 -> 000000100
+   000001000 -> 000001000
+   000010000 -> 000010000
+   000100000 -> 000100000
+   001000000 -> 001000000
+   010000000 -> 010000000
+   100000000 -> 100000000
+Encoding state machine iic_st[8:0] (in view: work.i2c_top_8(verilog))
+original code -> new code
+   0000 -> 000000001
+   0001 -> 000000010
+   0010 -> 000000100
+   0011 -> 000001000
+   0100 -> 000010000
+   0101 -> 000100000
+   0110 -> 001000000
+   0111 -> 010000000
+   1000 -> 100000000
+Encoding state machine state[0:8] (in view: work.i2c_master_8(logic))
+original code -> new code
+   000000001 -> 000000001
+   000000010 -> 000000010
+   000000100 -> 000000100
+   000001000 -> 000001000
+   000010000 -> 000010000
+   000100000 -> 000100000
+   001000000 -> 001000000
+   010000000 -> 010000000
+   100000000 -> 100000000
+Encoding state machine iic_st[8:0] (in view: work.i2c_top_7(verilog))
+original code -> new code
+   0000 -> 000000001
+   0001 -> 000000010
+   0010 -> 000000100
+   0011 -> 000001000
+   0100 -> 000010000
+   0101 -> 000100000
+   0110 -> 001000000
+   0111 -> 010000000
+   1000 -> 100000000
+Encoding state machine state[0:8] (in view: work.i2c_master_9(logic))
+original code -> new code
+   000000001 -> 000000001
+   000000010 -> 000000010
+   000000100 -> 000000100
+   000001000 -> 000001000
+   000010000 -> 000010000
+   000100000 -> 000100000
+   001000000 -> 001000000
+   010000000 -> 010000000
+   100000000 -> 100000000
+Encoding state machine iic_st[8:0] (in view: work.i2c_top_6(verilog))
+original code -> new code
+   0000 -> 000000001
+   0001 -> 000000010
+   0010 -> 000000100
+   0011 -> 000001000
+   0100 -> 000010000
+   0101 -> 000100000
+   0110 -> 001000000
+   0111 -> 010000000
+   1000 -> 100000000
+Encoding state machine state[0:8] (in view: work.i2c_master_10(logic))
+original code -> new code
+   000000001 -> 000000001
+   000000010 -> 000000010
+   000000100 -> 000000100
+   000001000 -> 000001000
+   000010000 -> 000010000
+   000100000 -> 000100000
+   001000000 -> 001000000
+   010000000 -> 010000000
+   100000000 -> 100000000
+Encoding state machine iic_st[8:0] (in view: work.i2c_top_5(verilog))
+original code -> new code
+   0000 -> 000000001
+   0001 -> 000000010
+   0010 -> 000000100
+   0011 -> 000001000
+   0100 -> 000010000
+   0101 -> 000100000
+   0110 -> 001000000
+   0111 -> 010000000
+   1000 -> 100000000
+Encoding state machine state[0:8] (in view: work.i2c_master_11(logic))
+original code -> new code
+   000000001 -> 000000001
+   000000010 -> 000000010
+   000000100 -> 000000100
+   000001000 -> 000001000
+   000010000 -> 000010000
+   000100000 -> 000100000
+   001000000 -> 001000000
+   010000000 -> 010000000
+   100000000 -> 100000000
+Encoding state machine iic_st[8:0] (in view: work.i2c_top_4(verilog))
+original code -> new code
+   0000 -> 000000001
+   0001 -> 000000010
+   0010 -> 000000100
+   0011 -> 000001000
+   0100 -> 000010000
+   0101 -> 000100000
+   0110 -> 001000000
+   0111 -> 010000000
+   1000 -> 100000000
+Encoding state machine state[0:8] (in view: work.i2c_master_12(logic))
+original code -> new code
+   000000001 -> 000000001
+   000000010 -> 000000010
+   000000100 -> 000000100
+   000001000 -> 000001000
+   000010000 -> 000010000
+   000100000 -> 000100000
+   001000000 -> 001000000
+   010000000 -> 010000000
+   100000000 -> 100000000
+Encoding state machine iic_st[8:0] (in view: work.i2c_top_3(verilog))
+original code -> new code
+   0000 -> 000000001
+   0001 -> 000000010
+   0010 -> 000000100
+   0011 -> 000001000
+   0100 -> 000010000
+   0101 -> 000100000
+   0110 -> 001000000
+   0111 -> 010000000
+   1000 -> 100000000
+Encoding state machine state[0:8] (in view: work.i2c_master_13(logic))
+original code -> new code
+   000000001 -> 000000001
+   000000010 -> 000000010
+   000000100 -> 000000100
+   000001000 -> 000001000
+   000010000 -> 000010000
+   000100000 -> 000100000
+   001000000 -> 001000000
+   010000000 -> 010000000
+   100000000 -> 100000000
+Encoding state machine iic_st[8:0] (in view: work.i2c_top_2(verilog))
+original code -> new code
+   0000 -> 000000001
+   0001 -> 000000010
+   0010 -> 000000100
+   0011 -> 000001000
+   0100 -> 000010000
+   0101 -> 000100000
+   0110 -> 001000000
+   0111 -> 010000000
+   1000 -> 100000000
+Encoding state machine state[0:8] (in view: work.i2c_master_14(logic))
+original code -> new code
+   000000001 -> 000000001
+   000000010 -> 000000010
+   000000100 -> 000000100
+   000001000 -> 000001000
+   000010000 -> 000010000
+   000100000 -> 000100000
+   001000000 -> 001000000
+   010000000 -> 010000000
+   100000000 -> 100000000
+Encoding state machine iic_st[8:0] (in view: work.i2c_top_1(verilog))
+original code -> new code
+   0000 -> 000000001
+   0001 -> 000000010
+   0010 -> 000000100
+   0011 -> 000001000
+   0100 -> 000010000
+   0101 -> 000100000
+   0110 -> 001000000
+   0111 -> 010000000
+   1000 -> 100000000
+Encoding state machine state[0:8] (in view: work.i2c_master_15(logic))
+original code -> new code
+   000000001 -> 000000001
+   000000010 -> 000000010
+   000000100 -> 000000100
+   000001000 -> 000001000
+   000010000 -> 000010000
+   000100000 -> 000100000
+   001000000 -> 001000000
+   010000000 -> 010000000
+   100000000 -> 100000000
+Encoding state machine iic_st[8:0] (in view: work.i2c_top_0(verilog))
+original code -> new code
+   0000 -> 000000001
+   0001 -> 000000010
+   0010 -> 000000100
+   0011 -> 000001000
+   0100 -> 000010000
+   0101 -> 000100000
+   0110 -> 001000000
+   0111 -> 010000000
+   1000 -> 100000000
+
+Starting clock optimization phase (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:00s; Memory used current: 186MB peak: 186MB)
+
+
+Finished clock optimization phase (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:00s; Memory used current: 187MB peak: 187MB)
+
+
+Starting clock optimization report phase (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:00s; Memory used current: 187MB peak: 188MB)
+
+
+Finished clock optimization report phase (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:00s; Memory used current: 187MB peak: 188MB)
+
+@N: FX1184 |Applying syn_allowed_resources blockrams=7 on top level netlist Top_V 
+
+Finished netlist restructuring (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:00s; Memory used current: 187MB peak: 188MB)
+
+
+
+Clock Summary
+******************
+
+          Start              Requested     Requested     Clock        Clock                   Clock
+Level     Clock              Frequency     Period        Type         Group                   Load 
+---------------------------------------------------------------------------------------------------
+0 -       Top_V|osc_int      100.0 MHz     10.000        inferred     Inferred_clkgroup_0     1424 
+                                                                                                   
+0 -       Top_V|clk_2MHZ     100.0 MHz     10.000        inferred     Inferred_clkgroup_1     107  
+===================================================================================================
+
+
+
+Clock Load Summary
+***********************
+
+                   Clock     Source             Clock Pin                                  Non-clock Pin     Non-clock Pin              
+Clock              Load      Pin                Seq Example                                Seq Example       Comb Example               
+----------------------------------------------------------------------------------------------------------------------------------------
+Top_V|osc_int      1424      osc_int(port)      i2c_gen\[3\]\.i2c_inst.AC74_reg[1:0].C     -                 -                          
+                                                                                                                                        
+Top_V|clk_2MHZ     107       clk_2MHZ(port)     SPI1.CSr[2:0].C                            -                 SPI1.un1_clk_2MHZ.I[0](inv)
+========================================================================================================================================
+
+@W: MT529 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Found inferred clock Top_V|osc_int which controls 1424 sequential elements including i2c_gen\[6\]\.i2c_inst.i2c_master_1.state[0]. This clock has no specified timing constraint which may prevent conversion of gated or generated clocks and may adversely impact design performance. 
+@W: MT529 :"f:\wu\lattice\iicxn\impl1\source\spi.v":151:0:151:5|Found inferred clock Top_V|clk_2MHZ which controls 107 sequential elements including SPI1.data_out[31:0]. This clock has no specified timing constraint which may prevent conversion of gated or generated clocks and may adversely impact design performance. 
+
+ICG Latch Removal Summary:
+Number of ICG latches removed: 0
+Number of ICG latches not removed:	0
+For details review file gcc_ICG_report.rpt
+
+
+@S |Clock Optimization Summary
+
+
+
+#### START OF PREMAP CLOCK OPTIMIZATION REPORT #####[
+
+2 non-gated/non-generated clock tree(s) driving 1531 clock pin(s) of sequential element(s)
+0 gated/generated clock tree(s) driving 0 clock pin(s) of sequential element(s)
+0 instances converted, 0 sequential instances remain driven by gated/generated clocks
+
+==================================== Non-Gated/Non-Generated Clocks ====================================
+Clock Tree ID     Driving Element     Drive Element Type     Fanout     Sample Instance                 
+--------------------------------------------------------------------------------------------------------
+@KP:ckid0_0       osc_int             port                   1424       i2c_gen\[3\]\.i2c_inst.iic_st[7]
+@KP:ckid0_1       clk_2MHZ            port                   107        SPI1.data_out[31:0]             
+========================================================================================================
+
+
+##### END OF CLOCK OPTIMIZATION REPORT ######
+
+@N: FX1143 |Skipping assigning INTERNAL_VREF to iobanks, because the table of mapping from pin to iobank is not initialized.
+Finished Pre Mapping Phase.
+
+Starting constraint checker (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:01s; Memory used current: 183MB peak: 188MB)
+
+
+Finished constraint checker preprocessing (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:01s; Memory used current: 184MB peak: 188MB)
+
+
+Finished constraint checker (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:01s; Memory used current: 185MB peak: 188MB)
+
+Pre-mapping successful!
+
+At Mapper Exit (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:01s; Memory used current: 99MB peak: 188MB)
+
+Process took 0h:00m:02s realtime, 0h:00m:01s cputime
+# Mon Jul 14 10:42:50 2025
+
+###########################################################]
+Map & Optimize Report
+
+# Mon Jul 14 10:42:51 2025
+
+
+Copyright (C) 1994-2021 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: R-2021.03L-SP1
+Install: C:\lscc\diamond\3.12\synpbase
+OS: Windows 6.2
+
+Hostname: WOONDER-PC
+
+Implementation : impl1
+Synopsys Lattice Technology Mapper, Version map202103lat, Build 070R, Built Oct  6 2021 11:12:38, @
+
+
+Mapper Startup Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 119MB peak: 119MB)
+
+@N: MF916 |Option synthesis_strategy=base is enabled. 
+@N: MF248 |Running in 64-bit mode.
+@N: MF666 |Clock conversion enabled. (Command "set_option -fix_gated_and_generated_clocks 1" in the project file.)
+
+Design Input Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 120MB peak: 131MB)
+
+
+Mapper Initialization Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 120MB peak: 131MB)
+
+
+Start loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 134MB peak: 134MB)
+
+
+Finished loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 136MB peak: 138MB)
+
+
+
+Starting Optimization and Mapping (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:00s; Memory used current: 169MB peak: 169MB)
+
+@N: MO111 :"f:\wu\lattice\iicxn\top.v":33:22:33:24|Tristate driver OVP_1 (in view: work.Top_V(verilog)) on net OVP[1] (in view: work.Top_V(verilog)) has its enable tied to GND.
+@N: MO111 :"f:\wu\lattice\iicxn\top.v":33:22:33:24|Tristate driver OVP_2 (in view: work.Top_V(verilog)) on net OVP[0] (in view: work.Top_V(verilog)) has its enable tied to GND.
+@N: MO111 :"f:\wu\lattice\iicxn\top.v":32:22:32:24|Tristate driver OCP_1 (in view: work.Top_V(verilog)) on net OCP[3] (in view: work.Top_V(verilog)) has its enable tied to GND.
+@N: MO111 :"f:\wu\lattice\iicxn\top.v":32:22:32:24|Tristate driver OCP_2 (in view: work.Top_V(verilog)) on net OCP[2] (in view: work.Top_V(verilog)) has its enable tied to GND.
+@N: MO111 :"f:\wu\lattice\iicxn\top.v":32:22:32:24|Tristate driver OCP_3 (in view: work.Top_V(verilog)) on net OCP[1] (in view: work.Top_V(verilog)) has its enable tied to GND.
+@N: MO111 :"f:\wu\lattice\iicxn\top.v":32:22:32:24|Tristate driver OCP_4 (in view: work.Top_V(verilog)) on net OCP[0] (in view: work.Top_V(verilog)) has its enable tied to GND.
+@N: MO111 :|Tristate driver Data_sy_t[0] (in view: work.Top_V(verilog)) on net Data_sy[0] (in view: work.Top_V(verilog)) has its enable tied to GND.
+@N: MO111 :|Tristate driver Data_sy_t[1] (in view: work.Top_V(verilog)) on net Data_sy[1] (in view: work.Top_V(verilog)) has its enable tied to GND.
+@N: MO111 :|Tristate driver Data_sy_t[2] (in view: work.Top_V(verilog)) on net Data_sy[2] (in view: work.Top_V(verilog)) has its enable tied to GND.
+@N: MO111 :|Tristate driver Data_sy_t[3] (in view: work.Top_V(verilog)) on net Data_sy[3] (in view: work.Top_V(verilog)) has its enable tied to GND.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_15(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_15(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@N: MO106 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|Found ROM data_i_cnst[7:2] (in view: work.i2c_top_15(verilog)) with 11 words by 6 bits.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_14(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_14(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@N: MO106 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|Found ROM data_i_cnst[7:2] (in view: work.i2c_top_14(verilog)) with 11 words by 6 bits.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_13(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_13(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@N: MO106 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|Found ROM data_i_cnst[7:2] (in view: work.i2c_top_13(verilog)) with 11 words by 6 bits.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_12(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_12(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@N: MO106 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|Found ROM data_i_cnst[7:2] (in view: work.i2c_top_12(verilog)) with 11 words by 6 bits.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_11(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_11(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@N: MO106 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|Found ROM data_i_cnst[7:2] (in view: work.i2c_top_11(verilog)) with 11 words by 6 bits.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_10(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_10(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@N: MO106 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|Found ROM data_i_cnst[7:2] (in view: work.i2c_top_10(verilog)) with 11 words by 6 bits.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_9(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_9(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@N: MO106 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|Found ROM data_i_cnst[7:2] (in view: work.i2c_top_9(verilog)) with 11 words by 6 bits.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_8(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_8(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@N: MO106 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|Found ROM data_i_cnst[7:2] (in view: work.i2c_top_8(verilog)) with 11 words by 6 bits.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_7(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_7(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@N: MO106 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|Found ROM data_i_cnst[7:2] (in view: work.i2c_top_7(verilog)) with 11 words by 6 bits.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_6(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_6(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@N: MO106 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|Found ROM data_i_cnst[7:2] (in view: work.i2c_top_6(verilog)) with 11 words by 6 bits.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_5(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_5(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@N: MO106 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|Found ROM data_i_cnst[7:2] (in view: work.i2c_top_5(verilog)) with 11 words by 6 bits.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_4(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_4(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@N: MO106 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|Found ROM data_i_cnst[7:2] (in view: work.i2c_top_4(verilog)) with 11 words by 6 bits.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_3(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_3(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@N: MO106 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|Found ROM data_i_cnst[7:2] (in view: work.i2c_top_3(verilog)) with 11 words by 6 bits.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_2(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_2(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@N: MO106 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|Found ROM data_i_cnst[7:2] (in view: work.i2c_top_2(verilog)) with 11 words by 6 bits.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_1(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_1(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@N: MO106 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|Found ROM data_i_cnst[7:2] (in view: work.i2c_top_1(verilog)) with 11 words by 6 bits.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_0(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@W: FA239 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|ROM data_i_cnst[7:2] (in view: work.i2c_top_0(verilog)) mapped in logic. To map to a technology ROM, apply attribute syn_romstyle on this instance.
+@N: MO106 :"f:\wu\lattice\iicxn\i2c_top.v":163:26:163:44|Found ROM data_i_cnst[7:2] (in view: work.i2c_top_0(verilog)) with 11 words by 6 bits.
+
+Finished RTL optimizations (Real Time elapsed 0h:00m:01s; CPU Time elapsed 0h:00m:00s; Memory used current: 182MB peak: 182MB)
+
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[6].i2c_inst.addr_var[6] because it is equivalent to instance i2c_gen[6].i2c_inst.addr_var[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[6].i2c_inst.addr_var[5] because it is equivalent to instance i2c_gen[6].i2c_inst.addr_var[3]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[6].i2c_inst.addr_var[4] because it is equivalent to instance i2c_gen[6].i2c_inst.addr_var[2]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_15(verilog) instance loop_cnt[5:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_15(verilog) instance cnt[9:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_15(verilog) instance groups_cnt[3:0] 
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance addr_var[2] (in view: work.i2c_top_15(verilog)) because it does not drive other instances.
+@N: MF179 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":172:31:172:50|Found 8 by 8 bit equality operator ('==') un28_data_clk (in view: work.i2c_master_0(logic))
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance addr_rw[0] (in view: work.i2c_master_0(logic)) because it does not drive other instances.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[9].i2c_inst.addr_var[6] because it is equivalent to instance i2c_gen[9].i2c_inst.addr_var[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[9].i2c_inst.addr_var[5] because it is equivalent to instance i2c_gen[9].i2c_inst.addr_var[3]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[9].i2c_inst.addr_var[4] because it is equivalent to instance i2c_gen[9].i2c_inst.addr_var[2]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_14(verilog) instance loop_cnt[5:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_14(verilog) instance cnt[9:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_14(verilog) instance groups_cnt[3:0] 
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance addr_var[2] (in view: work.i2c_top_14(verilog)) because it does not drive other instances.
+@N: MF179 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":172:31:172:50|Found 8 by 8 bit equality operator ('==') un28_data_clk (in view: work.i2c_master_1(logic))
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance addr_rw[0] (in view: work.i2c_master_1(logic)) because it does not drive other instances.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[12].i2c_inst.addr_var[6] because it is equivalent to instance i2c_gen[12].i2c_inst.addr_var[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[12].i2c_inst.addr_var[5] because it is equivalent to instance i2c_gen[12].i2c_inst.addr_var[3]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[12].i2c_inst.addr_var[4] because it is equivalent to instance i2c_gen[12].i2c_inst.addr_var[2]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_13(verilog) instance loop_cnt[5:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_13(verilog) instance cnt[9:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_13(verilog) instance groups_cnt[3:0] 
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance addr_var[2] (in view: work.i2c_top_13(verilog)) because it does not drive other instances.
+@N: MF179 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":172:31:172:50|Found 8 by 8 bit equality operator ('==') un28_data_clk (in view: work.i2c_master_2(logic))
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance addr_rw[0] (in view: work.i2c_master_2(logic)) because it does not drive other instances.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[11].i2c_inst.addr_var[6] because it is equivalent to instance i2c_gen[11].i2c_inst.addr_var[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[11].i2c_inst.addr_var[5] because it is equivalent to instance i2c_gen[11].i2c_inst.addr_var[3]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[11].i2c_inst.addr_var[4] because it is equivalent to instance i2c_gen[11].i2c_inst.addr_var[2]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_12(verilog) instance loop_cnt[5:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_12(verilog) instance cnt[9:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_12(verilog) instance groups_cnt[3:0] 
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance addr_var[2] (in view: work.i2c_top_12(verilog)) because it does not drive other instances.
+@N: MF179 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":172:31:172:50|Found 8 by 8 bit equality operator ('==') un28_data_clk (in view: work.i2c_master_3(logic))
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance addr_rw[0] (in view: work.i2c_master_3(logic)) because it does not drive other instances.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[1].i2c_inst.addr_var[6] because it is equivalent to instance i2c_gen[1].i2c_inst.addr_var[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[1].i2c_inst.addr_var[5] because it is equivalent to instance i2c_gen[1].i2c_inst.addr_var[3]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[1].i2c_inst.addr_var[4] because it is equivalent to instance i2c_gen[1].i2c_inst.addr_var[2]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_11(verilog) instance loop_cnt[5:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_11(verilog) instance cnt[9:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_11(verilog) instance groups_cnt[3:0] 
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance addr_var[2] (in view: work.i2c_top_11(verilog)) because it does not drive other instances.
+@N: MF179 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":172:31:172:50|Found 8 by 8 bit equality operator ('==') un28_data_clk (in view: work.i2c_master_4(logic))
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance addr_rw[0] (in view: work.i2c_master_4(logic)) because it does not drive other instances.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[4].i2c_inst.addr_var[6] because it is equivalent to instance i2c_gen[4].i2c_inst.addr_var[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[4].i2c_inst.addr_var[5] because it is equivalent to instance i2c_gen[4].i2c_inst.addr_var[3]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[4].i2c_inst.addr_var[4] because it is equivalent to instance i2c_gen[4].i2c_inst.addr_var[2]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_10(verilog) instance loop_cnt[5:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_10(verilog) instance cnt[9:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_10(verilog) instance groups_cnt[3:0] 
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance addr_var[2] (in view: work.i2c_top_10(verilog)) because it does not drive other instances.
+@N: MF179 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":172:31:172:50|Found 8 by 8 bit equality operator ('==') un28_data_clk (in view: work.i2c_master_5(logic))
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance addr_rw[0] (in view: work.i2c_master_5(logic)) because it does not drive other instances.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[7].i2c_inst.addr_var[6] because it is equivalent to instance i2c_gen[7].i2c_inst.addr_var[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[7].i2c_inst.addr_var[5] because it is equivalent to instance i2c_gen[7].i2c_inst.addr_var[3]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[7].i2c_inst.addr_var[4] because it is equivalent to instance i2c_gen[7].i2c_inst.addr_var[2]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_9(verilog) instance loop_cnt[5:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_9(verilog) instance cnt[9:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_9(verilog) instance groups_cnt[3:0] 
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance addr_var[2] (in view: work.i2c_top_9(verilog)) because it does not drive other instances.
+@N: MF179 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":172:31:172:50|Found 8 by 8 bit equality operator ('==') un28_data_clk (in view: work.i2c_master_6(logic))
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance addr_rw[0] (in view: work.i2c_master_6(logic)) because it does not drive other instances.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[10].i2c_inst.addr_var[6] because it is equivalent to instance i2c_gen[10].i2c_inst.addr_var[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[10].i2c_inst.addr_var[5] because it is equivalent to instance i2c_gen[10].i2c_inst.addr_var[3]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[10].i2c_inst.addr_var[4] because it is equivalent to instance i2c_gen[10].i2c_inst.addr_var[2]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_8(verilog) instance loop_cnt[5:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_8(verilog) instance cnt[9:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_8(verilog) instance groups_cnt[3:0] 
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance addr_var[2] (in view: work.i2c_top_8(verilog)) because it does not drive other instances.
+@N: MF179 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":172:31:172:50|Found 8 by 8 bit equality operator ('==') un28_data_clk (in view: work.i2c_master_7(logic))
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance addr_rw[0] (in view: work.i2c_master_7(logic)) because it does not drive other instances.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[0].i2c_inst.addr_var[6] because it is equivalent to instance i2c_gen[0].i2c_inst.addr_var[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[0].i2c_inst.addr_var[5] because it is equivalent to instance i2c_gen[0].i2c_inst.addr_var[3]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[0].i2c_inst.addr_var[4] because it is equivalent to instance i2c_gen[0].i2c_inst.addr_var[2]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_7(verilog) instance loop_cnt[5:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_7(verilog) instance cnt[9:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_7(verilog) instance groups_cnt[3:0] 
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance addr_var[2] (in view: work.i2c_top_7(verilog)) because it does not drive other instances.
+@N: MF179 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":172:31:172:50|Found 8 by 8 bit equality operator ('==') un28_data_clk (in view: work.i2c_master_8(logic))
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance addr_rw[0] (in view: work.i2c_master_8(logic)) because it does not drive other instances.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[2].i2c_inst.addr_var[6] because it is equivalent to instance i2c_gen[2].i2c_inst.addr_var[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[2].i2c_inst.addr_var[5] because it is equivalent to instance i2c_gen[2].i2c_inst.addr_var[3]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[2].i2c_inst.addr_var[4] because it is equivalent to instance i2c_gen[2].i2c_inst.addr_var[2]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_6(verilog) instance loop_cnt[5:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_6(verilog) instance cnt[9:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_6(verilog) instance groups_cnt[3:0] 
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance addr_var[2] (in view: work.i2c_top_6(verilog)) because it does not drive other instances.
+@N: MF179 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":172:31:172:50|Found 8 by 8 bit equality operator ('==') un28_data_clk (in view: work.i2c_master_9(logic))
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance addr_rw[0] (in view: work.i2c_master_9(logic)) because it does not drive other instances.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[5].i2c_inst.addr_var[6] because it is equivalent to instance i2c_gen[5].i2c_inst.addr_var[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[5].i2c_inst.addr_var[5] because it is equivalent to instance i2c_gen[5].i2c_inst.addr_var[3]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[5].i2c_inst.addr_var[4] because it is equivalent to instance i2c_gen[5].i2c_inst.addr_var[2]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_5(verilog) instance loop_cnt[5:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_5(verilog) instance cnt[9:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_5(verilog) instance groups_cnt[3:0] 
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance addr_var[2] (in view: work.i2c_top_5(verilog)) because it does not drive other instances.
+@N: MF179 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":172:31:172:50|Found 8 by 8 bit equality operator ('==') un28_data_clk (in view: work.i2c_master_10(logic))
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance addr_rw[0] (in view: work.i2c_master_10(logic)) because it does not drive other instances.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[8].i2c_inst.addr_var[6] because it is equivalent to instance i2c_gen[8].i2c_inst.addr_var[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[8].i2c_inst.addr_var[5] because it is equivalent to instance i2c_gen[8].i2c_inst.addr_var[3]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[8].i2c_inst.addr_var[4] because it is equivalent to instance i2c_gen[8].i2c_inst.addr_var[2]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_4(verilog) instance loop_cnt[5:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_4(verilog) instance cnt[9:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_4(verilog) instance groups_cnt[3:0] 
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance addr_var[2] (in view: work.i2c_top_4(verilog)) because it does not drive other instances.
+@N: MF179 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":172:31:172:50|Found 8 by 8 bit equality operator ('==') un28_data_clk (in view: work.i2c_master_11(logic))
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance addr_rw[0] (in view: work.i2c_master_11(logic)) because it does not drive other instances.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[13].i2c_inst.addr_var[6] because it is equivalent to instance i2c_gen[13].i2c_inst.addr_var[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[13].i2c_inst.addr_var[5] because it is equivalent to instance i2c_gen[13].i2c_inst.addr_var[3]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[13].i2c_inst.addr_var[4] because it is equivalent to instance i2c_gen[13].i2c_inst.addr_var[2]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_3(verilog) instance loop_cnt[5:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_3(verilog) instance cnt[9:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_3(verilog) instance groups_cnt[3:0] 
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance addr_var[2] (in view: work.i2c_top_3(verilog)) because it does not drive other instances.
+@N: MF179 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":172:31:172:50|Found 8 by 8 bit equality operator ('==') un28_data_clk (in view: work.i2c_master_12(logic))
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance addr_rw[0] (in view: work.i2c_master_12(logic)) because it does not drive other instances.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[15].i2c_inst.addr_var[6] because it is equivalent to instance i2c_gen[15].i2c_inst.addr_var[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[15].i2c_inst.addr_var[5] because it is equivalent to instance i2c_gen[15].i2c_inst.addr_var[3]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[15].i2c_inst.addr_var[4] because it is equivalent to instance i2c_gen[15].i2c_inst.addr_var[2]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_2(verilog) instance loop_cnt[5:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_2(verilog) instance cnt[9:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_2(verilog) instance groups_cnt[3:0] 
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance addr_var[2] (in view: work.i2c_top_2(verilog)) because it does not drive other instances.
+@N: MF179 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":172:31:172:50|Found 8 by 8 bit equality operator ('==') un28_data_clk (in view: work.i2c_master_13(logic))
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance addr_rw[0] (in view: work.i2c_master_13(logic)) because it does not drive other instances.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[14].i2c_inst.addr_var[6] because it is equivalent to instance i2c_gen[14].i2c_inst.addr_var[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[14].i2c_inst.addr_var[5] because it is equivalent to instance i2c_gen[14].i2c_inst.addr_var[3]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[14].i2c_inst.addr_var[4] because it is equivalent to instance i2c_gen[14].i2c_inst.addr_var[2]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_1(verilog) instance loop_cnt[5:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_1(verilog) instance cnt[9:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_1(verilog) instance groups_cnt[3:0] 
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance addr_var[2] (in view: work.i2c_top_1(verilog)) because it does not drive other instances.
+@N: MF179 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":172:31:172:50|Found 8 by 8 bit equality operator ('==') un28_data_clk (in view: work.i2c_master_14(logic))
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance addr_rw[0] (in view: work.i2c_master_14(logic)) because it does not drive other instances.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[3].i2c_inst.addr_var[6] because it is equivalent to instance i2c_gen[3].i2c_inst.addr_var[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[3].i2c_inst.addr_var[5] because it is equivalent to instance i2c_gen[3].i2c_inst.addr_var[3]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[3].i2c_inst.addr_var[4] because it is equivalent to instance i2c_gen[3].i2c_inst.addr_var[2]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_0(verilog) instance loop_cnt[5:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_0(verilog) instance cnt[9:0] 
+@N: MO231 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Found counter in view:work.i2c_top_0(verilog) instance groups_cnt[3:0] 
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance addr_var[2] (in view: work.i2c_top_0(verilog)) because it does not drive other instances.
+@N: MF179 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":172:31:172:50|Found 8 by 8 bit equality operator ('==') un28_data_clk (in view: work.i2c_master_15(logic))
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance addr_rw[0] (in view: work.i2c_master_15(logic)) because it does not drive other instances.
+
+Starting factoring (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:01s; Memory used current: 184MB peak: 189MB)
+
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[3].i2c_inst.i2c_master_1.addr_rw[5] because it is equivalent to instance i2c_gen[3].i2c_inst.i2c_master_1.addr_rw[3]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance addr_rw[3] (in view: work.i2c_master(logic)) because it does not drive other instances.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing instance i2c_gen[3].i2c_inst.data_i[7] because it is equivalent to instance i2c_gen[3].i2c_inst.data_i[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance data_i[5] (in view: work.i2c_top(verilog)) because it does not drive other instances.
+
+Finished factoring (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:01s; Memory used current: 184MB peak: 189MB)
+
+
+Available hyper_sources - for debug and ip models
+	None Found
+
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[13].i2c_inst.i2c_master_1.data_tx[7] because it is equivalent to instance i2c_gen[13].i2c_inst.i2c_master_1.data_tx[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[8].i2c_inst.i2c_master_1.data_tx[7] because it is equivalent to instance i2c_gen[8].i2c_inst.i2c_master_1.data_tx[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[5].i2c_inst.i2c_master_1.data_tx[7] because it is equivalent to instance i2c_gen[5].i2c_inst.i2c_master_1.data_tx[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[2].i2c_inst.i2c_master_1.data_tx[7] because it is equivalent to instance i2c_gen[2].i2c_inst.i2c_master_1.data_tx[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[0].i2c_inst.i2c_master_1.data_tx[7] because it is equivalent to instance i2c_gen[0].i2c_inst.i2c_master_1.data_tx[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[10].i2c_inst.i2c_master_1.data_tx[7] because it is equivalent to instance i2c_gen[10].i2c_inst.i2c_master_1.data_tx[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[7].i2c_inst.i2c_master_1.data_tx[7] because it is equivalent to instance i2c_gen[7].i2c_inst.i2c_master_1.data_tx[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[4].i2c_inst.i2c_master_1.data_tx[7] because it is equivalent to instance i2c_gen[4].i2c_inst.i2c_master_1.data_tx[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[1].i2c_inst.i2c_master_1.data_tx[7] because it is equivalent to instance i2c_gen[1].i2c_inst.i2c_master_1.data_tx[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[8].i2c_inst.i2c_master_1.addr_rw[6] because it is equivalent to instance i2c_gen[8].i2c_inst.i2c_master_1.addr_rw[4]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[8].i2c_inst.i2c_master_1.addr_rw[7] because it is equivalent to instance i2c_gen[8].i2c_inst.i2c_master_1.addr_rw[4]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[11].i2c_inst.i2c_master_1.data_tx[7] because it is equivalent to instance i2c_gen[11].i2c_inst.i2c_master_1.data_tx[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[12].i2c_inst.i2c_master_1.data_tx[7] because it is equivalent to instance i2c_gen[12].i2c_inst.i2c_master_1.data_tx[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[5].i2c_inst.i2c_master_1.addr_rw[6] because it is equivalent to instance i2c_gen[5].i2c_inst.i2c_master_1.addr_rw[4]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[5].i2c_inst.i2c_master_1.addr_rw[7] because it is equivalent to instance i2c_gen[5].i2c_inst.i2c_master_1.addr_rw[4]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[9].i2c_inst.i2c_master_1.data_tx[7] because it is equivalent to instance i2c_gen[9].i2c_inst.i2c_master_1.data_tx[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":108:0:108:5|Removing instance i2c_gen[14].i2c_inst.AC74_reg[0] because it is equivalent to instance i2c_gen[3].i2c_inst.AC74_reg[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":108:0:108:5|Removing instance i2c_gen[15].i2c_inst.AC74_reg[0] because it is equivalent to instance i2c_gen[3].i2c_inst.AC74_reg[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":108:0:108:5|Removing instance i2c_gen[13].i2c_inst.AC74_reg[0] because it is equivalent to instance i2c_gen[3].i2c_inst.AC74_reg[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":108:0:108:5|Removing instance i2c_gen[8].i2c_inst.AC74_reg[0] because it is equivalent to instance i2c_gen[3].i2c_inst.AC74_reg[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":108:0:108:5|Removing instance i2c_gen[5].i2c_inst.AC74_reg[0] because it is equivalent to instance i2c_gen[3].i2c_inst.AC74_reg[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":108:0:108:5|Removing instance i2c_gen[3].i2c_inst.AC74_reg[0] because it is equivalent to instance i2c_gen[2].i2c_inst.AC74_reg[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":108:0:108:5|Removing instance i2c_gen[2].i2c_inst.AC74_reg[0] because it is equivalent to instance i2c_gen[0].i2c_inst.AC74_reg[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":108:0:108:5|Removing instance i2c_gen[10].i2c_inst.AC74_reg[0] because it is equivalent to instance i2c_gen[0].i2c_inst.AC74_reg[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":108:0:108:5|Removing instance i2c_gen[7].i2c_inst.AC74_reg[0] because it is equivalent to instance i2c_gen[0].i2c_inst.AC74_reg[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":108:0:108:5|Removing instance i2c_gen[4].i2c_inst.AC74_reg[0] because it is equivalent to instance i2c_gen[0].i2c_inst.AC74_reg[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":108:0:108:5|Removing instance i2c_gen[1].i2c_inst.AC74_reg[0] because it is equivalent to instance i2c_gen[0].i2c_inst.AC74_reg[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":108:0:108:5|Removing instance i2c_gen[11].i2c_inst.AC74_reg[0] because it is equivalent to instance i2c_gen[0].i2c_inst.AC74_reg[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":108:0:108:5|Removing instance i2c_gen[12].i2c_inst.AC74_reg[0] because it is equivalent to instance i2c_gen[0].i2c_inst.AC74_reg[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":108:0:108:5|Removing instance i2c_gen[9].i2c_inst.AC74_reg[0] because it is equivalent to instance i2c_gen[0].i2c_inst.AC74_reg[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\i2c_top.v":108:0:108:5|Removing instance i2c_gen[6].i2c_inst.AC74_reg[0] because it is equivalent to instance i2c_gen[0].i2c_inst.AC74_reg[0]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[9].i2c_inst.i2c_master_1.addr_rw[6] because it is equivalent to instance i2c_gen[9].i2c_inst.i2c_master_1.addr_rw[4]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[9].i2c_inst.i2c_master_1.addr_rw[7] because it is equivalent to instance i2c_gen[9].i2c_inst.i2c_master_1.addr_rw[4]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[6].i2c_inst.i2c_master_1.data_tx[7] because it is equivalent to instance i2c_gen[6].i2c_inst.i2c_master_1.data_tx[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[2].i2c_inst.i2c_master_1.addr_rw[6] because it is equivalent to instance i2c_gen[2].i2c_inst.i2c_master_1.addr_rw[4]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[2].i2c_inst.i2c_master_1.addr_rw[7] because it is equivalent to instance i2c_gen[2].i2c_inst.i2c_master_1.addr_rw[4]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[6].i2c_inst.i2c_master_1.addr_rw[6] because it is equivalent to instance i2c_gen[6].i2c_inst.i2c_master_1.addr_rw[4]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[6].i2c_inst.i2c_master_1.addr_rw[7] because it is equivalent to instance i2c_gen[6].i2c_inst.i2c_master_1.addr_rw[4]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[0].i2c_inst.i2c_master_1.addr_rw[6] because it is equivalent to instance i2c_gen[0].i2c_inst.i2c_master_1.addr_rw[4]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[0].i2c_inst.i2c_master_1.addr_rw[7] because it is equivalent to instance i2c_gen[0].i2c_inst.i2c_master_1.addr_rw[4]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[3].i2c_inst.i2c_master_1.data_tx[7] because it is equivalent to instance i2c_gen[3].i2c_inst.i2c_master_1.data_tx[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[10].i2c_inst.i2c_master_1.addr_rw[6] because it is equivalent to instance i2c_gen[10].i2c_inst.i2c_master_1.addr_rw[4]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[10].i2c_inst.i2c_master_1.addr_rw[7] because it is equivalent to instance i2c_gen[10].i2c_inst.i2c_master_1.addr_rw[4]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[14].i2c_inst.i2c_master_1.data_tx[7] because it is equivalent to instance i2c_gen[14].i2c_inst.i2c_master_1.data_tx[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[15].i2c_inst.i2c_master_1.data_tx[7] because it is equivalent to instance i2c_gen[15].i2c_inst.i2c_master_1.data_tx[5]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[3].i2c_inst.i2c_master_1.addr_rw[6] because it is equivalent to instance i2c_gen[3].i2c_inst.i2c_master_1.addr_rw[4]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[3].i2c_inst.i2c_master_1.addr_rw[7] because it is equivalent to instance i2c_gen[3].i2c_inst.i2c_master_1.addr_rw[4]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[7].i2c_inst.i2c_master_1.addr_rw[6] because it is equivalent to instance i2c_gen[7].i2c_inst.i2c_master_1.addr_rw[4]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[7].i2c_inst.i2c_master_1.addr_rw[7] because it is equivalent to instance i2c_gen[7].i2c_inst.i2c_master_1.addr_rw[4]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+@W: BN132 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing instance i2c_gen[14].i2c_inst.i2c_master_1.addr_rw[6] because it is equivalent to instance i2c_gen[14].i2c_inst.i2c_master_1.addr_rw[4]. To keep the instance, apply constraint syn_preserve=1 on the instance.
+
+Only the first 100 messages of id 'BN132' are reported. To see all messages use 'report_messages -log F:\wu\LATTICE\IICxN\impl1\synlog\IICxN_impl1_fpga_mapper.srr -id BN132' in the Tcl shell. To see all messages in future runs, use the command 'message_override -limit {BN132} -count unlimited' in the Tcl shell.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[3\]\.i2c_inst.i2c_master_1.data_tx[5] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[14\]\.i2c_inst.i2c_master_1.data_tx[5] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[15\]\.i2c_inst.i2c_master_1.data_tx[5] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[13\]\.i2c_inst.i2c_master_1.data_tx[5] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[8\]\.i2c_inst.i2c_master_1.data_tx[5] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[5\]\.i2c_inst.i2c_master_1.data_tx[5] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[2\]\.i2c_inst.i2c_master_1.data_tx[5] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[0\]\.i2c_inst.i2c_master_1.data_tx[5] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[10\]\.i2c_inst.i2c_master_1.data_tx[5] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[7\]\.i2c_inst.i2c_master_1.data_tx[5] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[4\]\.i2c_inst.i2c_master_1.data_tx[5] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[1\]\.i2c_inst.i2c_master_1.data_tx[5] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[11\]\.i2c_inst.i2c_master_1.data_tx[5] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[12\]\.i2c_inst.i2c_master_1.data_tx[5] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[9\]\.i2c_inst.i2c_master_1.data_tx[5] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[6\]\.i2c_inst.i2c_master_1.data_tx[5] (in view: work.Top_V(verilog)) because it does not drive other instances.
+
+Finished generic timing optimizations - Pass 1 (Real Time elapsed 0h:00m:06s; CPU Time elapsed 0h:00m:03s; Memory used current: 207MB peak: 240MB)
+
+
+Starting Early Timing Optimization (Real Time elapsed 0h:00m:07s; CPU Time elapsed 0h:00m:03s; Memory used current: 207MB peak: 240MB)
+
+
+Finished Early Timing Optimization (Real Time elapsed 0h:00m:07s; CPU Time elapsed 0h:00m:03s; Memory used current: 207MB peak: 240MB)
+
+
+Finished generic timing optimizations - Pass 2 (Real Time elapsed 0h:00m:07s; CPU Time elapsed 0h:00m:03s; Memory used current: 207MB peak: 240MB)
+
+
+Finished preparing to map (Real Time elapsed 0h:00m:09s; CPU Time elapsed 0h:00m:04s; Memory used current: 207MB peak: 240MB)
+
+
+Finished technology mapping (Real Time elapsed 0h:00m:10s; CPU Time elapsed 0h:00m:05s; Memory used current: 220MB peak: 240MB)
+
+Pass		 CPU time		Worst Slack		Luts / Registers
+------------------------------------------------------------
+   1		0h:00m:05s		     0.54ns		2027 /      1293
+   2		0h:00m:05s		     0.54ns		2026 /      1293
+
+Finished technology timing optimizations and critical path resynthesis (Real Time elapsed 0h:00m:12s; CPU Time elapsed 0h:00m:06s; Memory used current: 220MB peak: 240MB)
+
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance i2c_gen\[6\]\.i2c_inst.addr_var[3] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance i2c_gen\[9\]\.i2c_inst.addr_var[3] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance i2c_gen\[12\]\.i2c_inst.addr_var[3] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance i2c_gen\[11\]\.i2c_inst.addr_var[3] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance i2c_gen\[1\]\.i2c_inst.addr_var[3] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance i2c_gen\[4\]\.i2c_inst.addr_var[3] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance i2c_gen\[7\]\.i2c_inst.addr_var[3] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance i2c_gen\[10\]\.i2c_inst.addr_var[3] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance i2c_gen\[0\]\.i2c_inst.addr_var[3] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance i2c_gen\[2\]\.i2c_inst.addr_var[3] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance i2c_gen\[5\]\.i2c_inst.addr_var[3] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance i2c_gen\[8\]\.i2c_inst.addr_var[3] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance i2c_gen\[13\]\.i2c_inst.addr_var[3] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance i2c_gen\[15\]\.i2c_inst.addr_var[3] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance i2c_gen\[14\]\.i2c_inst.addr_var[3] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\i2c_top.v":129:0:129:5|Removing sequential instance i2c_gen\[3\]\.i2c_inst.addr_var[3] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[6\]\.i2c_inst.i2c_master_1.addr_rw[4] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[9\]\.i2c_inst.i2c_master_1.addr_rw[4] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[12\]\.i2c_inst.i2c_master_1.addr_rw[4] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[11\]\.i2c_inst.i2c_master_1.addr_rw[4] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[1\]\.i2c_inst.i2c_master_1.addr_rw[4] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[4\]\.i2c_inst.i2c_master_1.addr_rw[4] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[7\]\.i2c_inst.i2c_master_1.addr_rw[4] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[10\]\.i2c_inst.i2c_master_1.addr_rw[4] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[0\]\.i2c_inst.i2c_master_1.addr_rw[4] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[2\]\.i2c_inst.i2c_master_1.addr_rw[4] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[5\]\.i2c_inst.i2c_master_1.addr_rw[4] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[8\]\.i2c_inst.i2c_master_1.addr_rw[4] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[13\]\.i2c_inst.i2c_master_1.addr_rw[4] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[15\]\.i2c_inst.i2c_master_1.addr_rw[4] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[14\]\.i2c_inst.i2c_master_1.addr_rw[4] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: BN362 :"f:\wu\lattice\iicxn\cy22150\i2c_master.vhd":110:4:110:5|Removing sequential instance i2c_gen\[3\]\.i2c_inst.i2c_master_1.addr_rw[4] (in view: work.Top_V(verilog)) because it does not drive other instances.
+@N: FX164 |The option to pack registers in the IOB has not been specified. Please set syn_useioff attribute.  
+
+Finished restoring hierarchy (Real Time elapsed 0h:00m:14s; CPU Time elapsed 0h:00m:07s; Memory used current: 221MB peak: 240MB)
+
+
+Start Writing Netlists (Real Time elapsed 0h:00m:14s; CPU Time elapsed 0h:00m:07s; Memory used current: 169MB peak: 240MB)
+
+Writing Analyst data base F:\wu\LATTICE\IICxN\impl1\synwork\IICxN_impl1_m.srm
+
+Finished Writing Netlist Databases (Real Time elapsed 0h:00m:15s; CPU Time elapsed 0h:00m:07s; Memory used current: 211MB peak: 240MB)
+
+Writing EDIF Netlist and constraint files
+@N: FX1056 |Writing EDF file: F:\wu\LATTICE\IICxN\impl1\IICxN_impl1.edi
+@N: BW106 |Synplicity Constraint File capacitance units using default value of 1pF 
+
+Finished Writing EDIF Netlist and constraint files (Real Time elapsed 0h:00m:16s; CPU Time elapsed 0h:00m:08s; Memory used current: 217MB peak: 240MB)
+
+
+Finished Writing Netlists (Real Time elapsed 0h:00m:16s; CPU Time elapsed 0h:00m:08s; Memory used current: 217MB peak: 240MB)
+
+
+Start final timing analysis (Real Time elapsed 0h:00m:17s; CPU Time elapsed 0h:00m:08s; Memory used current: 214MB peak: 240MB)
+
+@W: MT420 |Found inferred clock Top_V|osc_int with period 10.00ns. Please declare a user-defined clock on port osc_int.
+@W: MT420 |Found inferred clock Top_V|clk_2MHZ with period 10.00ns. Please declare a user-defined clock on port clk_2MHZ.
+
+
+##### START OF TIMING REPORT #####[
+# Timing report written on Mon Jul 14 10:43:08 2025
+#
+
+
+Top view:               Top_V
+Requested Frequency:    100.0 MHz
+Wire load mode:         top
+Paths requested:        5
+Constraint File(s):    
+@N: MT320 |This timing report is an estimate of place and route data. For final timing results, use the FPGA vendor place and route report.
+
+@N: MT322 |Clock constraints include only register-to-register paths associated with each individual clock.
+
+
+
+Performance Summary
+*******************
+
+
+Worst slack in design: 1.491
+
+                   Requested     Estimated     Requested     Estimated               Clock        Clock              
+Starting Clock     Frequency     Frequency     Period        Period        Slack     Type         Group              
+---------------------------------------------------------------------------------------------------------------------
+Top_V|clk_2MHZ     100.0 MHz     117.5 MHz     10.000        8.509         1.491     inferred     Inferred_clkgroup_1
+Top_V|osc_int      100.0 MHz     120.0 MHz     10.000        8.336         1.663     inferred     Inferred_clkgroup_0
+=====================================================================================================================
+
+
+
+
+
+Clock Relationships
+*******************
+
+Clocks                          |    rise  to  rise   |    fall  to  fall   |    rise  to  fall   |    fall  to  rise 
+----------------------------------------------------------------------------------------------------------------------
+Starting        Ending          |  constraint  slack  |  constraint  slack  |  constraint  slack  |  constraint  slack
+----------------------------------------------------------------------------------------------------------------------
+Top_V|osc_int   Top_V|osc_int   |  10.000      1.663  |  No paths    -      |  No paths    -      |  No paths    -    
+Top_V|osc_int   Top_V|clk_2MHZ  |  Diff grp    -      |  No paths    -      |  No paths    -      |  No paths    -    
+Top_V|clk_2MHZ  Top_V|clk_2MHZ  |  10.000      1.491  |  No paths    -      |  5.000       2.121  |  5.000       2.269
+======================================================================================================================
+ Note: 'No paths' indicates there are no paths in the design for that pair of clock edges.
+       'Diff grp' indicates that paths exist but the starting clock and ending clock are in different clock groups.
+
+
+
+Interface Information 
+*********************
+
+No IO constraint found
+
+
+
+====================================
+Detailed Report for Clock: Top_V|clk_2MHZ
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+                     Starting                                               Arrival          
+Instance             Reference          Type        Pin     Net             Time        Slack
+                     Clock                                                                   
+---------------------------------------------------------------------------------------------
+SPI1.data_in[8]      Top_V|clk_2MHZ     FD1P3IX     Q       data_in[8]      1.108       1.491
+SPI1.data_in[9]      Top_V|clk_2MHZ     FD1P3IX     Q       data_in[9]      1.108       1.491
+SPI1.data_in[10]     Top_V|clk_2MHZ     FD1P3IX     Q       data_in[10]     1.108       1.491
+SPI1.data_in[11]     Top_V|clk_2MHZ     FD1P3IX     Q       data_in[11]     1.108       1.491
+SPI1.data_in[12]     Top_V|clk_2MHZ     FD1P3IX     Q       data_in[12]     1.108       1.491
+SPI1.data_in[13]     Top_V|clk_2MHZ     FD1P3IX     Q       data_in[13]     1.108       1.491
+SPI1.data_in[14]     Top_V|clk_2MHZ     FD1P3IX     Q       data_in[14]     1.108       1.491
+SPI1.data_in[15]     Top_V|clk_2MHZ     FD1P3IX     Q       data_in[15]     1.108       1.491
+SPI1.data_in[24]     Top_V|clk_2MHZ     FD1P3IX     Q       data_in[24]     1.108       1.491
+SPI1.data_in[25]     Top_V|clk_2MHZ     FD1P3IX     Q       data_in[25]     1.108       1.491
+=============================================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                      Starting                                                    Required          
+Instance              Reference          Type        Pin     Net                  Time         Slack
+                      Clock                                                                         
+----------------------------------------------------------------------------------------------------
+SPI1.data_out[2]      Top_V|clk_2MHZ     FD1P3AX     D       N_335                10.089       1.491
+SPI1.data_out[4]      Top_V|clk_2MHZ     FD1P3AX     D       data_out_RNO[4]      10.089       1.491
+SPI1.data_out[7]      Top_V|clk_2MHZ     FD1P3AX     D       data_out_RNO[7]      10.089       1.491
+SPI1.data_out[8]      Top_V|clk_2MHZ     FD1P3AX     D       N_473                10.089       1.491
+SPI1.data_out[12]     Top_V|clk_2MHZ     FD1P3AX     D       N_565                10.089       1.491
+SPI1.data_out[15]     Top_V|clk_2MHZ     FD1P3AX     D       data_out_RNO[15]     10.089       1.491
+SPI1.data_out[1]      Top_V|clk_2MHZ     FD1P3AX     D       N_312                10.089       1.603
+SPI1.data_out[3]      Top_V|clk_2MHZ     FD1P3AX     D       N_358                10.089       1.603
+SPI1.data_out[5]      Top_V|clk_2MHZ     FD1P3AX     D       data_out_RNO[5]      10.089       1.603
+SPI1.data_out[6]      Top_V|clk_2MHZ     FD1P3AX     D       N_427                10.089       1.603
+====================================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+      Requested Period:                      10.000
+    - Setup time:                            -0.089
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         10.089
+
+    - Propagation time:                      8.598
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (critical) :                     1.491
+
+    Number of logic level(s):                7
+    Starting point:                          SPI1.data_in[8] / Q
+    Ending point:                            SPI1.data_out[2] / D
+    The start point is clocked by            Top_V|clk_2MHZ [rising] (rise=0.000 fall=5.000 period=10.000) on pin CK
+    The end   point is clocked by            Top_V|clk_2MHZ [rising] (rise=0.000 fall=5.000 period=10.000) on pin CK
+
+Instance / Net                                      Pin      Pin               Arrival     No. of    
+Name                                   Type         Name     Dir     Delay     Time        Fan Out(s)
+-----------------------------------------------------------------------------------------------------
+SPI1.data_in[8]                        FD1P3IX      Q        Out     1.108     1.108 r     -         
+data_in[8]                             Net          -        -       -         -           3         
+SPI1.data_out_cnst_sn.m2_30_11         ORCALUT4     A        In      0.000     1.108 r     -         
+SPI1.data_out_cnst_sn.m2_30_11         ORCALUT4     Z        Out     1.017     2.125 f     -         
+m2_30_11                               Net          -        -       -         -           1         
+SPI1.data_out_cnst_sn.m2_30            ORCALUT4     D        In      0.000     2.125 f     -         
+SPI1.data_out_cnst_sn.m2_30            ORCALUT4     Z        Out     1.301     3.425 f     -         
+data_out_ns_0_sqmuxa_31                Net          -        -       -         -           14        
+SPI1.data_out_ns_1_sqmuxa_6            ORCALUT4     C        In      0.000     3.425 f     -         
+SPI1.data_out_ns_1_sqmuxa_6            ORCALUT4     Z        Out     1.089     4.514 f     -         
+data_out_ns_1_sqmuxa_6                 Net          -        -       -         -           2         
+SPI1.data_out_ns_0_sqmuxa              ORCALUT4     C        In      0.000     4.514 f     -         
+SPI1.data_out_ns_0_sqmuxa              ORCALUT4     Z        Out     1.321     5.835 f     -         
+data_out_ns_0_sqmuxa                   Net          -        -       -         -           19        
+SPI1.data_out_ns_0_sqmuxa_RNI0MC51     ORCALUT4     A        In      0.000     5.835 f     -         
+SPI1.data_out_ns_0_sqmuxa_RNI0MC51     ORCALUT4     Z        Out     1.233     7.068 r     -         
+data_out_ns_0_sqmuxa_RNI0MC51          Net          -        -       -         -           6         
+SPI1.data_out_RNO_0[2]                 PFUMX        C0       In      0.000     7.068 r     -         
+SPI1.data_out_RNO_0[2]                 PFUMX        Z        Out     0.913     7.981 r     -         
+N_334                                  Net          -        -       -         -           1         
+SPI1.data_out_RNO[2]                   ORCALUT4     B        In      0.000     7.981 r     -         
+SPI1.data_out_RNO[2]                   ORCALUT4     Z        Out     0.617     8.598 r     -         
+N_335                                  Net          -        -       -         -           1         
+SPI1.data_out[2]                       FD1P3AX      D        In      0.000     8.598 r     -         
+=====================================================================================================
+
+
+
+
+====================================
+Detailed Report for Clock: Top_V|osc_int
+====================================
+
+
+
+Starting Points with Worst Slack
+********************************
+
+                                   Starting                                         Arrival          
+Instance                           Reference         Type        Pin     Net        Time        Slack
+                                   Clock                                                             
+-----------------------------------------------------------------------------------------------------
+i2c_gen\[15\]\.i2c_inst.cnt[5]     Top_V|osc_int     FD1P3DX     Q       cnt[5]     1.044       1.663
+i2c_gen\[2\]\.i2c_inst.cnt[5]      Top_V|osc_int     FD1P3DX     Q       cnt[5]     1.044       1.663
+i2c_gen\[4\]\.i2c_inst.cnt[5]      Top_V|osc_int     FD1P3DX     Q       cnt[5]     1.044       1.663
+i2c_gen\[13\]\.i2c_inst.cnt[5]     Top_V|osc_int     FD1P3DX     Q       cnt[5]     1.044       1.663
+i2c_gen\[0\]\.i2c_inst.cnt[5]      Top_V|osc_int     FD1P3DX     Q       cnt[5]     1.044       1.663
+i2c_gen\[7\]\.i2c_inst.cnt[5]      Top_V|osc_int     FD1P3DX     Q       cnt[5]     1.044       1.663
+i2c_gen\[6\]\.i2c_inst.cnt[5]      Top_V|osc_int     FD1P3DX     Q       cnt[5]     1.044       1.663
+i2c_gen\[1\]\.i2c_inst.cnt[5]      Top_V|osc_int     FD1P3DX     Q       cnt[5]     1.044       1.663
+i2c_gen\[8\]\.i2c_inst.cnt[5]      Top_V|osc_int     FD1P3DX     Q       cnt[5]     1.044       1.663
+i2c_gen\[9\]\.i2c_inst.cnt[5]      Top_V|osc_int     FD1P3DX     Q       cnt[5]     1.044       1.663
+=====================================================================================================
+
+
+Ending Points with Worst Slack
+******************************
+
+                                   Starting                                           Required          
+Instance                           Reference         Type        Pin     Net          Time         Slack
+                                   Clock                                                                
+--------------------------------------------------------------------------------------------------------
+i2c_gen\[10\]\.i2c_inst.cnt[9]     Top_V|osc_int     FD1P3DX     D       cnt_s[9]     9.894        1.663
+i2c_gen\[5\]\.i2c_inst.cnt[9]      Top_V|osc_int     FD1P3DX     D       cnt_s[9]     9.894        1.663
+i2c_gen\[11\]\.i2c_inst.cnt[9]     Top_V|osc_int     FD1P3DX     D       cnt_s[9]     9.894        1.663
+i2c_gen\[7\]\.i2c_inst.cnt[9]      Top_V|osc_int     FD1P3DX     D       cnt_s[9]     9.894        1.663
+i2c_gen\[2\]\.i2c_inst.cnt[9]      Top_V|osc_int     FD1P3DX     D       cnt_s[9]     9.894        1.663
+i2c_gen\[12\]\.i2c_inst.cnt[9]     Top_V|osc_int     FD1P3DX     D       cnt_s[9]     9.894        1.663
+i2c_gen\[9\]\.i2c_inst.cnt[9]      Top_V|osc_int     FD1P3DX     D       cnt_s[9]     9.894        1.663
+i2c_gen\[4\]\.i2c_inst.cnt[9]      Top_V|osc_int     FD1P3DX     D       cnt_s[9]     9.894        1.663
+i2c_gen\[0\]\.i2c_inst.cnt[9]      Top_V|osc_int     FD1P3DX     D       cnt_s[9]     9.894        1.663
+i2c_gen\[3\]\.i2c_inst.cnt[9]      Top_V|osc_int     FD1P3DX     D       cnt_s[9]     9.894        1.663
+========================================================================================================
+
+
+
+Worst Path Information
+***********************
+
+
+Path information for path number 1: 
+      Requested Period:                      10.000
+    - Setup time:                            0.106
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         9.894
+
+    - Propagation time:                      8.231
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (non-critical) :                 1.663
+
+    Number of logic level(s):                9
+    Starting point:                          i2c_gen\[15\]\.i2c_inst.cnt[5] / Q
+    Ending point:                            i2c_gen\[15\]\.i2c_inst.cnt[9] / D
+    The start point is clocked by            Top_V|osc_int [rising] (rise=0.000 fall=5.000 period=10.000) on pin CK
+    The end   point is clocked by            Top_V|osc_int [rising] (rise=0.000 fall=5.000 period=10.000) on pin CK
+
+Instance / Net                                           Pin      Pin               Arrival     No. of    
+Name                                        Type         Name     Dir     Delay     Time        Fan Out(s)
+----------------------------------------------------------------------------------------------------------
+i2c_gen\[15\]\.i2c_inst.cnt[5]              FD1P3DX      Q        Out     1.044     1.044 r     -         
+cnt[5]                                      Net          -        -       -         -           2         
+i2c_gen\[15\]\.i2c_inst.cnt_RNIU5EJ1[5]     ORCALUT4     A        In      0.000     1.044 r     -         
+i2c_gen\[15\]\.i2c_inst.cnt_RNIU5EJ1[5]     ORCALUT4     Z        Out     1.089     2.133 r     -         
+N_294_4                                     Net          -        -       -         -           2         
+i2c_gen\[15\]\.i2c_inst.cnt_RNIPM0Q2[3]     ORCALUT4     B        In      0.000     2.133 r     -         
+i2c_gen\[15\]\.i2c_inst.cnt_RNIPM0Q2[3]     ORCALUT4     Z        Out     1.153     3.285 r     -         
+N_294                                       Net          -        -       -         -           3         
+i2c_gen\[15\]\.i2c_inst.cnt_RNIN8AV2[3]     ORCALUT4     A        In      0.000     3.285 r     -         
+i2c_gen\[15\]\.i2c_inst.cnt_RNIN8AV2[3]     ORCALUT4     Z        Out     1.281     4.566 f     -         
+cnt                                         Net          -        -       -         -           11        
+i2c_gen\[15\]\.i2c_inst.cnt_cry_0[0]        CCU2D        A1       In      0.000     4.566 f     -         
+i2c_gen\[15\]\.i2c_inst.cnt_cry_0[0]        CCU2D        COUT     Out     1.544     6.111 r     -         
+cnt_cry[0]                                  Net          -        -       -         -           1         
+i2c_gen\[15\]\.i2c_inst.cnt_cry_0[1]        CCU2D        CIN      In      0.000     6.111 r     -         
+i2c_gen\[15\]\.i2c_inst.cnt_cry_0[1]        CCU2D        COUT     Out     0.143     6.253 r     -         
+cnt_cry[2]                                  Net          -        -       -         -           1         
+i2c_gen\[15\]\.i2c_inst.cnt_cry_0[3]        CCU2D        CIN      In      0.000     6.253 r     -         
+i2c_gen\[15\]\.i2c_inst.cnt_cry_0[3]        CCU2D        COUT     Out     0.143     6.396 r     -         
+cnt_cry[4]                                  Net          -        -       -         -           1         
+i2c_gen\[15\]\.i2c_inst.cnt_cry_0[5]        CCU2D        CIN      In      0.000     6.396 r     -         
+i2c_gen\[15\]\.i2c_inst.cnt_cry_0[5]        CCU2D        COUT     Out     0.143     6.539 r     -         
+cnt_cry[6]                                  Net          -        -       -         -           1         
+i2c_gen\[15\]\.i2c_inst.cnt_cry_0[7]        CCU2D        CIN      In      0.000     6.539 r     -         
+i2c_gen\[15\]\.i2c_inst.cnt_cry_0[7]        CCU2D        COUT     Out     0.143     6.682 r     -         
+cnt_cry[8]                                  Net          -        -       -         -           1         
+i2c_gen\[15\]\.i2c_inst.cnt_s_0[9]          CCU2D        CIN      In      0.000     6.682 r     -         
+i2c_gen\[15\]\.i2c_inst.cnt_s_0[9]          CCU2D        S0       Out     1.549     8.231 r     -         
+cnt_s[9]                                    Net          -        -       -         -           1         
+i2c_gen\[15\]\.i2c_inst.cnt[9]              FD1P3DX      D        In      0.000     8.231 r     -         
+==========================================================================================================
+
+
+
+##### END OF TIMING REPORT #####]
+
+Timing exceptions that could not be applied
+
+Finished final timing analysis (Real Time elapsed 0h:00m:17s; CPU Time elapsed 0h:00m:08s; Memory used current: 215MB peak: 240MB)
+
+
+Finished timing report (Real Time elapsed 0h:00m:17s; CPU Time elapsed 0h:00m:08s; Memory used current: 215MB peak: 240MB)
+
+---------------------------------------
+Resource Usage Report
+Part: lcmxo2_1200hc-4
+
+Register bits: 1261 of 1280 (99%)
+PIC Latch:       0
+I/O cells:       46
+
+
+Details:
+BB:             16
+CCU2D:          272
+FD1P3AX:        239
+FD1P3BX:        80
+FD1P3DX:        608
+FD1P3IX:        32
+FD1S3BX:        64
+FD1S3DX:        225
+FD1S3IX:        8
+GSR:            1
+IB:             7
+IFS1P3DX:       1
+IFS1P3IX:       3
+INV:            50
+OBZ:            23
+OFS1P3DX:       1
+ORCALUT4:       1976
+PFUMX:          38
+PUR:            1
+VHI:            34
+VLO:            34
+Mapper successful!
+
+At Mapper Exit (Real Time elapsed 0h:00m:17s; CPU Time elapsed 0h:00m:08s; Memory used current: 75MB peak: 240MB)
+
+Process took 0h:00m:17s realtime, 0h:00m:08s cputime
+# Mon Jul 14 10:43:08 2025
+
+###########################################################]

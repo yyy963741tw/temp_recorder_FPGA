@@ -1,0 +1,31 @@
+Resource Usage Report
+Part: lcmxo2_4000hc-4
+
+Register bits: 2503 of 4320 (58%)
+PIC Latch:       0
+I/O cells:       53
+
+Details:
+BB:             32
+CCU2D:          208
+FD1P3AX:        448
+FD1P3BX:        32
+FD1P3DX:        1369
+FD1P3IX:        95
+FD1S3BX:        64
+FD1S3DX:        465
+FD1S3IX:        10
+GSR:            1
+IB:             20
+IFS1P3DX:       16
+IFS1P3IX:       3
+INV:            17
+L6MUX21:        39
+OBZ:            1
+OFS1P3IX:       1
+ORCALUT4:       2464
+OSCH:           1
+PFUMX:          146
+PUR:            1
+VHI:            51
+VLO:            51

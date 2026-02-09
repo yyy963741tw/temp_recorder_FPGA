@@ -1,0 +1,960 @@
+
+fsm_encoding {811041101} onehot
+
+fsm_state_encoding {811041101} ready {000000001}
+
+fsm_state_encoding {811041101} start {000000010}
+
+fsm_state_encoding {811041101} command {000000100}
+
+fsm_state_encoding {811041101} slv_ack1 {000001000}
+
+fsm_state_encoding {811041101} wr {000010000}
+
+fsm_state_encoding {811041101} rd {000100000}
+
+fsm_state_encoding {811041101} slv_ack2 {001000000}
+
+fsm_state_encoding {811041101} mstr_ack {010000000}
+
+fsm_state_encoding {811041101} stop {100000000}
+
+fsm_registers {811041101} {state[0]}  {state[1]}  {state[2]}  {state[3]}  {state[4]}  {state[5]}  {state[6]}  {state[7]}  {state[8]} 
+
+fsm_encoding {9860861} onehot
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_CMD {00000000000000001}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_CMD {00000000000000010}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_MSB {00000000000000100}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_MSB {00000000000001000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_LSB {00000000000010000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_LSB {00000000000100000}
+
+fsm_state_encoding {9860861} IDLE {00000000001000000}
+
+fsm_state_encoding {9860861} INIT_DELAY {00000000010000000}
+
+fsm_state_encoding {9860861} WRITE_POINTER {00000000100000000}
+
+fsm_state_encoding {9860861} WAIT_WRITE {00000001000000000}
+
+fsm_state_encoding {9860861} RESTART_DELAY {00000010000000000}
+
+fsm_state_encoding {9860861} READ_MSB {00000100000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_MSB {00001000000000000}
+
+fsm_state_encoding {9860861} READ_LSB {00010000000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_LSB {00100000000000000}
+
+fsm_state_encoding {9860861} DATA_COMPLETE {01000000000000000}
+
+fsm_state_encoding {9860861} ERROR_STATE {10000000000000000}
+
+fsm_registers {9860861} {current_state[16]}  {current_state[15]}  {current_state[14]}  {current_state[13]}  {current_state[12]}  {current_state[11]}  {current_state[10]}  {current_state[9]}  {current_state[8]}  {current_state[7]}  {current_state[6]}  {current_state[5]}  {current_state[4]}  {current_state[3]}  {current_state[2]}  {current_state[1]}  {current_state[0]} 
+
+fsm_encoding {811041101} onehot
+
+fsm_state_encoding {811041101} ready {000000001}
+
+fsm_state_encoding {811041101} start {000000010}
+
+fsm_state_encoding {811041101} command {000000100}
+
+fsm_state_encoding {811041101} slv_ack1 {000001000}
+
+fsm_state_encoding {811041101} wr {000010000}
+
+fsm_state_encoding {811041101} rd {000100000}
+
+fsm_state_encoding {811041101} slv_ack2 {001000000}
+
+fsm_state_encoding {811041101} mstr_ack {010000000}
+
+fsm_state_encoding {811041101} stop {100000000}
+
+fsm_registers {811041101} {state[0]}  {state[1]}  {state[2]}  {state[3]}  {state[4]}  {state[5]}  {state[6]}  {state[7]}  {state[8]} 
+
+fsm_encoding {9860861} onehot
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_CMD {00000000000000001}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_CMD {00000000000000010}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_MSB {00000000000000100}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_MSB {00000000000001000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_LSB {00000000000010000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_LSB {00000000000100000}
+
+fsm_state_encoding {9860861} IDLE {00000000001000000}
+
+fsm_state_encoding {9860861} INIT_DELAY {00000000010000000}
+
+fsm_state_encoding {9860861} WRITE_POINTER {00000000100000000}
+
+fsm_state_encoding {9860861} WAIT_WRITE {00000001000000000}
+
+fsm_state_encoding {9860861} RESTART_DELAY {00000010000000000}
+
+fsm_state_encoding {9860861} READ_MSB {00000100000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_MSB {00001000000000000}
+
+fsm_state_encoding {9860861} READ_LSB {00010000000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_LSB {00100000000000000}
+
+fsm_state_encoding {9860861} DATA_COMPLETE {01000000000000000}
+
+fsm_state_encoding {9860861} ERROR_STATE {10000000000000000}
+
+fsm_registers {9860861} {current_state[16]}  {current_state[15]}  {current_state[14]}  {current_state[13]}  {current_state[12]}  {current_state[11]}  {current_state[10]}  {current_state[9]}  {current_state[8]}  {current_state[7]}  {current_state[6]}  {current_state[5]}  {current_state[4]}  {current_state[3]}  {current_state[2]}  {current_state[1]}  {current_state[0]} 
+
+fsm_encoding {811041101} onehot
+
+fsm_state_encoding {811041101} ready {000000001}
+
+fsm_state_encoding {811041101} start {000000010}
+
+fsm_state_encoding {811041101} command {000000100}
+
+fsm_state_encoding {811041101} slv_ack1 {000001000}
+
+fsm_state_encoding {811041101} wr {000010000}
+
+fsm_state_encoding {811041101} rd {000100000}
+
+fsm_state_encoding {811041101} slv_ack2 {001000000}
+
+fsm_state_encoding {811041101} mstr_ack {010000000}
+
+fsm_state_encoding {811041101} stop {100000000}
+
+fsm_registers {811041101} {state[0]}  {state[1]}  {state[2]}  {state[3]}  {state[4]}  {state[5]}  {state[6]}  {state[7]}  {state[8]} 
+
+fsm_encoding {9860861} onehot
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_CMD {00000000000000001}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_CMD {00000000000000010}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_MSB {00000000000000100}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_MSB {00000000000001000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_LSB {00000000000010000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_LSB {00000000000100000}
+
+fsm_state_encoding {9860861} IDLE {00000000001000000}
+
+fsm_state_encoding {9860861} INIT_DELAY {00000000010000000}
+
+fsm_state_encoding {9860861} WRITE_POINTER {00000000100000000}
+
+fsm_state_encoding {9860861} WAIT_WRITE {00000001000000000}
+
+fsm_state_encoding {9860861} RESTART_DELAY {00000010000000000}
+
+fsm_state_encoding {9860861} READ_MSB {00000100000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_MSB {00001000000000000}
+
+fsm_state_encoding {9860861} READ_LSB {00010000000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_LSB {00100000000000000}
+
+fsm_state_encoding {9860861} DATA_COMPLETE {01000000000000000}
+
+fsm_state_encoding {9860861} ERROR_STATE {10000000000000000}
+
+fsm_registers {9860861} {current_state[16]}  {current_state[15]}  {current_state[14]}  {current_state[13]}  {current_state[12]}  {current_state[11]}  {current_state[10]}  {current_state[9]}  {current_state[8]}  {current_state[7]}  {current_state[6]}  {current_state[5]}  {current_state[4]}  {current_state[3]}  {current_state[2]}  {current_state[1]}  {current_state[0]} 
+
+fsm_encoding {811041101} onehot
+
+fsm_state_encoding {811041101} ready {000000001}
+
+fsm_state_encoding {811041101} start {000000010}
+
+fsm_state_encoding {811041101} command {000000100}
+
+fsm_state_encoding {811041101} slv_ack1 {000001000}
+
+fsm_state_encoding {811041101} wr {000010000}
+
+fsm_state_encoding {811041101} rd {000100000}
+
+fsm_state_encoding {811041101} slv_ack2 {001000000}
+
+fsm_state_encoding {811041101} mstr_ack {010000000}
+
+fsm_state_encoding {811041101} stop {100000000}
+
+fsm_registers {811041101} {state[0]}  {state[1]}  {state[2]}  {state[3]}  {state[4]}  {state[5]}  {state[6]}  {state[7]}  {state[8]} 
+
+fsm_encoding {9860861} onehot
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_CMD {00000000000000001}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_CMD {00000000000000010}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_MSB {00000000000000100}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_MSB {00000000000001000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_LSB {00000000000010000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_LSB {00000000000100000}
+
+fsm_state_encoding {9860861} IDLE {00000000001000000}
+
+fsm_state_encoding {9860861} INIT_DELAY {00000000010000000}
+
+fsm_state_encoding {9860861} WRITE_POINTER {00000000100000000}
+
+fsm_state_encoding {9860861} WAIT_WRITE {00000001000000000}
+
+fsm_state_encoding {9860861} RESTART_DELAY {00000010000000000}
+
+fsm_state_encoding {9860861} READ_MSB {00000100000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_MSB {00001000000000000}
+
+fsm_state_encoding {9860861} READ_LSB {00010000000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_LSB {00100000000000000}
+
+fsm_state_encoding {9860861} DATA_COMPLETE {01000000000000000}
+
+fsm_state_encoding {9860861} ERROR_STATE {10000000000000000}
+
+fsm_registers {9860861} {current_state[16]}  {current_state[15]}  {current_state[14]}  {current_state[13]}  {current_state[12]}  {current_state[11]}  {current_state[10]}  {current_state[9]}  {current_state[8]}  {current_state[7]}  {current_state[6]}  {current_state[5]}  {current_state[4]}  {current_state[3]}  {current_state[2]}  {current_state[1]}  {current_state[0]} 
+
+fsm_encoding {811041101} onehot
+
+fsm_state_encoding {811041101} ready {000000001}
+
+fsm_state_encoding {811041101} start {000000010}
+
+fsm_state_encoding {811041101} command {000000100}
+
+fsm_state_encoding {811041101} slv_ack1 {000001000}
+
+fsm_state_encoding {811041101} wr {000010000}
+
+fsm_state_encoding {811041101} rd {000100000}
+
+fsm_state_encoding {811041101} slv_ack2 {001000000}
+
+fsm_state_encoding {811041101} mstr_ack {010000000}
+
+fsm_state_encoding {811041101} stop {100000000}
+
+fsm_registers {811041101} {state[0]}  {state[1]}  {state[2]}  {state[3]}  {state[4]}  {state[5]}  {state[6]}  {state[7]}  {state[8]} 
+
+fsm_encoding {9860861} onehot
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_CMD {00000000000000001}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_CMD {00000000000000010}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_MSB {00000000000000100}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_MSB {00000000000001000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_LSB {00000000000010000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_LSB {00000000000100000}
+
+fsm_state_encoding {9860861} IDLE {00000000001000000}
+
+fsm_state_encoding {9860861} INIT_DELAY {00000000010000000}
+
+fsm_state_encoding {9860861} WRITE_POINTER {00000000100000000}
+
+fsm_state_encoding {9860861} WAIT_WRITE {00000001000000000}
+
+fsm_state_encoding {9860861} RESTART_DELAY {00000010000000000}
+
+fsm_state_encoding {9860861} READ_MSB {00000100000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_MSB {00001000000000000}
+
+fsm_state_encoding {9860861} READ_LSB {00010000000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_LSB {00100000000000000}
+
+fsm_state_encoding {9860861} DATA_COMPLETE {01000000000000000}
+
+fsm_state_encoding {9860861} ERROR_STATE {10000000000000000}
+
+fsm_registers {9860861} {current_state[16]}  {current_state[15]}  {current_state[14]}  {current_state[13]}  {current_state[12]}  {current_state[11]}  {current_state[10]}  {current_state[9]}  {current_state[8]}  {current_state[7]}  {current_state[6]}  {current_state[5]}  {current_state[4]}  {current_state[3]}  {current_state[2]}  {current_state[1]}  {current_state[0]} 
+
+fsm_encoding {811041101} onehot
+
+fsm_state_encoding {811041101} ready {000000001}
+
+fsm_state_encoding {811041101} start {000000010}
+
+fsm_state_encoding {811041101} command {000000100}
+
+fsm_state_encoding {811041101} slv_ack1 {000001000}
+
+fsm_state_encoding {811041101} wr {000010000}
+
+fsm_state_encoding {811041101} rd {000100000}
+
+fsm_state_encoding {811041101} slv_ack2 {001000000}
+
+fsm_state_encoding {811041101} mstr_ack {010000000}
+
+fsm_state_encoding {811041101} stop {100000000}
+
+fsm_registers {811041101} {state[0]}  {state[1]}  {state[2]}  {state[3]}  {state[4]}  {state[5]}  {state[6]}  {state[7]}  {state[8]} 
+
+fsm_encoding {9860861} onehot
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_CMD {00000000000000001}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_CMD {00000000000000010}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_MSB {00000000000000100}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_MSB {00000000000001000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_LSB {00000000000010000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_LSB {00000000000100000}
+
+fsm_state_encoding {9860861} IDLE {00000000001000000}
+
+fsm_state_encoding {9860861} INIT_DELAY {00000000010000000}
+
+fsm_state_encoding {9860861} WRITE_POINTER {00000000100000000}
+
+fsm_state_encoding {9860861} WAIT_WRITE {00000001000000000}
+
+fsm_state_encoding {9860861} RESTART_DELAY {00000010000000000}
+
+fsm_state_encoding {9860861} READ_MSB {00000100000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_MSB {00001000000000000}
+
+fsm_state_encoding {9860861} READ_LSB {00010000000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_LSB {00100000000000000}
+
+fsm_state_encoding {9860861} DATA_COMPLETE {01000000000000000}
+
+fsm_state_encoding {9860861} ERROR_STATE {10000000000000000}
+
+fsm_registers {9860861} {current_state[16]}  {current_state[15]}  {current_state[14]}  {current_state[13]}  {current_state[12]}  {current_state[11]}  {current_state[10]}  {current_state[9]}  {current_state[8]}  {current_state[7]}  {current_state[6]}  {current_state[5]}  {current_state[4]}  {current_state[3]}  {current_state[2]}  {current_state[1]}  {current_state[0]} 
+
+fsm_encoding {811041101} onehot
+
+fsm_state_encoding {811041101} ready {000000001}
+
+fsm_state_encoding {811041101} start {000000010}
+
+fsm_state_encoding {811041101} command {000000100}
+
+fsm_state_encoding {811041101} slv_ack1 {000001000}
+
+fsm_state_encoding {811041101} wr {000010000}
+
+fsm_state_encoding {811041101} rd {000100000}
+
+fsm_state_encoding {811041101} slv_ack2 {001000000}
+
+fsm_state_encoding {811041101} mstr_ack {010000000}
+
+fsm_state_encoding {811041101} stop {100000000}
+
+fsm_registers {811041101} {state[0]}  {state[1]}  {state[2]}  {state[3]}  {state[4]}  {state[5]}  {state[6]}  {state[7]}  {state[8]} 
+
+fsm_encoding {9860861} onehot
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_CMD {00000000000000001}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_CMD {00000000000000010}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_MSB {00000000000000100}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_MSB {00000000000001000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_LSB {00000000000010000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_LSB {00000000000100000}
+
+fsm_state_encoding {9860861} IDLE {00000000001000000}
+
+fsm_state_encoding {9860861} INIT_DELAY {00000000010000000}
+
+fsm_state_encoding {9860861} WRITE_POINTER {00000000100000000}
+
+fsm_state_encoding {9860861} WAIT_WRITE {00000001000000000}
+
+fsm_state_encoding {9860861} RESTART_DELAY {00000010000000000}
+
+fsm_state_encoding {9860861} READ_MSB {00000100000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_MSB {00001000000000000}
+
+fsm_state_encoding {9860861} READ_LSB {00010000000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_LSB {00100000000000000}
+
+fsm_state_encoding {9860861} DATA_COMPLETE {01000000000000000}
+
+fsm_state_encoding {9860861} ERROR_STATE {10000000000000000}
+
+fsm_registers {9860861} {current_state[16]}  {current_state[15]}  {current_state[14]}  {current_state[13]}  {current_state[12]}  {current_state[11]}  {current_state[10]}  {current_state[9]}  {current_state[8]}  {current_state[7]}  {current_state[6]}  {current_state[5]}  {current_state[4]}  {current_state[3]}  {current_state[2]}  {current_state[1]}  {current_state[0]} 
+
+fsm_encoding {811041101} onehot
+
+fsm_state_encoding {811041101} ready {000000001}
+
+fsm_state_encoding {811041101} start {000000010}
+
+fsm_state_encoding {811041101} command {000000100}
+
+fsm_state_encoding {811041101} slv_ack1 {000001000}
+
+fsm_state_encoding {811041101} wr {000010000}
+
+fsm_state_encoding {811041101} rd {000100000}
+
+fsm_state_encoding {811041101} slv_ack2 {001000000}
+
+fsm_state_encoding {811041101} mstr_ack {010000000}
+
+fsm_state_encoding {811041101} stop {100000000}
+
+fsm_registers {811041101} {state[0]}  {state[1]}  {state[2]}  {state[3]}  {state[4]}  {state[5]}  {state[6]}  {state[7]}  {state[8]} 
+
+fsm_encoding {9860861} onehot
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_CMD {00000000000000001}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_CMD {00000000000000010}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_MSB {00000000000000100}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_MSB {00000000000001000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_LSB {00000000000010000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_LSB {00000000000100000}
+
+fsm_state_encoding {9860861} IDLE {00000000001000000}
+
+fsm_state_encoding {9860861} INIT_DELAY {00000000010000000}
+
+fsm_state_encoding {9860861} WRITE_POINTER {00000000100000000}
+
+fsm_state_encoding {9860861} WAIT_WRITE {00000001000000000}
+
+fsm_state_encoding {9860861} RESTART_DELAY {00000010000000000}
+
+fsm_state_encoding {9860861} READ_MSB {00000100000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_MSB {00001000000000000}
+
+fsm_state_encoding {9860861} READ_LSB {00010000000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_LSB {00100000000000000}
+
+fsm_state_encoding {9860861} DATA_COMPLETE {01000000000000000}
+
+fsm_state_encoding {9860861} ERROR_STATE {10000000000000000}
+
+fsm_registers {9860861} {current_state[16]}  {current_state[15]}  {current_state[14]}  {current_state[13]}  {current_state[12]}  {current_state[11]}  {current_state[10]}  {current_state[9]}  {current_state[8]}  {current_state[7]}  {current_state[6]}  {current_state[5]}  {current_state[4]}  {current_state[3]}  {current_state[2]}  {current_state[1]}  {current_state[0]} 
+
+fsm_encoding {811041101} onehot
+
+fsm_state_encoding {811041101} ready {000000001}
+
+fsm_state_encoding {811041101} start {000000010}
+
+fsm_state_encoding {811041101} command {000000100}
+
+fsm_state_encoding {811041101} slv_ack1 {000001000}
+
+fsm_state_encoding {811041101} wr {000010000}
+
+fsm_state_encoding {811041101} rd {000100000}
+
+fsm_state_encoding {811041101} slv_ack2 {001000000}
+
+fsm_state_encoding {811041101} mstr_ack {010000000}
+
+fsm_state_encoding {811041101} stop {100000000}
+
+fsm_registers {811041101} {state[0]}  {state[1]}  {state[2]}  {state[3]}  {state[4]}  {state[5]}  {state[6]}  {state[7]}  {state[8]} 
+
+fsm_encoding {9860861} onehot
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_CMD {00000000000000001}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_CMD {00000000000000010}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_MSB {00000000000000100}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_MSB {00000000000001000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_LSB {00000000000010000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_LSB {00000000000100000}
+
+fsm_state_encoding {9860861} IDLE {00000000001000000}
+
+fsm_state_encoding {9860861} INIT_DELAY {00000000010000000}
+
+fsm_state_encoding {9860861} WRITE_POINTER {00000000100000000}
+
+fsm_state_encoding {9860861} WAIT_WRITE {00000001000000000}
+
+fsm_state_encoding {9860861} RESTART_DELAY {00000010000000000}
+
+fsm_state_encoding {9860861} READ_MSB {00000100000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_MSB {00001000000000000}
+
+fsm_state_encoding {9860861} READ_LSB {00010000000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_LSB {00100000000000000}
+
+fsm_state_encoding {9860861} DATA_COMPLETE {01000000000000000}
+
+fsm_state_encoding {9860861} ERROR_STATE {10000000000000000}
+
+fsm_registers {9860861} {current_state[16]}  {current_state[15]}  {current_state[14]}  {current_state[13]}  {current_state[12]}  {current_state[11]}  {current_state[10]}  {current_state[9]}  {current_state[8]}  {current_state[7]}  {current_state[6]}  {current_state[5]}  {current_state[4]}  {current_state[3]}  {current_state[2]}  {current_state[1]}  {current_state[0]} 
+
+fsm_encoding {811041101} onehot
+
+fsm_state_encoding {811041101} ready {000000001}
+
+fsm_state_encoding {811041101} start {000000010}
+
+fsm_state_encoding {811041101} command {000000100}
+
+fsm_state_encoding {811041101} slv_ack1 {000001000}
+
+fsm_state_encoding {811041101} wr {000010000}
+
+fsm_state_encoding {811041101} rd {000100000}
+
+fsm_state_encoding {811041101} slv_ack2 {001000000}
+
+fsm_state_encoding {811041101} mstr_ack {010000000}
+
+fsm_state_encoding {811041101} stop {100000000}
+
+fsm_registers {811041101} {state[0]}  {state[1]}  {state[2]}  {state[3]}  {state[4]}  {state[5]}  {state[6]}  {state[7]}  {state[8]} 
+
+fsm_encoding {9860861} onehot
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_CMD {00000000000000001}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_CMD {00000000000000010}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_MSB {00000000000000100}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_MSB {00000000000001000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_LSB {00000000000010000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_LSB {00000000000100000}
+
+fsm_state_encoding {9860861} IDLE {00000000001000000}
+
+fsm_state_encoding {9860861} INIT_DELAY {00000000010000000}
+
+fsm_state_encoding {9860861} WRITE_POINTER {00000000100000000}
+
+fsm_state_encoding {9860861} WAIT_WRITE {00000001000000000}
+
+fsm_state_encoding {9860861} RESTART_DELAY {00000010000000000}
+
+fsm_state_encoding {9860861} READ_MSB {00000100000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_MSB {00001000000000000}
+
+fsm_state_encoding {9860861} READ_LSB {00010000000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_LSB {00100000000000000}
+
+fsm_state_encoding {9860861} DATA_COMPLETE {01000000000000000}
+
+fsm_state_encoding {9860861} ERROR_STATE {10000000000000000}
+
+fsm_registers {9860861} {current_state[16]}  {current_state[15]}  {current_state[14]}  {current_state[13]}  {current_state[12]}  {current_state[11]}  {current_state[10]}  {current_state[9]}  {current_state[8]}  {current_state[7]}  {current_state[6]}  {current_state[5]}  {current_state[4]}  {current_state[3]}  {current_state[2]}  {current_state[1]}  {current_state[0]} 
+
+fsm_encoding {811041101} onehot
+
+fsm_state_encoding {811041101} ready {000000001}
+
+fsm_state_encoding {811041101} start {000000010}
+
+fsm_state_encoding {811041101} command {000000100}
+
+fsm_state_encoding {811041101} slv_ack1 {000001000}
+
+fsm_state_encoding {811041101} wr {000010000}
+
+fsm_state_encoding {811041101} rd {000100000}
+
+fsm_state_encoding {811041101} slv_ack2 {001000000}
+
+fsm_state_encoding {811041101} mstr_ack {010000000}
+
+fsm_state_encoding {811041101} stop {100000000}
+
+fsm_registers {811041101} {state[0]}  {state[1]}  {state[2]}  {state[3]}  {state[4]}  {state[5]}  {state[6]}  {state[7]}  {state[8]} 
+
+fsm_encoding {9860861} onehot
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_CMD {00000000000000001}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_CMD {00000000000000010}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_MSB {00000000000000100}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_MSB {00000000000001000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_LSB {00000000000010000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_LSB {00000000000100000}
+
+fsm_state_encoding {9860861} IDLE {00000000001000000}
+
+fsm_state_encoding {9860861} INIT_DELAY {00000000010000000}
+
+fsm_state_encoding {9860861} WRITE_POINTER {00000000100000000}
+
+fsm_state_encoding {9860861} WAIT_WRITE {00000001000000000}
+
+fsm_state_encoding {9860861} RESTART_DELAY {00000010000000000}
+
+fsm_state_encoding {9860861} READ_MSB {00000100000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_MSB {00001000000000000}
+
+fsm_state_encoding {9860861} READ_LSB {00010000000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_LSB {00100000000000000}
+
+fsm_state_encoding {9860861} DATA_COMPLETE {01000000000000000}
+
+fsm_state_encoding {9860861} ERROR_STATE {10000000000000000}
+
+fsm_registers {9860861} {current_state[16]}  {current_state[15]}  {current_state[14]}  {current_state[13]}  {current_state[12]}  {current_state[11]}  {current_state[10]}  {current_state[9]}  {current_state[8]}  {current_state[7]}  {current_state[6]}  {current_state[5]}  {current_state[4]}  {current_state[3]}  {current_state[2]}  {current_state[1]}  {current_state[0]} 
+
+fsm_encoding {811041101} onehot
+
+fsm_state_encoding {811041101} ready {000000001}
+
+fsm_state_encoding {811041101} start {000000010}
+
+fsm_state_encoding {811041101} command {000000100}
+
+fsm_state_encoding {811041101} slv_ack1 {000001000}
+
+fsm_state_encoding {811041101} wr {000010000}
+
+fsm_state_encoding {811041101} rd {000100000}
+
+fsm_state_encoding {811041101} slv_ack2 {001000000}
+
+fsm_state_encoding {811041101} mstr_ack {010000000}
+
+fsm_state_encoding {811041101} stop {100000000}
+
+fsm_registers {811041101} {state[0]}  {state[1]}  {state[2]}  {state[3]}  {state[4]}  {state[5]}  {state[6]}  {state[7]}  {state[8]} 
+
+fsm_encoding {9860861} onehot
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_CMD {00000000000000001}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_CMD {00000000000000010}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_MSB {00000000000000100}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_MSB {00000000000001000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_LSB {00000000000010000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_LSB {00000000000100000}
+
+fsm_state_encoding {9860861} IDLE {00000000001000000}
+
+fsm_state_encoding {9860861} INIT_DELAY {00000000010000000}
+
+fsm_state_encoding {9860861} WRITE_POINTER {00000000100000000}
+
+fsm_state_encoding {9860861} WAIT_WRITE {00000001000000000}
+
+fsm_state_encoding {9860861} RESTART_DELAY {00000010000000000}
+
+fsm_state_encoding {9860861} READ_MSB {00000100000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_MSB {00001000000000000}
+
+fsm_state_encoding {9860861} READ_LSB {00010000000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_LSB {00100000000000000}
+
+fsm_state_encoding {9860861} DATA_COMPLETE {01000000000000000}
+
+fsm_state_encoding {9860861} ERROR_STATE {10000000000000000}
+
+fsm_registers {9860861} {current_state[16]}  {current_state[15]}  {current_state[14]}  {current_state[13]}  {current_state[12]}  {current_state[11]}  {current_state[10]}  {current_state[9]}  {current_state[8]}  {current_state[7]}  {current_state[6]}  {current_state[5]}  {current_state[4]}  {current_state[3]}  {current_state[2]}  {current_state[1]}  {current_state[0]} 
+
+fsm_encoding {811041101} onehot
+
+fsm_state_encoding {811041101} ready {000000001}
+
+fsm_state_encoding {811041101} start {000000010}
+
+fsm_state_encoding {811041101} command {000000100}
+
+fsm_state_encoding {811041101} slv_ack1 {000001000}
+
+fsm_state_encoding {811041101} wr {000010000}
+
+fsm_state_encoding {811041101} rd {000100000}
+
+fsm_state_encoding {811041101} slv_ack2 {001000000}
+
+fsm_state_encoding {811041101} mstr_ack {010000000}
+
+fsm_state_encoding {811041101} stop {100000000}
+
+fsm_registers {811041101} {state[0]}  {state[1]}  {state[2]}  {state[3]}  {state[4]}  {state[5]}  {state[6]}  {state[7]}  {state[8]} 
+
+fsm_encoding {9860861} onehot
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_CMD {00000000000000001}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_CMD {00000000000000010}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_MSB {00000000000000100}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_MSB {00000000000001000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_LSB {00000000000010000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_LSB {00000000000100000}
+
+fsm_state_encoding {9860861} IDLE {00000000001000000}
+
+fsm_state_encoding {9860861} INIT_DELAY {00000000010000000}
+
+fsm_state_encoding {9860861} WRITE_POINTER {00000000100000000}
+
+fsm_state_encoding {9860861} WAIT_WRITE {00000001000000000}
+
+fsm_state_encoding {9860861} RESTART_DELAY {00000010000000000}
+
+fsm_state_encoding {9860861} READ_MSB {00000100000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_MSB {00001000000000000}
+
+fsm_state_encoding {9860861} READ_LSB {00010000000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_LSB {00100000000000000}
+
+fsm_state_encoding {9860861} DATA_COMPLETE {01000000000000000}
+
+fsm_state_encoding {9860861} ERROR_STATE {10000000000000000}
+
+fsm_registers {9860861} {current_state[16]}  {current_state[15]}  {current_state[14]}  {current_state[13]}  {current_state[12]}  {current_state[11]}  {current_state[10]}  {current_state[9]}  {current_state[8]}  {current_state[7]}  {current_state[6]}  {current_state[5]}  {current_state[4]}  {current_state[3]}  {current_state[2]}  {current_state[1]}  {current_state[0]} 
+
+fsm_encoding {811041101} onehot
+
+fsm_state_encoding {811041101} ready {000000001}
+
+fsm_state_encoding {811041101} start {000000010}
+
+fsm_state_encoding {811041101} command {000000100}
+
+fsm_state_encoding {811041101} slv_ack1 {000001000}
+
+fsm_state_encoding {811041101} wr {000010000}
+
+fsm_state_encoding {811041101} rd {000100000}
+
+fsm_state_encoding {811041101} slv_ack2 {001000000}
+
+fsm_state_encoding {811041101} mstr_ack {010000000}
+
+fsm_state_encoding {811041101} stop {100000000}
+
+fsm_registers {811041101} {state[0]}  {state[1]}  {state[2]}  {state[3]}  {state[4]}  {state[5]}  {state[6]}  {state[7]}  {state[8]} 
+
+fsm_encoding {9860861} onehot
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_CMD {00000000000000001}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_CMD {00000000000000010}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_MSB {00000000000000100}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_MSB {00000000000001000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_LSB {00000000000010000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_LSB {00000000000100000}
+
+fsm_state_encoding {9860861} IDLE {00000000001000000}
+
+fsm_state_encoding {9860861} INIT_DELAY {00000000010000000}
+
+fsm_state_encoding {9860861} WRITE_POINTER {00000000100000000}
+
+fsm_state_encoding {9860861} WAIT_WRITE {00000001000000000}
+
+fsm_state_encoding {9860861} RESTART_DELAY {00000010000000000}
+
+fsm_state_encoding {9860861} READ_MSB {00000100000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_MSB {00001000000000000}
+
+fsm_state_encoding {9860861} READ_LSB {00010000000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_LSB {00100000000000000}
+
+fsm_state_encoding {9860861} DATA_COMPLETE {01000000000000000}
+
+fsm_state_encoding {9860861} ERROR_STATE {10000000000000000}
+
+fsm_registers {9860861} {current_state[16]}  {current_state[15]}  {current_state[14]}  {current_state[13]}  {current_state[12]}  {current_state[11]}  {current_state[10]}  {current_state[9]}  {current_state[8]}  {current_state[7]}  {current_state[6]}  {current_state[5]}  {current_state[4]}  {current_state[3]}  {current_state[2]}  {current_state[1]}  {current_state[0]} 
+
+fsm_encoding {811041101} onehot
+
+fsm_state_encoding {811041101} ready {000000001}
+
+fsm_state_encoding {811041101} start {000000010}
+
+fsm_state_encoding {811041101} command {000000100}
+
+fsm_state_encoding {811041101} slv_ack1 {000001000}
+
+fsm_state_encoding {811041101} wr {000010000}
+
+fsm_state_encoding {811041101} rd {000100000}
+
+fsm_state_encoding {811041101} slv_ack2 {001000000}
+
+fsm_state_encoding {811041101} mstr_ack {010000000}
+
+fsm_state_encoding {811041101} stop {100000000}
+
+fsm_registers {811041101} {state[0]}  {state[1]}  {state[2]}  {state[3]}  {state[4]}  {state[5]}  {state[6]}  {state[7]}  {state[8]} 
+
+fsm_encoding {9860861} onehot
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_CMD {00000000000000001}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_CMD {00000000000000010}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_MSB {00000000000000100}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_MSB {00000000000001000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_LSB {00000000000010000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_LSB {00000000000100000}
+
+fsm_state_encoding {9860861} IDLE {00000000001000000}
+
+fsm_state_encoding {9860861} INIT_DELAY {00000000010000000}
+
+fsm_state_encoding {9860861} WRITE_POINTER {00000000100000000}
+
+fsm_state_encoding {9860861} WAIT_WRITE {00000001000000000}
+
+fsm_state_encoding {9860861} RESTART_DELAY {00000010000000000}
+
+fsm_state_encoding {9860861} READ_MSB {00000100000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_MSB {00001000000000000}
+
+fsm_state_encoding {9860861} READ_LSB {00010000000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_LSB {00100000000000000}
+
+fsm_state_encoding {9860861} DATA_COMPLETE {01000000000000000}
+
+fsm_state_encoding {9860861} ERROR_STATE {10000000000000000}
+
+fsm_registers {9860861} {current_state[16]}  {current_state[15]}  {current_state[14]}  {current_state[13]}  {current_state[12]}  {current_state[11]}  {current_state[10]}  {current_state[9]}  {current_state[8]}  {current_state[7]}  {current_state[6]}  {current_state[5]}  {current_state[4]}  {current_state[3]}  {current_state[2]}  {current_state[1]}  {current_state[0]} 
+
+fsm_encoding {811041101} onehot
+
+fsm_state_encoding {811041101} ready {000000001}
+
+fsm_state_encoding {811041101} start {000000010}
+
+fsm_state_encoding {811041101} command {000000100}
+
+fsm_state_encoding {811041101} slv_ack1 {000001000}
+
+fsm_state_encoding {811041101} wr {000010000}
+
+fsm_state_encoding {811041101} rd {000100000}
+
+fsm_state_encoding {811041101} slv_ack2 {001000000}
+
+fsm_state_encoding {811041101} mstr_ack {010000000}
+
+fsm_state_encoding {811041101} stop {100000000}
+
+fsm_registers {811041101} {state[0]}  {state[1]}  {state[2]}  {state[3]}  {state[4]}  {state[5]}  {state[6]}  {state[7]}  {state[8]} 
+
+fsm_encoding {9860861} onehot
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_CMD {00000000000000001}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_CMD {00000000000000010}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_MSB {00000000000000100}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_MSB {00000000000001000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WRITE_LSB {00000000000010000}
+
+fsm_state_encoding {9860861} AUTO_INIT_WAIT_LSB {00000000000100000}
+
+fsm_state_encoding {9860861} IDLE {00000000001000000}
+
+fsm_state_encoding {9860861} INIT_DELAY {00000000010000000}
+
+fsm_state_encoding {9860861} WRITE_POINTER {00000000100000000}
+
+fsm_state_encoding {9860861} WAIT_WRITE {00000001000000000}
+
+fsm_state_encoding {9860861} RESTART_DELAY {00000010000000000}
+
+fsm_state_encoding {9860861} READ_MSB {00000100000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_MSB {00001000000000000}
+
+fsm_state_encoding {9860861} READ_LSB {00010000000000000}
+
+fsm_state_encoding {9860861} WAIT_READ_LSB {00100000000000000}
+
+fsm_state_encoding {9860861} DATA_COMPLETE {01000000000000000}
+
+fsm_state_encoding {9860861} ERROR_STATE {10000000000000000}
+
+fsm_registers {9860861} {current_state[16]}  {current_state[15]}  {current_state[14]}  {current_state[13]}  {current_state[12]}  {current_state[11]}  {current_state[10]}  {current_state[9]}  {current_state[8]}  {current_state[7]}  {current_state[6]}  {current_state[5]}  {current_state[4]}  {current_state[3]}  {current_state[2]}  {current_state[1]}  {current_state[0]} 

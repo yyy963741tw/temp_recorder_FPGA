@@ -1,0 +1,492 @@
+<html><body><samp><pre>
+<!@TC:1752465429>
+# Mon Jul 14 11:57:02 2025
+
+
+Copyright (C) 1994-2021 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: R-2021.03L-SP1
+Install: C:\lscc\diamond\3.12\synpbase
+OS: Windows 6.2
+
+Hostname: WOONDER-PC
+
+Implementation : impl1
+<a name=mapperReport9></a>Synopsys Lattice Technology Mapper, Version map202103lat, Build 070R, Built Oct  6 2021 11:12:38, @</a>
+
+
+Mapper Startup Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 119MB peak: 119MB)
+
+@N:<a href="@N:MF916:@XP_HELP">MF916</a> : <!@TM:1752465429> | Option synthesis_strategy=base is enabled.  
+@N:<a href="@N:MF248:@XP_HELP">MF248</a> : <!@TM:1752465429> | Running in 64-bit mode. 
+@N:<a href="@N:MF666:@XP_HELP">MF666</a> : <!@TM:1752465429> | Clock conversion enabled. (Command "set_option -fix_gated_and_generated_clocks 1" in the project file.) 
+
+Design Input Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 120MB peak: 131MB)
+
+
+Mapper Initialization Complete (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 121MB peak: 131MB)
+
+
+Start loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 134MB peak: 134MB)
+
+
+Finished loading timing files (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 136MB peak: 138MB)
+
+
+
+Starting Optimization and Mapping (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 169MB peak: 169MB)
+
+@N:<a href="@N:MT206:@XP_HELP">MT206</a> : <!@TM:1752465429> | Auto Constrain mode is enabled 
+
+Finished RTL optimizations (Real Time elapsed 0h:00m:00s; CPU Time elapsed 0h:00m:00s; Memory used current: 173MB peak: 173MB)
+
+@N:<a href="@N:MO231:@XP_HELP">MO231</a> : <a href="f:\wu\lattice\iicxn\i2c_top.v:73:0:73:6:@N:MO231:@XP_MSG">i2c_top.v(73)</a><!@TM:1752465429> | Found counter in view:work.i2c_temp_sensor(verilog) instance delay_cnt[9:0] 
+@N:<a href="@N:MF179:@XP_HELP">MF179</a> : <a href="f:\wu\lattice\iicxn\cy22150\i2c_master.vhd:172:31:172:51:@N:MF179:@XP_MSG">i2c_master.vhd(172)</a><!@TM:1752465429> | Found 8 by 8 bit equality operator ('==') un28_data_clk (in view: work.i2c_master(logic))
+
+Starting factoring (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:01s; Memory used current: 175MB peak: 175MB)
+
+
+Finished factoring (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:01s; Memory used current: 177MB peak: 177MB)
+
+
+Available hyper_sources - for debug and ip models
+	None Found
+
+
+Finished generic timing optimizations - Pass 1 (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:01s; Memory used current: 179MB peak: 179MB)
+
+
+Starting Early Timing Optimization (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:01s; Memory used current: 179MB peak: 180MB)
+
+
+Finished Early Timing Optimization (Real Time elapsed 0h:00m:02s; CPU Time elapsed 0h:00m:01s; Memory used current: 180MB peak: 180MB)
+
+
+Finished generic timing optimizations - Pass 2 (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:01s; Memory used current: 180MB peak: 181MB)
+
+
+Finished preparing to map (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:01s; Memory used current: 180MB peak: 181MB)
+
+
+Finished technology mapping (Real Time elapsed 0h:00m:03s; CPU Time elapsed 0h:00m:01s; Memory used current: 183MB peak: 183MB)
+
+Pass		 CPU time		Worst Slack		Luts / Registers
+------------------------------------------------------------
+   1		0h:00m:01s		    -2.33ns		 131 /       124
+   2		0h:00m:01s		    -2.33ns		 127 /       124
+   3		0h:00m:01s		    -1.79ns		 127 /       124
+@N:<a href="@N:FX271:@XP_HELP">FX271</a> : <a href="f:\wu\lattice\iicxn\cy22150\i2c_master.vhd:110:4:110:6:@N:FX271:@XP_MSG">i2c_master.vhd(110)</a><!@TM:1752465429> | Replicating instance I2C_Master_Temp.addr_rw[0] (in view: work.i2c_temp_sensor(verilog)) with 5 loads 1 time to improve timing.
+Timing driven replication report
+Added 1 Registers via timing driven replication
+Added 0 LUTs via timing driven replication
+
+   4		0h:00m:02s		    -1.79ns		 131 /       125
+   5		0h:00m:02s		    -1.65ns		 131 /       125
+   6		0h:00m:02s		    -1.18ns		 130 /       125
+   7		0h:00m:02s		    -0.83ns		 130 /       125
+   8		0h:00m:02s		    -0.60ns		 131 /       125
+
+
+   9		0h:00m:02s		    -1.21ns		 131 /       125
+
+Finished technology timing optimizations and critical path resynthesis (Real Time elapsed 0h:00m:04s; CPU Time elapsed 0h:00m:02s; Memory used current: 184MB peak: 185MB)
+
+@N:<a href="@N:FX164:@XP_HELP">FX164</a> : <!@TM:1752465429> | The option to pack registers in the IOB has not been specified. Please set syn_useioff attribute.   
+
+Finished restoring hierarchy (Real Time elapsed 0h:00m:04s; CPU Time elapsed 0h:00m:02s; Memory used current: 185MB peak: 185MB)
+
+
+Start Writing Netlists (Real Time elapsed 0h:00m:04s; CPU Time elapsed 0h:00m:02s; Memory used current: 147MB peak: 186MB)
+
+Writing Analyst data base F:\wu\LATTICE\IICxN\impl1\synwork\impl1_m.srm
+
+Finished Writing Netlist Databases (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:02s; Memory used current: 184MB peak: 186MB)
+
+Writing EDIF Netlist and constraint files
+@N:<a href="@N:FX1056:@XP_HELP">FX1056</a> : <!@TM:1752465429> | Writing EDF file: F:\wu\LATTICE\IICxN\impl1\impl1.edi 
+@N:<a href="@N:BW106:@XP_HELP">BW106</a> : <!@TM:1752465429> | Synplicity Constraint File capacitance units using default value of 1pF  
+
+Finished Writing EDIF Netlist and constraint files (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:02s; Memory used current: 189MB peak: 189MB)
+
+
+Finished Writing Netlists (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:02s; Memory used current: 189MB peak: 190MB)
+
+
+Start final timing analysis (Real Time elapsed 0h:00m:05s; CPU Time elapsed 0h:00m:03s; Memory used current: 187MB peak: 190MB)
+
+<font color=#A52A2A>@W:<a href="@W:MT420:@XP_HELP">MT420</a> : <!@TM:1752465429> | Found inferred clock i2c_temp_sensor|osc_int with period 5.87ns. Please declare a user-defined clock on port osc_int.</font> 
+
+
+<a name=timingReport10></a>##### START OF TIMING REPORT #####[</a>
+# Timing report written on Mon Jul 14 11:57:08 2025
+#
+
+
+Top view:               i2c_temp_sensor
+Requested Frequency:    170.3 MHz
+Wire load mode:         top
+Paths requested:        5
+Constraint File(s):    
+@N:<a href="@N:MT320:@XP_HELP">MT320</a> : <!@TM:1752465429> | This timing report is an estimate of place and route data. For final timing results, use the FPGA vendor place and route report. 
+
+@N:<a href="@N:MT322:@XP_HELP">MT322</a> : <!@TM:1752465429> | Clock constraints include only register-to-register paths associated with each individual clock. 
+
+
+
+<a name=performanceSummary11></a>Performance Summary</a>
+*******************
+
+
+Worst slack in design: -1.036
+
+                            Requested     Estimated     Requested     Estimated                Clock        Clock                
+Starting Clock              Frequency     Frequency     Period        Period        Slack      Type         Group                
+---------------------------------------------------------------------------------------------------------------------------------
+i2c_temp_sensor|osc_int     170.3 MHz     144.8 MHz     5.872         6.908         -1.036     inferred     Autoconstr_clkgroup_0
+=================================================================================================================================
+
+
+
+
+
+<a name=clockRelationships12></a>Clock Relationships</a>
+*******************
+
+Clocks                                            |    rise  to  rise    |    fall  to  fall   |    rise  to  fall   |    fall  to  rise 
+-----------------------------------------------------------------------------------------------------------------------------------------
+Starting                 Ending                   |  constraint  slack   |  constraint  slack  |  constraint  slack  |  constraint  slack
+-----------------------------------------------------------------------------------------------------------------------------------------
+i2c_temp_sensor|osc_int  i2c_temp_sensor|osc_int  |  5.872       -1.036  |  No paths    -      |  No paths    -      |  No paths    -    
+=========================================================================================================================================
+ Note: 'No paths' indicates there are no paths in the design for that pair of clock edges.
+       'Diff grp' indicates that paths exist but the starting clock and ending clock are in different clock groups.
+
+
+
+<a name=interfaceInfo13></a>Interface Information </a>
+*********************
+
+No IO constraint found
+
+
+
+====================================
+<a name=clockReport14></a>Detailed Report for Clock: i2c_temp_sensor|osc_int</a>
+====================================
+
+
+
+<a name=startingSlack15></a>Starting Points with Worst Slack</a>
+********************************
+
+                                    Starting                                                                        Arrival           
+Instance                            Reference                   Type         Pin     Net                            Time        Slack 
+                                    Clock                                                                                             
+--------------------------------------------------------------------------------------------------------------------------------------
+I2C_Master_Temp.bit_cnt[2]          i2c_temp_sensor|osc_int     FD1S3BX      Q       bit_cnt[2]                     1.296       -1.036
+I2C_Master_Temp_addr_rwio[1]        i2c_temp_sensor|osc_int     IFS1P3DX     Q       I2C_Master_Temp.addr_rw[1]     1.108       -0.848
+I2C_Master_Temp_addr_rwio[3]        i2c_temp_sensor|osc_int     IFS1P3DX     Q       I2C_Master_Temp.addr_rw[3]     1.108       -0.848
+I2C_Master_Temp.data_tx[1]          i2c_temp_sensor|osc_int     FD1P3AX      Q       data_tx[1]                     1.044       -0.784
+I2C_Master_Temp.data_tx[3]          i2c_temp_sensor|osc_int     FD1P3AX      Q       data_tx[3]                     1.044       -0.784
+I2C_Master_Temp.bit_cnt[1]          i2c_temp_sensor|osc_int     FD1S3BX      Q       bit_cnt[1]                     1.312       -0.322
+rw                                  i2c_temp_sensor|osc_int     FD1P3DX      Q       rw                             1.108       -0.225
+I2C_Master_Temp.addr_rw[0]          i2c_temp_sensor|osc_int     FD1P3AX      Q       addr_rw[0]                     1.148       -0.158
+I2C_Master_Temp.addr_rw_fast[0]     i2c_temp_sensor|osc_int     FD1P3AX      Q       addr_rw_fast[0]                0.972       -0.089
+I2C_Master_Temp_addr_rwio[5]        i2c_temp_sensor|osc_int     IFS1P3DX     Q       I2C_Master_Temp.addr_rw[5]     1.108       -0.083
+======================================================================================================================================
+
+
+<a name=endingSlack16></a>Ending Points with Worst Slack</a>
+******************************
+
+                             Starting                                                                Required           
+Instance                     Reference                   Type        Pin     Net                     Time         Slack 
+                             Clock                                                                                      
+------------------------------------------------------------------------------------------------------------------------
+I2C_Master_Temp.sda_int      i2c_temp_sensor|osc_int     FD1P3BX     D       N_122_i                 5.960        -1.036
+delay_cnt[9]                 i2c_temp_sensor|osc_int     FD1P3DX     D       delay_cnt_lm[9]         5.960        0.707 
+I2C_Master_Temp.state[3]     i2c_temp_sensor|osc_int     FD1P3DX     D       state_ns[5]             5.960        0.791 
+I2C_Master_Temp.state[4]     i2c_temp_sensor|osc_int     FD1P3DX     D       state_ns[4]             5.960        0.791 
+I2C_Master_Temp.state[7]     i2c_temp_sensor|osc_int     FD1P3DX     D       N_78_i_0                5.960        0.791 
+delay_cnt[7]                 i2c_temp_sensor|osc_int     FD1P3DX     D       delay_cnt_lm[7]         5.960        0.850 
+delay_cnt[8]                 i2c_temp_sensor|osc_int     FD1P3DX     D       delay_cnt_lm[8]         5.960        0.850 
+delay_cnt[5]                 i2c_temp_sensor|osc_int     FD1P3DX     D       delay_cnt_lm[5]         5.960        0.993 
+delay_cnt[6]                 i2c_temp_sensor|osc_int     FD1P3DX     D       delay_cnt_lm[6]         5.960        0.993 
+current_state[0]             i2c_temp_sensor|osc_int     FD1S3BX     D       current_state_ns[0]     5.766        1.087 
+========================================================================================================================
+
+
+
+<a name=worstPaths17></a>Worst Path Information</a>
+<a href="F:\wu\LATTICE\IICxN\impl1\synlog\impl1_fpga_mapper.srr:srsfF:\wu\LATTICE\IICxN\impl1\impl1.srs:fp:13554:15948:@XP_NAMES_GATE">View Worst Path in Analyst</a>
+***********************
+
+
+Path information for path number 1: 
+      Requested Period:                      5.872
+    - Setup time:                            -0.089
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         5.960
+
+    - Propagation time:                      6.997
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (critical) :                     -1.036
+
+    Number of logic level(s):                6
+    Starting point:                          I2C_Master_Temp.bit_cnt[2] / Q
+    Ending point:                            I2C_Master_Temp.sda_int / D
+    The start point is clocked by            i2c_temp_sensor|osc_int [rising] (rise=0.000 fall=2.936 period=5.872) on pin CK
+    The end   point is clocked by            i2c_temp_sensor|osc_int [rising] (rise=0.000 fall=2.936 period=5.872) on pin CK
+
+Instance / Net                                                 Pin      Pin               Arrival     No. of    
+Name                                              Type         Name     Dir     Delay     Time        Fan Out(s)
+----------------------------------------------------------------------------------------------------------------
+I2C_Master_Temp.bit_cnt[2]                        FD1S3BX      Q        Out     1.296     1.296 r     -         
+bit_cnt[2]                                        Net          -        -       -         -           24        
+I2C_Master_Temp.sda_int_15_m_3_i_a2_0_1_N_2L1     ORCALUT4     C        In      0.000     1.296 r     -         
+I2C_Master_Temp.sda_int_15_m_3_i_a2_0_1_N_2L1     ORCALUT4     Z        Out     1.017     2.313 r     -         
+sda_int_15_m_3_i_a2_0_1_N_2L1                     Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int_15_m_3_i_a2_0_1           ORCALUT4     D        In      0.000     2.313 r     -         
+I2C_Master_Temp.sda_int_15_m_3_i_a2_0_1           ORCALUT4     Z        Out     1.017     3.329 r     -         
+sda_int_15_m_3_i_a2_0_1                           Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int_RNO_9                     ORCALUT4     C        In      0.000     3.329 r     -         
+I2C_Master_Temp.sda_int_RNO_9                     ORCALUT4     Z        Out     1.017     4.346 r     -         
+N_160_0                                           Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int_RNO_5                     ORCALUT4     B        In      0.000     4.346 r     -         
+I2C_Master_Temp.sda_int_RNO_5                     ORCALUT4     Z        Out     1.017     5.363 f     -         
+g0_2                                              Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int_RNO_1                     ORCALUT4     B        In      0.000     5.363 f     -         
+I2C_Master_Temp.sda_int_RNO_1                     ORCALUT4     Z        Out     1.017     6.380 r     -         
+g0_1                                              Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int_RNO                       ORCALUT4     B        In      0.000     6.380 r     -         
+I2C_Master_Temp.sda_int_RNO                       ORCALUT4     Z        Out     0.617     6.997 r     -         
+N_122_i                                           Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int                           FD1P3BX      D        In      0.000     6.997 r     -         
+================================================================================================================
+
+
+Path information for path number 2: 
+      Requested Period:                      5.872
+    - Setup time:                            -0.089
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         5.960
+
+    - Propagation time:                      6.997
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (critical) :                     -1.036
+
+    Number of logic level(s):                6
+    Starting point:                          I2C_Master_Temp.bit_cnt[2] / Q
+    Ending point:                            I2C_Master_Temp.sda_int / D
+    The start point is clocked by            i2c_temp_sensor|osc_int [rising] (rise=0.000 fall=2.936 period=5.872) on pin CK
+    The end   point is clocked by            i2c_temp_sensor|osc_int [rising] (rise=0.000 fall=2.936 period=5.872) on pin CK
+
+Instance / Net                                  Pin      Pin               Arrival     No. of    
+Name                               Type         Name     Dir     Delay     Time        Fan Out(s)
+-------------------------------------------------------------------------------------------------
+I2C_Master_Temp.bit_cnt[2]         FD1S3BX      Q        Out     1.296     1.296 r     -         
+bit_cnt[2]                         Net          -        -       -         -           24        
+I2C_Master_Temp.sda_int_RNO_14     ORCALUT4     A        In      0.000     1.296 r     -         
+I2C_Master_Temp.sda_int_RNO_14     ORCALUT4     Z        Out     1.017     2.313 r     -         
+sda_int_RNO_14                     Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int_RNO_12     ORCALUT4     D        In      0.000     2.313 r     -         
+I2C_Master_Temp.sda_int_RNO_12     ORCALUT4     Z        Out     1.017     3.329 r     -         
+sda_int_15_m_3_i_0_2               Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int_RNO_8      ORCALUT4     B        In      0.000     3.329 r     -         
+I2C_Master_Temp.sda_int_RNO_8      ORCALUT4     Z        Out     1.017     4.346 r     -         
+sda_int_15_m_3_i_0_0               Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int_RNO_5      ORCALUT4     A        In      0.000     4.346 r     -         
+I2C_Master_Temp.sda_int_RNO_5      ORCALUT4     Z        Out     1.017     5.363 f     -         
+g0_2                               Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int_RNO_1      ORCALUT4     B        In      0.000     5.363 f     -         
+I2C_Master_Temp.sda_int_RNO_1      ORCALUT4     Z        Out     1.017     6.380 r     -         
+g0_1                               Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int_RNO        ORCALUT4     B        In      0.000     6.380 r     -         
+I2C_Master_Temp.sda_int_RNO        ORCALUT4     Z        Out     0.617     6.997 r     -         
+N_122_i                            Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int            FD1P3BX      D        In      0.000     6.997 r     -         
+=================================================================================================
+
+
+Path information for path number 3: 
+      Requested Period:                      5.872
+    - Setup time:                            -0.089
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         5.960
+
+    - Propagation time:                      6.809
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (non-critical) :                 -0.848
+
+    Number of logic level(s):                6
+    Starting point:                          I2C_Master_Temp_addr_rwio[1] / Q
+    Ending point:                            I2C_Master_Temp.sda_int / D
+    The start point is clocked by            i2c_temp_sensor|osc_int [rising] (rise=0.000 fall=2.936 period=5.872) on pin SCLK
+    The end   point is clocked by            i2c_temp_sensor|osc_int [rising] (rise=0.000 fall=2.936 period=5.872) on pin CK
+
+Instance / Net                                                 Pin      Pin               Arrival     No. of    
+Name                                              Type         Name     Dir     Delay     Time        Fan Out(s)
+----------------------------------------------------------------------------------------------------------------
+I2C_Master_Temp_addr_rwio[1]                      IFS1P3DX     Q        Out     1.108     1.108 r     -         
+I2C_Master_Temp.addr_rw[1]                        Net          -        -       -         -           3         
+I2C_Master_Temp.sda_int_15_m_3_i_a2_0_1_N_2L1     ORCALUT4     A        In      0.000     1.108 r     -         
+I2C_Master_Temp.sda_int_15_m_3_i_a2_0_1_N_2L1     ORCALUT4     Z        Out     1.017     2.125 f     -         
+sda_int_15_m_3_i_a2_0_1_N_2L1                     Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int_15_m_3_i_a2_0_1           ORCALUT4     D        In      0.000     2.125 f     -         
+I2C_Master_Temp.sda_int_15_m_3_i_a2_0_1           ORCALUT4     Z        Out     1.017     3.141 f     -         
+sda_int_15_m_3_i_a2_0_1                           Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int_RNO_9                     ORCALUT4     C        In      0.000     3.141 f     -         
+I2C_Master_Temp.sda_int_RNO_9                     ORCALUT4     Z        Out     1.017     4.158 f     -         
+N_160_0                                           Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int_RNO_5                     ORCALUT4     B        In      0.000     4.158 f     -         
+I2C_Master_Temp.sda_int_RNO_5                     ORCALUT4     Z        Out     1.017     5.175 r     -         
+g0_2                                              Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int_RNO_1                     ORCALUT4     B        In      0.000     5.175 r     -         
+I2C_Master_Temp.sda_int_RNO_1                     ORCALUT4     Z        Out     1.017     6.192 r     -         
+g0_1                                              Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int_RNO                       ORCALUT4     B        In      0.000     6.192 r     -         
+I2C_Master_Temp.sda_int_RNO                       ORCALUT4     Z        Out     0.617     6.809 r     -         
+N_122_i                                           Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int                           FD1P3BX      D        In      0.000     6.809 r     -         
+================================================================================================================
+
+
+Path information for path number 4: 
+      Requested Period:                      5.872
+    - Setup time:                            -0.089
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         5.960
+
+    - Propagation time:                      6.809
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (non-critical) :                 -0.848
+
+    Number of logic level(s):                6
+    Starting point:                          I2C_Master_Temp_addr_rwio[3] / Q
+    Ending point:                            I2C_Master_Temp.sda_int / D
+    The start point is clocked by            i2c_temp_sensor|osc_int [rising] (rise=0.000 fall=2.936 period=5.872) on pin SCLK
+    The end   point is clocked by            i2c_temp_sensor|osc_int [rising] (rise=0.000 fall=2.936 period=5.872) on pin CK
+
+Instance / Net                                                 Pin      Pin               Arrival     No. of    
+Name                                              Type         Name     Dir     Delay     Time        Fan Out(s)
+----------------------------------------------------------------------------------------------------------------
+I2C_Master_Temp_addr_rwio[3]                      IFS1P3DX     Q        Out     1.108     1.108 r     -         
+I2C_Master_Temp.addr_rw[3]                        Net          -        -       -         -           3         
+I2C_Master_Temp.sda_int_15_m_3_i_a2_0_1_N_2L1     ORCALUT4     B        In      0.000     1.108 r     -         
+I2C_Master_Temp.sda_int_15_m_3_i_a2_0_1_N_2L1     ORCALUT4     Z        Out     1.017     2.125 f     -         
+sda_int_15_m_3_i_a2_0_1_N_2L1                     Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int_15_m_3_i_a2_0_1           ORCALUT4     D        In      0.000     2.125 f     -         
+I2C_Master_Temp.sda_int_15_m_3_i_a2_0_1           ORCALUT4     Z        Out     1.017     3.141 f     -         
+sda_int_15_m_3_i_a2_0_1                           Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int_RNO_9                     ORCALUT4     C        In      0.000     3.141 f     -         
+I2C_Master_Temp.sda_int_RNO_9                     ORCALUT4     Z        Out     1.017     4.158 f     -         
+N_160_0                                           Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int_RNO_5                     ORCALUT4     B        In      0.000     4.158 f     -         
+I2C_Master_Temp.sda_int_RNO_5                     ORCALUT4     Z        Out     1.017     5.175 r     -         
+g0_2                                              Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int_RNO_1                     ORCALUT4     B        In      0.000     5.175 r     -         
+I2C_Master_Temp.sda_int_RNO_1                     ORCALUT4     Z        Out     1.017     6.192 r     -         
+g0_1                                              Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int_RNO                       ORCALUT4     B        In      0.000     6.192 r     -         
+I2C_Master_Temp.sda_int_RNO                       ORCALUT4     Z        Out     0.617     6.809 r     -         
+N_122_i                                           Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int                           FD1P3BX      D        In      0.000     6.809 r     -         
+================================================================================================================
+
+
+Path information for path number 5: 
+      Requested Period:                      5.872
+    - Setup time:                            -0.089
+    + Clock delay at ending point:           0.000 (ideal)
+    = Required time:                         5.960
+
+    - Propagation time:                      6.745
+    - Clock delay at starting point:         0.000 (ideal)
+    = Slack (non-critical) :                 -0.784
+
+    Number of logic level(s):                6
+    Starting point:                          I2C_Master_Temp.data_tx[1] / Q
+    Ending point:                            I2C_Master_Temp.sda_int / D
+    The start point is clocked by            i2c_temp_sensor|osc_int [rising] (rise=0.000 fall=2.936 period=5.872) on pin CK
+    The end   point is clocked by            i2c_temp_sensor|osc_int [rising] (rise=0.000 fall=2.936 period=5.872) on pin CK
+
+Instance / Net                                  Pin      Pin               Arrival     No. of    
+Name                               Type         Name     Dir     Delay     Time        Fan Out(s)
+-------------------------------------------------------------------------------------------------
+I2C_Master_Temp.data_tx[1]         FD1P3AX      Q        Out     1.044     1.044 r     -         
+data_tx[1]                         Net          -        -       -         -           2         
+I2C_Master_Temp.sda_int_RNO_14     ORCALUT4     B        In      0.000     1.044 r     -         
+I2C_Master_Temp.sda_int_RNO_14     ORCALUT4     Z        Out     1.017     2.061 f     -         
+sda_int_RNO_14                     Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int_RNO_12     ORCALUT4     D        In      0.000     2.061 f     -         
+I2C_Master_Temp.sda_int_RNO_12     ORCALUT4     Z        Out     1.017     3.077 f     -         
+sda_int_15_m_3_i_0_2               Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int_RNO_8      ORCALUT4     B        In      0.000     3.077 f     -         
+I2C_Master_Temp.sda_int_RNO_8      ORCALUT4     Z        Out     1.017     4.094 f     -         
+sda_int_15_m_3_i_0_0               Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int_RNO_5      ORCALUT4     A        In      0.000     4.094 f     -         
+I2C_Master_Temp.sda_int_RNO_5      ORCALUT4     Z        Out     1.017     5.111 r     -         
+g0_2                               Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int_RNO_1      ORCALUT4     B        In      0.000     5.111 r     -         
+I2C_Master_Temp.sda_int_RNO_1      ORCALUT4     Z        Out     1.017     6.128 r     -         
+g0_1                               Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int_RNO        ORCALUT4     B        In      0.000     6.128 r     -         
+I2C_Master_Temp.sda_int_RNO        ORCALUT4     Z        Out     0.617     6.745 r     -         
+N_122_i                            Net          -        -       -         -           1         
+I2C_Master_Temp.sda_int            FD1P3BX      D        In      0.000     6.745 r     -         
+=================================================================================================
+
+
+
+##### END OF TIMING REPORT #####]
+
+Timing exceptions that could not be applied
+
+Finished final timing analysis (Real Time elapsed 0h:00m:06s; CPU Time elapsed 0h:00m:03s; Memory used current: 188MB peak: 190MB)
+
+
+Finished timing report (Real Time elapsed 0h:00m:06s; CPU Time elapsed 0h:00m:03s; Memory used current: 188MB peak: 190MB)
+
+---------------------------------------
+<a name=resourceUsage18></a>Resource Usage Report</a>
+Part: lcmxo2_4000hc-4
+
+Register bits: 125 of 4320 (3%)
+PIC Latch:       0
+I/O cells:       39
+
+
+Details:
+BB:             2
+CCU2D:          9
+FD1P3AX:        20
+FD1P3BX:        2
+FD1P3DX:        48
+FD1S3BX:        4
+FD1S3DX:        16
+GSR:            1
+IB:             18
+IFS1P3DX:       17
+INV:            1
+L6MUX21:        1
+OB:             19
+OFS1P3DX:       18
+ORCALUT4:       129
+PFUMX:          6
+PUR:            1
+VHI:            2
+VLO:            2
+Mapper successful!
+
+At Mapper Exit (Real Time elapsed 0h:00m:06s; CPU Time elapsed 0h:00m:03s; Memory used current: 69MB peak: 190MB)
+
+Process took 0h:00m:06s realtime, 0h:00m:03s cputime
+# Mon Jul 14 11:57:09 2025
+
+###########################################################]
+
+</pre></samp></body></html>

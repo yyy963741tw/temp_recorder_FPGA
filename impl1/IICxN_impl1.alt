@@ -1,0 +1,61 @@
+NOTE Copyright (C), 1992-2010, Lattice Semiconductor Corporation *
+NOTE All Rights Reserved *
+NOTE DATE CREATED: Tue Sep 30 17:47:33 2025 *
+NOTE DESIGN NAME: Top_V *
+NOTE DEVICE NAME: LCMXO2-4000HC-4TQFP144 *
+NOTE PIN ASSIGNMENTS *
+NOTE PINS SDA[0] : 84 : inout *
+NOTE PINS MISO : 107 : out *
+NOTE PINS rst : 105 : in *
+NOTE PINS CS : 104 : in *
+NOTE PINS SCLK : 106 : in *
+NOTE PINS MOSI : 103 : in *
+NOTE PINS ALT[15] : 27 : in *
+NOTE PINS ALT[14] : 32 : in *
+NOTE PINS ALT[13] : 35 : in *
+NOTE PINS ALT[12] : 42 : in *
+NOTE PINS ALT[11] : 45 : in *
+NOTE PINS ALT[10] : 49 : in *
+NOTE PINS ALT[9] : 54 : in *
+NOTE PINS ALT[8] : 57 : in *
+NOTE PINS ALT[7] : 60 : in *
+NOTE PINS ALT[6] : 63 : in *
+NOTE PINS ALT[5] : 68 : in *
+NOTE PINS ALT[4] : 71 : in *
+NOTE PINS ALT[3] : 75 : in *
+NOTE PINS ALT[2] : 78 : in *
+NOTE PINS ALT[1] : 83 : in *
+NOTE PINS ALT[0] : 86 : in *
+NOTE PINS SCL[15] : 26 : inout *
+NOTE PINS SCL[14] : 31 : inout *
+NOTE PINS SCL[13] : 34 : inout *
+NOTE PINS SCL[12] : 41 : inout *
+NOTE PINS SCL[11] : 44 : inout *
+NOTE PINS SCL[10] : 48 : inout *
+NOTE PINS SCL[9] : 52 : inout *
+NOTE PINS SCL[8] : 56 : inout *
+NOTE PINS SCL[7] : 59 : inout *
+NOTE PINS SCL[6] : 62 : inout *
+NOTE PINS SCL[5] : 67 : inout *
+NOTE PINS SCL[4] : 70 : inout *
+NOTE PINS SCL[3] : 74 : inout *
+NOTE PINS SCL[2] : 77 : inout *
+NOTE PINS SCL[1] : 82 : inout *
+NOTE PINS SCL[0] : 85 : inout *
+NOTE PINS SDA[15] : 25 : inout *
+NOTE PINS SDA[14] : 28 : inout *
+NOTE PINS SDA[13] : 33 : inout *
+NOTE PINS SDA[12] : 40 : inout *
+NOTE PINS SDA[11] : 43 : inout *
+NOTE PINS SDA[10] : 47 : inout *
+NOTE PINS SDA[9] : 50 : inout *
+NOTE PINS SDA[8] : 55 : inout *
+NOTE PINS SDA[7] : 58 : inout *
+NOTE PINS SDA[6] : 61 : inout *
+NOTE PINS SDA[5] : 65 : inout *
+NOTE PINS SDA[4] : 69 : inout *
+NOTE PINS SDA[3] : 73 : inout *
+NOTE PINS SDA[2] : 76 : inout *
+NOTE PINS SDA[1] : 81 : inout *
+NOTE CONFIGURATION MODE: NONE *
+NOTE COMPRESSION: on *

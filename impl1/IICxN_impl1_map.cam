@@ -1,0 +1,327 @@
+[ START MERGED ]
+rst_c_i rst_c
+[ END MERGED ]
+[ START CLIPPED ]
+i2c_gen[12].i2c_inst/GND
+i2c_gen[12].i2c_inst/I2C_Master_Temp/GND
+i2c_gen[0].i2c_inst/GND
+i2c_gen[0].i2c_inst/I2C_Master_Temp/GND
+i2c_gen[4].i2c_inst/GND
+i2c_gen[4].i2c_inst/I2C_Master_Temp/GND
+i2c_gen[8].i2c_inst/GND
+i2c_gen[8].i2c_inst/I2C_Master_Temp/GND
+i2c_gen[1].i2c_inst/GND
+i2c_gen[1].i2c_inst/I2C_Master_Temp/GND
+i2c_gen[5].i2c_inst/GND
+i2c_gen[5].i2c_inst/I2C_Master_Temp/GND
+i2c_gen[9].i2c_inst/GND
+i2c_gen[9].i2c_inst/I2C_Master_Temp/GND
+i2c_gen[13].i2c_inst/GND
+i2c_gen[13].i2c_inst/I2C_Master_Temp/GND
+i2c_gen[11].i2c_inst/GND
+i2c_gen[11].i2c_inst/I2C_Master_Temp/GND
+i2c_gen[2].i2c_inst/GND
+i2c_gen[2].i2c_inst/I2C_Master_Temp/GND
+i2c_gen[3].i2c_inst/GND
+i2c_gen[3].i2c_inst/I2C_Master_Temp/GND
+i2c_gen[7].i2c_inst/GND
+i2c_gen[7].i2c_inst/I2C_Master_Temp/GND
+i2c_gen[14].i2c_inst/GND
+i2c_gen[14].i2c_inst/I2C_Master_Temp/GND
+i2c_gen[6].i2c_inst/GND
+i2c_gen[6].i2c_inst/I2C_Master_Temp/GND
+i2c_gen[10].i2c_inst/GND
+i2c_gen[10].i2c_inst/I2C_Master_Temp/GND
+i2c_gen[15].i2c_inst/GND
+i2c_gen[15].i2c_inst/I2C_Master_Temp/GND
+VCC
+i2c_gen[12].i2c_inst/delay_cnt_s_0_S1[9]
+i2c_gen[12].i2c_inst/delay_cnt_s_0_COUT[9]
+i2c_gen[12].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_14
+i2c_gen[12].i2c_inst/I2C_Master_Temp/N_1
+i2c_gen[12].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_14
+i2c_gen[12].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1
+i2c_gen[12].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0
+i2c_gen[12].i2c_inst/I2C_Master_Temp/N_2
+i2c_gen[12].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1
+i2c_gen[12].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0
+i2c_gen[12].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0
+i2c_gen[12].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT
+i2c_gen[12].i2c_inst/delay_cnt_cry_0_S0[0]
+i2c_gen[12].i2c_inst/N_1
+i2c_gen[0].i2c_inst/delay_cnt_cry_0_S0_0[0]
+i2c_gen[0].i2c_inst/N_1
+i2c_gen[0].i2c_inst/delay_cnt_s_0_S1_0[9]
+i2c_gen[0].i2c_inst/delay_cnt_s_0_COUT_0[9]
+i2c_gen[0].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_13
+i2c_gen[0].i2c_inst/I2C_Master_Temp/N_1
+i2c_gen[0].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_13
+i2c_gen[0].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_0
+i2c_gen[0].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_0
+i2c_gen[0].i2c_inst/I2C_Master_Temp/N_2
+i2c_gen[0].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_0
+i2c_gen[0].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_0
+i2c_gen[0].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_0
+i2c_gen[0].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_0
+i2c_gen[4].i2c_inst/delay_cnt_cry_0_S0_1[0]
+i2c_gen[4].i2c_inst/N_1
+i2c_gen[4].i2c_inst/delay_cnt_s_0_S1_1[9]
+i2c_gen[4].i2c_inst/delay_cnt_s_0_COUT_1[9]
+i2c_gen[4].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_12
+i2c_gen[4].i2c_inst/I2C_Master_Temp/N_1
+i2c_gen[4].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_12
+i2c_gen[4].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_1
+i2c_gen[4].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_1
+i2c_gen[4].i2c_inst/I2C_Master_Temp/N_2
+i2c_gen[4].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_1
+i2c_gen[4].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_1
+i2c_gen[4].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_1
+i2c_gen[4].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_1
+i2c_gen[8].i2c_inst/delay_cnt_cry_0_S0_2[0]
+i2c_gen[8].i2c_inst/N_1
+i2c_gen[8].i2c_inst/delay_cnt_s_0_S1_2[9]
+i2c_gen[8].i2c_inst/delay_cnt_s_0_COUT_2[9]
+i2c_gen[8].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_11
+i2c_gen[8].i2c_inst/I2C_Master_Temp/N_1
+i2c_gen[8].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_11
+i2c_gen[8].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_2
+i2c_gen[8].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_2
+i2c_gen[8].i2c_inst/I2C_Master_Temp/N_2
+i2c_gen[8].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_2
+i2c_gen[8].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_2
+i2c_gen[8].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_2
+i2c_gen[8].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_2
+i2c_gen[1].i2c_inst/delay_cnt_cry_0_S0_3[0]
+i2c_gen[1].i2c_inst/N_1
+i2c_gen[1].i2c_inst/delay_cnt_s_0_S1_3[9]
+i2c_gen[1].i2c_inst/delay_cnt_s_0_COUT_3[9]
+i2c_gen[1].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_10
+i2c_gen[1].i2c_inst/I2C_Master_Temp/N_1
+i2c_gen[1].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_10
+i2c_gen[1].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_3
+i2c_gen[1].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_3
+i2c_gen[1].i2c_inst/I2C_Master_Temp/N_2
+i2c_gen[1].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_3
+i2c_gen[1].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_3
+i2c_gen[1].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_3
+i2c_gen[1].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_3
+i2c_gen[5].i2c_inst/delay_cnt_cry_0_S0_4[0]
+i2c_gen[5].i2c_inst/N_1
+i2c_gen[5].i2c_inst/delay_cnt_s_0_S1_4[9]
+i2c_gen[5].i2c_inst/delay_cnt_s_0_COUT_4[9]
+i2c_gen[5].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_9
+i2c_gen[5].i2c_inst/I2C_Master_Temp/N_1
+i2c_gen[5].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_9
+i2c_gen[5].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_4
+i2c_gen[5].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_4
+i2c_gen[5].i2c_inst/I2C_Master_Temp/N_2
+i2c_gen[5].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_4
+i2c_gen[5].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_4
+i2c_gen[5].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_4
+i2c_gen[5].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_4
+i2c_gen[9].i2c_inst/delay_cnt_cry_0_S0_5[0]
+i2c_gen[9].i2c_inst/N_1
+i2c_gen[9].i2c_inst/delay_cnt_s_0_S1_5[9]
+i2c_gen[9].i2c_inst/delay_cnt_s_0_COUT_5[9]
+i2c_gen[9].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_8
+i2c_gen[9].i2c_inst/I2C_Master_Temp/N_1
+i2c_gen[9].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_8
+i2c_gen[9].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_5
+i2c_gen[9].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_5
+i2c_gen[9].i2c_inst/I2C_Master_Temp/N_2
+i2c_gen[9].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_5
+i2c_gen[9].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_5
+i2c_gen[9].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_5
+i2c_gen[9].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_5
+i2c_gen[13].i2c_inst/delay_cnt_cry_0_S0_6[0]
+i2c_gen[13].i2c_inst/N_1
+i2c_gen[13].i2c_inst/delay_cnt_s_0_S1_6[9]
+i2c_gen[13].i2c_inst/delay_cnt_s_0_COUT_6[9]
+i2c_gen[13].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_7
+i2c_gen[13].i2c_inst/I2C_Master_Temp/N_1
+i2c_gen[13].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_7
+i2c_gen[13].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_6
+i2c_gen[13].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_6
+i2c_gen[13].i2c_inst/I2C_Master_Temp/N_2
+i2c_gen[13].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_6
+i2c_gen[13].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_6
+i2c_gen[13].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_6
+i2c_gen[13].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_6
+i2c_gen[11].i2c_inst/delay_cnt_cry_0_S0_7[0]
+i2c_gen[11].i2c_inst/N_1
+i2c_gen[11].i2c_inst/delay_cnt_s_0_S1_7[9]
+i2c_gen[11].i2c_inst/delay_cnt_s_0_COUT_7[9]
+i2c_gen[11].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_6
+i2c_gen[11].i2c_inst/I2C_Master_Temp/N_1
+i2c_gen[11].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_6
+i2c_gen[11].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_7
+i2c_gen[11].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_7
+i2c_gen[11].i2c_inst/I2C_Master_Temp/N_2
+i2c_gen[11].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_7
+i2c_gen[11].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_7
+i2c_gen[11].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_7
+i2c_gen[11].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_7
+i2c_gen[2].i2c_inst/delay_cnt_cry_0_S0_8[0]
+i2c_gen[2].i2c_inst/N_1
+i2c_gen[2].i2c_inst/delay_cnt_s_0_S1_8[9]
+i2c_gen[2].i2c_inst/delay_cnt_s_0_COUT_8[9]
+i2c_gen[2].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_5
+i2c_gen[2].i2c_inst/I2C_Master_Temp/N_1
+i2c_gen[2].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_5
+i2c_gen[2].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_8
+i2c_gen[2].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_8
+i2c_gen[2].i2c_inst/I2C_Master_Temp/N_2
+i2c_gen[2].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_8
+i2c_gen[2].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_8
+i2c_gen[2].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_8
+i2c_gen[2].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_8
+i2c_gen[3].i2c_inst/delay_cnt_cry_0_S0_9[0]
+i2c_gen[3].i2c_inst/N_1
+i2c_gen[3].i2c_inst/delay_cnt_s_0_S1_9[9]
+i2c_gen[3].i2c_inst/delay_cnt_s_0_COUT_9[9]
+i2c_gen[3].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_4
+i2c_gen[3].i2c_inst/I2C_Master_Temp/N_1
+i2c_gen[3].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_4
+i2c_gen[3].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_9
+i2c_gen[3].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_9
+i2c_gen[3].i2c_inst/I2C_Master_Temp/N_2
+i2c_gen[3].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_9
+i2c_gen[3].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_9
+i2c_gen[3].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_9
+i2c_gen[3].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_9
+i2c_gen[7].i2c_inst/delay_cnt_cry_0_S0_10[0]
+i2c_gen[7].i2c_inst/N_1
+i2c_gen[7].i2c_inst/delay_cnt_s_0_S1_10[9]
+i2c_gen[7].i2c_inst/delay_cnt_s_0_COUT_10[9]
+i2c_gen[7].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_3
+i2c_gen[7].i2c_inst/I2C_Master_Temp/N_1
+i2c_gen[7].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_3
+i2c_gen[7].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_10
+i2c_gen[7].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_10
+i2c_gen[7].i2c_inst/I2C_Master_Temp/N_2
+i2c_gen[7].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_10
+i2c_gen[7].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_10
+i2c_gen[7].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_10
+i2c_gen[7].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_10
+i2c_gen[14].i2c_inst/delay_cnt_cry_0_S0_11[0]
+i2c_gen[14].i2c_inst/N_1
+i2c_gen[14].i2c_inst/delay_cnt_s_0_S1_11[9]
+i2c_gen[14].i2c_inst/delay_cnt_s_0_COUT_11[9]
+i2c_gen[14].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_2
+i2c_gen[14].i2c_inst/I2C_Master_Temp/N_1
+i2c_gen[14].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_2
+i2c_gen[14].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_11
+i2c_gen[14].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_11
+i2c_gen[14].i2c_inst/I2C_Master_Temp/N_2
+i2c_gen[14].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_11
+i2c_gen[14].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_11
+i2c_gen[14].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_11
+i2c_gen[14].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_11
+i2c_gen[6].i2c_inst/delay_cnt_cry_0_S0_12[0]
+i2c_gen[6].i2c_inst/N_1
+i2c_gen[6].i2c_inst/delay_cnt_s_0_S1_12[9]
+i2c_gen[6].i2c_inst/delay_cnt_s_0_COUT_12[9]
+i2c_gen[6].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_1
+i2c_gen[6].i2c_inst/I2C_Master_Temp/N_1
+i2c_gen[6].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_1
+i2c_gen[6].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_12
+i2c_gen[6].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_12
+i2c_gen[6].i2c_inst/I2C_Master_Temp/N_2
+i2c_gen[6].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_12
+i2c_gen[6].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_12
+i2c_gen[6].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_12
+i2c_gen[6].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_12
+i2c_gen[10].i2c_inst/delay_cnt_cry_0_S0_13[0]
+i2c_gen[10].i2c_inst/N_1
+i2c_gen[10].i2c_inst/delay_cnt_s_0_S1_13[9]
+i2c_gen[10].i2c_inst/delay_cnt_s_0_COUT_13[9]
+i2c_gen[10].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_0
+i2c_gen[10].i2c_inst/I2C_Master_Temp/N_1
+i2c_gen[10].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_0
+i2c_gen[10].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_13
+i2c_gen[10].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_13
+i2c_gen[10].i2c_inst/I2C_Master_Temp/N_2
+i2c_gen[10].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_13
+i2c_gen[10].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_13
+i2c_gen[10].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_13
+i2c_gen[10].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_13
+i2c_gen[15].i2c_inst/delay_cnt_cry_0_S0_14[0]
+i2c_gen[15].i2c_inst/N_1
+i2c_gen[15].i2c_inst/delay_cnt_s_0_S1_14[9]
+i2c_gen[15].i2c_inst/delay_cnt_s_0_COUT_14[9]
+i2c_gen[15].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0
+i2c_gen[15].i2c_inst/I2C_Master_Temp/N_1
+i2c_gen[15].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT
+i2c_gen[15].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_14
+i2c_gen[15].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_14
+i2c_gen[15].i2c_inst/I2C_Master_Temp/N_2
+i2c_gen[15].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_14
+i2c_gen[15].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_14
+i2c_gen[15].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_14
+i2c_gen[15].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_14
+OSCH_INT_SEDSTDBY
+[ END CLIPPED ]
+[ START OSC ]
+osc_int 2.08
+[ END OSC ]
+[ START DESIGN PREFS ]
+SCHEMATIC START ;
+# map:  version Diamond (64-bit) 3.12.1.454 -- WARNING: Map write only section -- Tue Sep 30 17:46:43 2025
+
+SYSCONFIG SDM_PORT=DISABLE SLAVE_SPI_PORT=DISABLE I2C_PORT=DISABLE MASTER_SPI_PORT=DISABLE COMPRESS_CONFIG=ON CONFIGURATION=CFG MY_ASSP=OFF ONE_TIME_PROGRAM=OFF CONFIG_SECURE=OFF MCCLK_FREQ=2.08 JTAG_PORT=ENABLE ENABLE_TRANSFR=DISABLE SHAREDEBRINIT=DISABLE MUX_CONFIGURATION_PORTS=DISABLE BACKGROUND_RECONFIG=OFF INBUF=ON ;
+LOCATE COMP "SDA[0]" SITE "84" ;
+LOCATE COMP "MISO" SITE "107" ;
+LOCATE COMP "rst" SITE "105" ;
+LOCATE COMP "CS" SITE "104" ;
+LOCATE COMP "SCLK" SITE "106" ;
+LOCATE COMP "MOSI" SITE "103" ;
+LOCATE COMP "ALT[15]" SITE "27" ;
+LOCATE COMP "ALT[14]" SITE "32" ;
+LOCATE COMP "ALT[13]" SITE "35" ;
+LOCATE COMP "ALT[12]" SITE "42" ;
+LOCATE COMP "ALT[11]" SITE "45" ;
+LOCATE COMP "ALT[10]" SITE "49" ;
+LOCATE COMP "ALT[9]" SITE "54" ;
+LOCATE COMP "ALT[8]" SITE "57" ;
+LOCATE COMP "ALT[7]" SITE "60" ;
+LOCATE COMP "ALT[6]" SITE "63" ;
+LOCATE COMP "ALT[5]" SITE "68" ;
+LOCATE COMP "ALT[4]" SITE "71" ;
+LOCATE COMP "ALT[3]" SITE "75" ;
+LOCATE COMP "ALT[2]" SITE "78" ;
+LOCATE COMP "ALT[1]" SITE "83" ;
+LOCATE COMP "ALT[0]" SITE "86" ;
+LOCATE COMP "SCL[15]" SITE "26" ;
+LOCATE COMP "SCL[14]" SITE "31" ;
+LOCATE COMP "SCL[13]" SITE "34" ;
+LOCATE COMP "SCL[12]" SITE "41" ;
+LOCATE COMP "SCL[11]" SITE "44" ;
+LOCATE COMP "SCL[10]" SITE "48" ;
+LOCATE COMP "SCL[9]" SITE "52" ;
+LOCATE COMP "SCL[8]" SITE "56" ;
+LOCATE COMP "SCL[7]" SITE "59" ;
+LOCATE COMP "SCL[6]" SITE "62" ;
+LOCATE COMP "SCL[5]" SITE "67" ;
+LOCATE COMP "SCL[4]" SITE "70" ;
+LOCATE COMP "SCL[3]" SITE "74" ;
+LOCATE COMP "SCL[2]" SITE "77" ;
+LOCATE COMP "SCL[1]" SITE "82" ;
+LOCATE COMP "SCL[0]" SITE "85" ;
+LOCATE COMP "SDA[15]" SITE "25" ;
+LOCATE COMP "SDA[14]" SITE "28" ;
+LOCATE COMP "SDA[13]" SITE "33" ;
+LOCATE COMP "SDA[12]" SITE "40" ;
+LOCATE COMP "SDA[11]" SITE "43" ;
+LOCATE COMP "SDA[10]" SITE "47" ;
+LOCATE COMP "SDA[9]" SITE "50" ;
+LOCATE COMP "SDA[8]" SITE "55" ;
+LOCATE COMP "SDA[7]" SITE "58" ;
+LOCATE COMP "SDA[6]" SITE "61" ;
+LOCATE COMP "SDA[5]" SITE "65" ;
+LOCATE COMP "SDA[4]" SITE "69" ;
+LOCATE COMP "SDA[3]" SITE "73" ;
+LOCATE COMP "SDA[2]" SITE "76" ;
+LOCATE COMP "SDA[1]" SITE "81" ;
+FREQUENCY NET "osc_int" 2.080000 MHz ;
+SCHEMATIC END ;
+[ END DESIGN PREFS ]

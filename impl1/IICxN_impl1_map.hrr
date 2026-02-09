@@ -1,0 +1,530 @@
+---------------------------------------------------
+Report for cell Top_V
+   Instance path: Top_V
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	    1574.00        100.0
+                                 IOLGC	      19.00        100.0
+                                  LUT4	    2705.00        100.0
+                                 IOREG	         19        100.0
+                                 IOBUF	         53        100.0
+                                PFUREG	       2462        100.0
+                                RIPPLE	        208        100.0
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                 i2c_temp_sensor_29_12	          1         5.0
+                  i2c_temp_sensor_29_6	          1         4.9
+                  i2c_temp_sensor_29_8	          1         5.0
+                  i2c_temp_sensor_29_9	          1         4.9
+                  i2c_temp_sensor_29_7	          1         4.9
+                  i2c_temp_sensor_29_4	          1         5.0
+                  i2c_temp_sensor_29_5	          1         4.9
+                  i2c_temp_sensor_29_2	          1         5.0
+                  i2c_temp_sensor_29_3	          1         4.9
+                 i2c_temp_sensor_29_13	          1         5.0
+                  i2c_temp_sensor_29_1	          1         5.0
+                 i2c_temp_sensor_29_11	          1         5.0
+                 i2c_temp_sensor_29_10	          1         5.0
+                    i2c_temp_sensor_29	          1         4.9
+                  i2c_temp_sensor_29_0	          1         4.9
+                     i2c_temp_sensor_0	          1         5.3
+                                   SPI	          1        15.5
+---------------------------------------------------
+Report for cell i2c_temp_sensor_0
+   Instance path: Top_V/i2c_gen[15].i2c_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      83.83         5.3
+                                  LUT4	     143.00         5.3
+                                PFUREG	        132         5.4
+                                RIPPLE	         13         6.3
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_14	          1         2.7
+---------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_14
+   Instance path: Top_V/i2c_gen[15].i2c_inst/I2C_Master_Temp
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      42.83         2.7
+                                  LUT4	      81.00         3.0
+                                PFUREG	         53         2.2
+                                RIPPLE	          7         3.4
+---------------------------------------------------
+Report for cell i2c_temp_sensor_29_13
+   Instance path: Top_V/i2c_gen[10].i2c_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      77.92         5.0
+                                  LUT4	     130.00         4.8
+                                PFUREG	        122         5.0
+                                RIPPLE	         13         6.3
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_13	          1         2.7
+---------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_13
+   Instance path: Top_V/i2c_gen[10].i2c_inst/I2C_Master_Temp
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      41.83         2.7
+                                  LUT4	      81.00         3.0
+                                PFUREG	         53         2.2
+                                RIPPLE	          7         3.4
+---------------------------------------------------
+Report for cell i2c_temp_sensor_29_12
+   Instance path: Top_V/i2c_gen[6].i2c_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      78.92         5.0
+                                  LUT4	     130.00         4.8
+                                PFUREG	        122         5.0
+                                RIPPLE	         13         6.3
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_12	          1         2.8
+---------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_12
+   Instance path: Top_V/i2c_gen[6].i2c_inst/I2C_Master_Temp
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      43.50         2.8
+                                  LUT4	      81.00         3.0
+                                PFUREG	         53         2.2
+                                RIPPLE	          7         3.4
+---------------------------------------------------
+Report for cell i2c_temp_sensor_29_11
+   Instance path: Top_V/i2c_gen[14].i2c_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      78.42         5.0
+                                  LUT4	     130.00         4.8
+                                PFUREG	        122         5.0
+                                RIPPLE	         13         6.3
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_11	          1         2.7
+---------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_11
+   Instance path: Top_V/i2c_gen[14].i2c_inst/I2C_Master_Temp
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      42.83         2.7
+                                  LUT4	      81.00         3.0
+                                PFUREG	         53         2.2
+                                RIPPLE	          7         3.4
+---------------------------------------------------
+Report for cell i2c_temp_sensor_29_10
+   Instance path: Top_V/i2c_gen[7].i2c_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      78.92         5.0
+                                  LUT4	     130.00         4.8
+                                PFUREG	        122         5.0
+                                RIPPLE	         13         6.3
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_10	          1         2.8
+---------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_10
+   Instance path: Top_V/i2c_gen[7].i2c_inst/I2C_Master_Temp
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      43.83         2.8
+                                  LUT4	      81.00         3.0
+                                PFUREG	         53         2.2
+                                RIPPLE	          7         3.4
+---------------------------------------------------
+Report for cell i2c_temp_sensor_29_9
+   Instance path: Top_V/i2c_gen[3].i2c_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      77.75         4.9
+                                  LUT4	     130.00         4.8
+                                PFUREG	        122         5.0
+                                RIPPLE	         13         6.3
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_9	          1         2.7
+---------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_9
+   Instance path: Top_V/i2c_gen[3].i2c_inst/I2C_Master_Temp
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      42.83         2.7
+                                  LUT4	      81.00         3.0
+                                PFUREG	         53         2.2
+                                RIPPLE	          7         3.4
+---------------------------------------------------
+Report for cell i2c_temp_sensor_29_8
+   Instance path: Top_V/i2c_gen[2].i2c_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      77.92         5.0
+                                  LUT4	     130.00         4.8
+                                PFUREG	        122         5.0
+                                RIPPLE	         13         6.3
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_8	          1         2.7
+---------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_8
+   Instance path: Top_V/i2c_gen[2].i2c_inst/I2C_Master_Temp
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      42.83         2.7
+                                  LUT4	      81.00         3.0
+                                PFUREG	         53         2.2
+                                RIPPLE	          7         3.4
+---------------------------------------------------
+Report for cell i2c_temp_sensor_29_7
+   Instance path: Top_V/i2c_gen[11].i2c_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      77.75         4.9
+                                  LUT4	     130.00         4.8
+                                PFUREG	        122         5.0
+                                RIPPLE	         13         6.3
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_7	          1         2.7
+---------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_7
+   Instance path: Top_V/i2c_gen[11].i2c_inst/I2C_Master_Temp
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      41.83         2.7
+                                  LUT4	      81.00         3.0
+                                PFUREG	         53         2.2
+                                RIPPLE	          7         3.4
+---------------------------------------------------
+Report for cell i2c_temp_sensor_29_6
+   Instance path: Top_V/i2c_gen[13].i2c_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      77.58         4.9
+                                  LUT4	     130.00         4.8
+                                PFUREG	        122         5.0
+                                RIPPLE	         13         6.3
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_6	          1         2.7
+---------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_6
+   Instance path: Top_V/i2c_gen[13].i2c_inst/I2C_Master_Temp
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      42.50         2.7
+                                  LUT4	      81.00         3.0
+                                PFUREG	         53         2.2
+                                RIPPLE	          7         3.4
+---------------------------------------------------
+Report for cell i2c_temp_sensor_29_5
+   Instance path: Top_V/i2c_gen[9].i2c_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      77.75         4.9
+                                  LUT4	     130.00         4.8
+                                PFUREG	        122         5.0
+                                RIPPLE	         13         6.3
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_5	          1         2.8
+---------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_5
+   Instance path: Top_V/i2c_gen[9].i2c_inst/I2C_Master_Temp
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      43.33         2.8
+                                  LUT4	      81.00         3.0
+                                PFUREG	         53         2.2
+                                RIPPLE	          7         3.4
+---------------------------------------------------
+Report for cell i2c_temp_sensor_29_4
+   Instance path: Top_V/i2c_gen[5].i2c_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      77.92         5.0
+                                  LUT4	     130.00         4.8
+                                PFUREG	        122         5.0
+                                RIPPLE	         13         6.3
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_4	          1         2.7
+---------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_4
+   Instance path: Top_V/i2c_gen[5].i2c_inst/I2C_Master_Temp
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      42.83         2.7
+                                  LUT4	      81.00         3.0
+                                PFUREG	         53         2.2
+                                RIPPLE	          7         3.4
+---------------------------------------------------
+Report for cell i2c_temp_sensor_29_3
+   Instance path: Top_V/i2c_gen[1].i2c_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      77.75         4.9
+                                  LUT4	     130.00         4.8
+                                PFUREG	        122         5.0
+                                RIPPLE	         13         6.3
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_3	          1         2.7
+---------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_3
+   Instance path: Top_V/i2c_gen[1].i2c_inst/I2C_Master_Temp
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      42.83         2.7
+                                  LUT4	      81.00         3.0
+                                PFUREG	         53         2.2
+                                RIPPLE	          7         3.4
+---------------------------------------------------
+Report for cell i2c_temp_sensor_29_2
+   Instance path: Top_V/i2c_gen[8].i2c_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      78.75         5.0
+                                  LUT4	     130.00         4.8
+                                PFUREG	        122         5.0
+                                RIPPLE	         13         6.3
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_2	          1         2.8
+---------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_2
+   Instance path: Top_V/i2c_gen[8].i2c_inst/I2C_Master_Temp
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      43.83         2.8
+                                  LUT4	      81.00         3.0
+                                PFUREG	         53         2.2
+                                RIPPLE	          7         3.4
+---------------------------------------------------
+Report for cell i2c_temp_sensor_29_1
+   Instance path: Top_V/i2c_gen[4].i2c_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      77.92         5.0
+                                  LUT4	     130.00         4.8
+                                PFUREG	        122         5.0
+                                RIPPLE	         13         6.3
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_1	          1         2.7
+---------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_1
+   Instance path: Top_V/i2c_gen[4].i2c_inst/I2C_Master_Temp
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      42.83         2.7
+                                  LUT4	      81.00         3.0
+                                PFUREG	         53         2.2
+                                RIPPLE	          7         3.4
+---------------------------------------------------
+Report for cell i2c_temp_sensor_29_0
+   Instance path: Top_V/i2c_gen[0].i2c_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      77.58         4.9
+                                  LUT4	     130.00         4.8
+                                PFUREG	        122         5.0
+                                RIPPLE	         13         6.3
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_0	          1         2.7
+---------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14_0
+   Instance path: Top_V/i2c_gen[0].i2c_inst/I2C_Master_Temp
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      42.83         2.7
+                                  LUT4	      81.00         3.0
+                                PFUREG	         53         2.2
+                                RIPPLE	          7         3.4
+---------------------------------------------------
+Report for cell i2c_temp_sensor_29
+   Instance path: Top_V/i2c_gen[12].i2c_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      77.42         4.9
+                                  LUT4	     130.00         4.8
+                                PFUREG	        122         5.0
+                                RIPPLE	         13         6.3
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14	          1         2.7
+---------------------------------------------------
+Report for cell work_i2c_master_logic_2080000_20000_1_input_clkbus_clk_2_14
+   Instance path: Top_V/i2c_gen[12].i2c_inst/I2C_Master_Temp
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	      42.00         2.7
+                                  LUT4	      81.00         3.0
+                                PFUREG	         53         2.2
+                                RIPPLE	          7         3.4
+---------------------------------------------------
+Report for cell SPI
+   Instance path: Top_V/SPI1
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     243.77        15.5
+                                  LUT4	     611.00        22.6
+                                PFUREG	        196         8.0
+SUB MODULES
+                                  cell	      count    SLC Usage(%)
+                       SPI_Data_Get_15	          1         0.1
+                        SPI_Data_Get_6	          1         0.2
+                        SPI_Data_Get_9	          1         0.1
+                        SPI_Data_Get_8	          1         0.2
+                        SPI_Data_Get_7	          1         7.1
+                        SPI_Data_Get_4	          1         0.1
+                        SPI_Data_Get_5	          1         0.2
+                        SPI_Data_Get_3	          1         0.2
+                        SPI_Data_Get_2	          1         0.1
+                       SPI_Data_Get_10	          1         0.1
+                       SPI_Data_Get_12	          1         0.1
+                       SPI_Data_Get_14	          1         0.3
+                       SPI_Data_Get_13	          1         0.1
+                       SPI_Data_Get_11	          1         0.1
+                        SPI_Data_Get_0	          1         0.2
+                        SPI_Data_Get_1	          1         0.2
+                One_Shot_Rst_V2_10s_4s	          1         0.5
+---------------------------------------------------
+Report for cell SPI_Data_Get_0
+   Instance path: Top_V/SPI1/I2C_ADDR_REGS[4].addr_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       2.62         0.2
+                                  LUT4	       2.50         0.1
+                                PFUREG	          7         0.3
+---------------------------------------------------
+Report for cell SPI_Data_Get_1
+   Instance path: Top_V/SPI1/I2C_ADDR_REGS[3].addr_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       3.25         0.2
+                                  LUT4	       5.00         0.2
+                                PFUREG	          7         0.3
+---------------------------------------------------
+Report for cell SPI_Data_Get_2
+   Instance path: Top_V/SPI1/I2C_ADDR_REGS[15].addr_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       1.98         0.1
+                                  LUT4	       1.00         0.0
+                                PFUREG	          7         0.3
+---------------------------------------------------
+Report for cell SPI_Data_Get_3
+   Instance path: Top_V/SPI1/I2C_ADDR_REGS[10].addr_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       3.17         0.2
+                                  LUT4	       5.00         0.2
+                                PFUREG	          7         0.3
+---------------------------------------------------
+Report for cell SPI_Data_Get_4
+   Instance path: Top_V/SPI1/I2C_ADDR_REGS[14].addr_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       2.08         0.1
+                                  LUT4	       1.00         0.0
+                                PFUREG	          7         0.3
+---------------------------------------------------
+Report for cell SPI_Data_Get_5
+   Instance path: Top_V/SPI1/I2C_ADDR_REGS[13].addr_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       3.28         0.2
+                                  LUT4	       5.50         0.2
+                                PFUREG	          7         0.3
+---------------------------------------------------
+Report for cell SPI_Data_Get_6
+   Instance path: Top_V/SPI1/I2C_ADDR_REGS[6].addr_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       2.37         0.2
+                                  LUT4	       1.00         0.0
+                                PFUREG	          7         0.3
+---------------------------------------------------
+Report for cell SPI_Data_Get_7
+   Instance path: Top_V/SPI1/I2C_ADDR_REGS[12].addr_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	     111.35         7.1
+                                  LUT4	     414.00        15.3
+                                PFUREG	          7         0.3
+---------------------------------------------------
+Report for cell SPI_Data_Get_8
+   Instance path: Top_V/SPI1/I2C_ADDR_REGS[5].addr_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       2.58         0.2
+                                  LUT4	       1.00         0.0
+                                PFUREG	          7         0.3
+---------------------------------------------------
+Report for cell SPI_Data_Get_9
+   Instance path: Top_V/SPI1/I2C_ADDR_REGS[11].addr_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       2.08         0.1
+                                  LUT4	       1.00         0.0
+                                PFUREG	          7         0.3
+---------------------------------------------------
+Report for cell SPI_Data_Get_10
+   Instance path: Top_V/SPI1/I2C_ADDR_REGS[2].addr_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       2.17         0.1
+                                  LUT4	       1.00         0.0
+                                PFUREG	          7         0.3
+---------------------------------------------------
+Report for cell SPI_Data_Get_11
+   Instance path: Top_V/SPI1/I2C_ADDR_REGS[8].addr_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       2.08         0.1
+                                  LUT4	       1.00         0.0
+                                PFUREG	          7         0.3
+---------------------------------------------------
+Report for cell SPI_Data_Get_12
+   Instance path: Top_V/SPI1/I2C_ADDR_REGS[1].addr_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       1.98         0.1
+                                  LUT4	       1.00         0.0
+                                PFUREG	          7         0.3
+---------------------------------------------------
+Report for cell SPI_Data_Get_13
+   Instance path: Top_V/SPI1/I2C_ADDR_REGS[9].addr_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       2.08         0.1
+                                  LUT4	       1.00         0.0
+                                PFUREG	          7         0.3
+---------------------------------------------------
+Report for cell SPI_Data_Get_14
+   Instance path: Top_V/SPI1/I2C_ADDR_REGS[0].addr_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       4.00         0.3
+                                  LUT4	       8.00         0.3
+                                PFUREG	          7         0.3
+---------------------------------------------------
+Report for cell SPI_Data_Get_15
+   Instance path: Top_V/SPI1/I2C_ADDR_REGS[7].addr_inst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       2.25         0.1
+                                  LUT4	       1.00         0.0
+                                PFUREG	          7         0.3
+---------------------------------------------------
+Report for cell One_Shot_Rst_V2_10s_4s
+   Instance path: Top_V/SPI1/DOXP_rst
+                     Cell usage:
+                                  cell	      count    Res Usage(%)
+                                  SLIC	       8.42         0.5
+                                  LUT4	      24.00         0.9
+                                PFUREG	          5         0.2

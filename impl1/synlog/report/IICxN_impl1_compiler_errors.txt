@@ -1,0 +1,7 @@
+@E: CG342 :"F:\wu\LATTICE\IICxN\impl1\source\spi.v":189:26:189:37|Expecting target variable, found data_to_send -- possible misspelling
+@E: CG237 :"F:\wu\LATTICE\IICxN\impl1\source\spi.v":318:9:318:14|Assignment target i_addr must be a genvar type
+@E: CG237 :"F:\wu\LATTICE\IICxN\impl1\source\spi.v":318:34:318:39|Assignment target i_addr must be a genvar type
+@E: CG237 :"F:\wu\LATTICE\IICxN\impl1\source\spi.v":343:8:343:8|Assignment target k must be a genvar type
+@E: CG237 :"F:\wu\LATTICE\IICxN\impl1\source\spi.v":343:23:343:23|Assignment target k must be a genvar type
+@E::Verilog compiler failed
+

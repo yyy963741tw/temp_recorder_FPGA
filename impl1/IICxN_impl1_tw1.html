@@ -1,0 +1,297 @@
+<HTML>
+<HEAD><TITLE>Lattice Map TRACE Report</TITLE>
+<STYLE TYPE="text/css">
+<!--
+ body,pre{    font-family:'Courier New', monospace;    color: #000000;    font-size:88%;    background-color: #ffffff;}h1 {    font-weight: bold;    margin-top: 24px;    margin-bottom: 10px;    border-bottom: 3px solid #000;    font-size: 1em;}h2 {    font-weight: bold;    margin-top: 18px;    margin-bottom: 5px;    font-size: 0.90em;}h3 {    font-weight: bold;    margin-top: 12px;    margin-bottom: 5px;    font-size: 0.80em;}p {    font-size:78%;}P.Table {    margin-top: 4px;    margin-bottom: 4px;    margin-right: 4px;    margin-left: 4px;}table{    border-width: 1px 1px 1px 1px;    border-style: solid solid solid solid;    border-color: black black black black;    border-collapse: collapse;}th {    font-weight:bold;    padding: 4px;    border-width: 1px 1px 1px 1px;    border-style: solid solid solid solid;    border-color: black black black black;    vertical-align:top;    text-align:left;    font-size:78%;}td {    padding: 4px;    border-width: 1px 1px 1px 1px;    border-style: solid solid solid solid;    border-color: black black black black;    vertical-align:top;    font-size:78%;}a {    color:#013C9A;    text-decoration:none;}a:visited {    color:#013C9A;}a:hover, a:active {    text-decoration:underline;    color:#5BAFD4;}.pass{background-color: #00ff00;}.fail{background-color: #ff0000;}.comment{    font-size: 90%;    font-style: italic;}
+-->
+</STYLE>
+</HEAD>
+<PRE><A name="Map_Twr"></A><B><U><big>Map TRACE Report</big></U></B>
+
+Loading design for application trce from file iicxn_impl1_map.ncd.
+Design name: Top_V
+NCD version: 3.3
+Vendor:      LATTICE
+Device:      LCMXO2-4000HC
+Package:     TQFP144
+Performance: 4
+Loading device for application trce from file 'xo2c4000.nph' in environment: C:/lscc/diamond/3.12/ispfpga.
+Package Status:                     Final          Version 1.44.
+Performance Hardware Data Status:   Final          Version 34.4.
+Setup and Hold Report
+
+--------------------------------------------------------------------------------
+<A name="Map_Twr_setup"></A><B><U><big>Lattice TRACE Report - Setup, Version Diamond (64-bit) 3.12.1.454</big></U></B>
+Tue Sep 30 17:46:44 2025
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2020 Lattice Semiconductor Corporation,  All rights reserved.
+
+<A name="mtw1_set_ri"></A><B><U><big>Report Information</big></U></B>
+------------------
+Command line:    trce -v 1 -gt -mapchkpnt 0 -sethld -o IICxN_impl1.tw1 -gui -msgset F:/wu/LATTICE/IICxN/promote.xml IICxN_impl1_map.ncd IICxN_impl1.prf 
+Design file:     iicxn_impl1_map.ncd
+Preference file: iicxn_impl1.prf
+Device,speed:    LCMXO2-4000HC,4
+Report level:    verbose report, limited to 1 item per preference
+--------------------------------------------------------------------------------
+
+<A name="mtw1_set_ps"></A><B><U><big>Preference Summary</big></U></B>
+
+<LI><A href='#map_twr_pref_0_0' Target='right'>FREQUENCY NET "osc_int" 2.080000 MHz (0 errors)</A></LI>            4096 items scored, 0 timing errors detected.
+Report:   52.955MHz is the maximum frequency for this preference.
+
+BLOCK ASYNCPATHS
+BLOCK RESETPATHS
+--------------------------------------------------------------------------------
+
+
+
+================================================================================
+<A name="map_twr_pref_0_0"></A>Preference: FREQUENCY NET "osc_int" 2.080000 MHz ;
+            4096 items scored, 0 timing errors detected.
+--------------------------------------------------------------------------------
+
+
+Passed: The following path meets requirements by 461.885ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              SPI1/data_in[26]  (from osc_int +)
+   Destination:    FF         Data in        SPI1/data_out[14]  (to osc_int +)
+
+   Delay:              18.718ns  (31.5% logic, 68.5% route), 12 logic levels.
+
+ Constraint Details:
+
+     18.718ns physical path delay SLICE_1773 to SPI1/SLICE_242 meets
+    480.769ns delay constraint less
+      0.166ns DIN_SET requirement (totaling 480.603ns) by 461.885ns
+
+ Physical Path Details:
+
+      Data path SLICE_1773 to SPI1/SLICE_242:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.452 SLICE_1773.CLK to  SLICE_1773.Q0 SLICE_1773 (from osc_int)
+ROUTE         2   e 1.234  SLICE_1773.Q0 to  SLICE_1536.A0 SPI1/data_in[26]
+CTOF_DEL    ---     0.495  SLICE_1536.A0 to  SLICE_1536.F0 SLICE_1536
+ROUTE         1   e 1.234  SLICE_1536.F0 to *SLICE_1989.A0 SPI1/I2C_ADDR_REGS[10].addr_inst/DataOut_ns_1_sqmuxa_i_0_0_a2_4_3
+CTOF_DEL    ---     0.495 *SLICE_1989.A0 to *SLICE_1989.F0 SPI1/SLICE_1989
+ROUTE         5   e 0.480 *SLICE_1989.F0 to *SLICE_1989.B1 SPI1/N_1538
+CTOF_DEL    ---     0.495 *SLICE_1989.B1 to *SLICE_1989.F1 SPI1/SLICE_1989
+ROUTE         3   e 1.234 *SLICE_1989.F1 to  SLICE_2098.D1 SPI1/N_1549
+CTOF_DEL    ---     0.495  SLICE_2098.D1 to  SLICE_2098.F1 SLICE_2098
+ROUTE         4   e 1.234  SLICE_2098.F1 to *SLICE_1755.D1 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1555
+CTOF_DEL    ---     0.495 *SLICE_1755.D1 to *SLICE_1755.F1 SPI1/I2C_ADDR_REGS[12].addr_inst/SLICE_1755
+ROUTE        16   e 1.234 *SLICE_1755.F1 to  SLICE_1999.B0 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1557
+CTOF_DEL    ---     0.495  SLICE_1999.B0 to  SLICE_1999.F0 SLICE_1999
+ROUTE         8   e 1.234  SLICE_1999.F0 to  SLICE_2282.C0 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1609
+CTOF_DEL    ---     0.495  SLICE_2282.C0 to  SLICE_2282.F0 SLICE_2282
+ROUTE         1   e 1.234  SLICE_2282.F0 to  SLICE_2093.B0 SPI1/I2C_ADDR_REGS[12].addr_inst/N_1300
+CTOF_DEL    ---     0.495  SLICE_2093.B0 to  SLICE_2093.F0 SLICE_2093
+ROUTE         1   e 1.234  SLICE_2093.F0 to  SLICE_2054.A0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_1[14]
+CTOF_DEL    ---     0.495  SLICE_2054.A0 to  SLICE_2054.F0 SLICE_2054
+ROUTE         1   e 1.234  SLICE_2054.F0 to  SLICE_2030.B0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_9[14]
+CTOF_DEL    ---     0.495  SLICE_2030.B0 to  SLICE_2030.F0 SLICE_2030
+ROUTE         1   e 1.234  SLICE_2030.F0 to */SLICE_242.A0 SPI1/I2C_ADDR_REGS[12].addr_inst/data_out_ns_0_iv_0_10[14]
+CTOF_DEL    ---     0.495 */SLICE_242.A0 to */SLICE_242.F0 SPI1/SLICE_242
+ROUTE         1   e 0.001 */SLICE_242.F0 to *SLICE_242.DI0 SPI1/data_out_ns[14] (to osc_int)
+                  --------
+                   18.718   (31.5% logic, 68.5% route), 12 logic levels.
+
+Report:   52.955MHz is the maximum frequency for this preference.
+
+<A name="mtw1_set_rs"></A><B><U><big>Report Summary</big></U></B>
+--------------
+----------------------------------------------------------------------------
+Preference                              |   Constraint|       Actual|Levels
+----------------------------------------------------------------------------
+                                        |             |             |
+FREQUENCY NET "osc_int" 2.080000 MHz ;  |    2.080 MHz|   52.955 MHz|  12  
+                                        |             |             |
+----------------------------------------------------------------------------
+
+
+All preferences were met.
+
+
+<A name="mtw1_set_clkda"></A><B><U><big>Clock Domains Analysis</big></U></B>
+------------------------
+
+Found 1 clocks:
+
+Clock Domain: osc_int   Source: OSCH_INT.OSC   Loads: 1444
+   Covered under: FREQUENCY NET "osc_int" 2.080000 MHz ;
+
+
+<A name="mtw1_set_ts"></A><B><U><big>Timing summary (Setup):</big></U></B>
+---------------
+
+Timing errors: 0  Score: 0
+Cumulative negative slack: 0
+
+Constraints cover 58740 paths, 1 nets, and 15253 connections (97.91% coverage)
+
+--------------------------------------------------------------------------------
+<A name="Map_Twr_hold"></A><B><U><big>Lattice TRACE Report - Hold, Version Diamond (64-bit) 3.12.1.454</big></U></B>
+Tue Sep 30 17:46:44 2025
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+Copyright (c) 1995 AT&T Corp.   All rights reserved.
+Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+Copyright (c) 2001 Agere Systems   All rights reserved.
+Copyright (c) 2002-2020 Lattice Semiconductor Corporation,  All rights reserved.
+
+<A name="mtw1_hold_ri"></A><B><U><big>Report Information</big></U></B>
+------------------
+Command line:    trce -v 1 -gt -mapchkpnt 0 -sethld -o IICxN_impl1.tw1 -gui -msgset F:/wu/LATTICE/IICxN/promote.xml IICxN_impl1_map.ncd IICxN_impl1.prf 
+Design file:     iicxn_impl1_map.ncd
+Preference file: iicxn_impl1.prf
+Device,speed:    LCMXO2-4000HC,M
+Report level:    verbose report, limited to 1 item per preference
+--------------------------------------------------------------------------------
+
+<A name="mtw1_hold_ps"></A><B><U><big>Preference Summary</big></U></B>
+
+<LI><A href='#map_twr_pref_1_0' Target='right'>FREQUENCY NET "osc_int" 2.080000 MHz (0 errors)</A></LI>            4096 items scored, 0 timing errors detected.
+
+BLOCK ASYNCPATHS
+BLOCK RESETPATHS
+--------------------------------------------------------------------------------
+
+
+
+================================================================================
+<A name="map_twr_pref_1_0"></A>Preference: FREQUENCY NET "osc_int" 2.080000 MHz ;
+            4096 items scored, 0 timing errors detected.
+--------------------------------------------------------------------------------
+
+
+Passed: The following path meets requirements by 0.351ns
+
+ Logical Details:  Cell type  Pin type       Cell/ASIC name  (clock net +/-)
+
+   Source:         FF         Q              i2c_gen[4].i2c_inst/start_trigger_reg[0]  (from osc_int +)
+   Destination:    FF         Data in        i2c_gen[4].i2c_inst/start_trigger_reg[1]  (to osc_int +)
+
+   Delay:               0.332ns  (40.1% logic, 59.9% route), 1 logic levels.
+
+ Constraint Details:
+
+      0.332ns physical path delay SLICE_1014 to SLICE_1014 meets
+     -0.019ns M_HLD and
+      0.000ns delay constraint requirement (totaling -0.019ns) by 0.351ns
+
+ Physical Path Details:
+
+      Data path SLICE_1014 to SLICE_1014:
+
+   Name    Fanout   Delay (ns)          Site               Resource
+REG_DEL     ---     0.133 SLICE_1014.CLK to  SLICE_1014.Q0 SLICE_1014 (from osc_int)
+ROUTE         6   e 0.199  SLICE_1014.Q0 to  SLICE_1014.M1 i2c_gen[4].i2c_inst/start_trigger_reg[0] (to osc_int)
+                  --------
+                    0.332   (40.1% logic, 59.9% route), 1 logic levels.
+
+<A name="mtw1_hold_rs"></A><B><U><big>Report Summary</big></U></B>
+--------------
+----------------------------------------------------------------------------
+Preference(MIN Delays)                  |   Constraint|       Actual|Levels
+----------------------------------------------------------------------------
+                                        |             |             |
+FREQUENCY NET "osc_int" 2.080000 MHz ;  |     0.000 ns|     0.351 ns|   1  
+                                        |             |             |
+----------------------------------------------------------------------------
+
+
+All preferences were met.
+
+
+<A name="mtw1_hold_clkda"></A><B><U><big>Clock Domains Analysis</big></U></B>
+------------------------
+
+Found 1 clocks:
+
+Clock Domain: osc_int   Source: OSCH_INT.OSC   Loads: 1444
+   Covered under: FREQUENCY NET "osc_int" 2.080000 MHz ;
+
+
+<A name="mtw1_hold_ts"></A><B><U><big>Timing summary (Hold):</big></U></B>
+---------------
+
+Timing errors: 0  Score: 0
+Cumulative negative slack: 0
+
+Constraints cover 58740 paths, 1 nets, and 15253 connections (97.91% coverage)
+
+
+
+<A name="mtw1_ts"></A><B><U><big>Timing summary (Setup and Hold):</big></U></B>
+---------------
+
+Timing errors: 0 (setup), 0 (hold)
+Score: 0 (setup), 0 (hold)
+Cumulative negative slack: 0 (0+0)
+--------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------
+
+
+
+
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+</PRE></FONT>
+</BODY>
+</HTML>

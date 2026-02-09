@@ -1,0 +1,19 @@
+C:\lscc\diamond\3.12\synpbase\bin64\c_hdl.exe  -osyn  F:\wu\LATTICE\IICxN\impl1\synwork\IICxN_impl1_comp.srs  -top  Top_V  -hdllog  F:\wu\LATTICE\IICxN\impl1\synlog\IICxN_impl1_compiler.srr  -encrypt  -mp  4  -verification_mode 0 -rtl_xmr_naming  -vhdl  -prodtype  synplify_pro  -dspmac -fixsmult -infer_seqShift -nram -sdff_counter -divnmod -nostructver  -encrypt  -pro  -dmgen  F:\wu\LATTICE\IICxN\impl1\dm  -lite -ui -fid2 -ram -sharing on -ll 2000 -autosm  -ignore_undefined_lib  -lib work F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd  -verilog  -prodtype  synplify_pro  -dspmac -fixsmult -infer_seqShift -nram -sdff_counter -divnmod -nostructver   -I F:\wu\LATTICE\IICxN  -I F:\wu\LATTICE\IICxN\impl1\  -I C:\lscc\diamond\3.12\synpbase\lib   -v2001  -devicelib  C:\lscc\diamond\3.12\synpbase\lib\lucent\machxo2.v  -devicelib  C:\lscc\diamond\3.12\synpbase\lib\lucent\pmi_def.v  -encrypt  -pro  -dmgen  F:\wu\LATTICE\IICxN\impl1\dm  -ui -fid2 -ram -sharing on -ll 2000 -autosm  -D_MULTIPLE_FILE_COMPILATION_UNIT_  -lib work -fv2001 F:\wu\LATTICE\IICxN\Top.v -lib work -fv2001 F:\wu\LATTICE\IICxN\impl1\source\spi.v -lib work -fv2001 F:\wu\LATTICE\IICxN\impl1\source\SPI_Data_Get.v -lib work -fv2001 F:\wu\LATTICE\IICxN\i2c_top.v -lib work -fv2001 F:\wu\LATTICE\IICxN\One_Shot_Rst_V2.v  -jobname  "compiler" 
+relcom:C:\lscc\diamond\3.12\synpbase\bin64\c_hdl.exe -osyn ..\synwork\IICxN_impl1_comp.srs -top Top_V -hdllog ..\synlog\IICxN_impl1_compiler.srr -encrypt -mp 4 -verification_mode 0 -rtl_xmr_naming -vhdl -prodtype synplify_pro -dspmac -fixsmult -infer_seqShift -nram -sdff_counter -divnmod -nostructver -encrypt -pro -dmgen ..\dm -lite -ui -fid2 -ram -sharing on -ll 2000 -autosm -ignore_undefined_lib -lib work ..\..\CY22150\i2c_master.vhd -verilog -prodtype synplify_pro -dspmac -fixsmult -infer_seqShift -nram -sdff_counter -divnmod -nostructver -I ..\..\..\IICxN -I ..\ -I C:\lscc\diamond\3.12\synpbase\lib -v2001 -devicelib C:\lscc\diamond\3.12\synpbase\lib\lucent\machxo2.v -devicelib C:\lscc\diamond\3.12\synpbase\lib\lucent\pmi_def.v -encrypt -pro -dmgen ..\dm -ui -fid2 -ram -sharing on -ll 2000 -autosm -D_MULTIPLE_FILE_COMPILATION_UNIT_ -lib work -fv2001 ..\..\Top.v -lib work -fv2001 ..\source\spi.v -lib work -fv2001 ..\source\SPI_Data_Get.v -lib work -fv2001 ..\..\i2c_top.v -lib work -fv2001 ..\..\One_Shot_Rst_V2.v -jobname "compiler"
+rc:0 success:1 runtime:5
+file:..\synwork\IICxN_impl1_comp.srs|io:o|time:1759225571|size:28027|exec:0|csum:
+file:..\synlog\IICxN_impl1_compiler.srr|io:o|time:1759225571|size:24207|exec:0|csum:
+file:..\..\CY22150\i2c_master.vhd|io:i|time:1526032387|size:14513|exec:0|csum:D6D4658C1F3693FA561DA57E92003822
+file:C:\lscc\diamond\3.12\synpbase\lib\lucent\machxo2.v|io:i|time:1628557868|size:54295|exec:0|csum:CFBBE5B6AB5A98F0C71C4E305509B0E3
+file:C:\lscc\diamond\3.12\synpbase\lib\lucent\pmi_def.v|io:i|time:1628557868|size:40584|exec:0|csum:62845CEC2BB6FEBE1BA059B1E18015F4
+file:.\-fv2001|io:i|time:0|size:-1|exec:0|csum:
+file:..\..\Top.v|io:i|time:1757296784|size:4369|exec:0|csum:3D4C3FF4BC70704311D5FFA73C73986A
+file:.\-fv2001|io:i|time:0|size:-1|exec:0|csum:
+file:..\source\spi.v|io:i|time:1759225553|size:8510|exec:0|csum:6D96CD90E9FBCF294EE7AC998D33D56F
+file:.\-fv2001|io:i|time:0|size:-1|exec:0|csum:
+file:..\source\SPI_Data_Get.v|io:i|time:1640166230|size:464|exec:0|csum:62D277D3AC6745E514CC5352CCA03E10
+file:.\-fv2001|io:i|time:0|size:-1|exec:0|csum:
+file:..\..\i2c_top.v|io:i|time:1758877642|size:13000|exec:0|csum:2B33E9039846097FB493034BB7B00A7A
+file:.\-fv2001|io:i|time:0|size:-1|exec:0|csum:
+file:..\..\One_Shot_Rst_V2.v|io:i|time:1755829011|size:2260|exec:0|csum:03F344024B9C3B253D1521A2AC43D5FF
+file:C:\lscc\diamond\3.12\synpbase\bin64\c_hdl.exe|io:i|time:1628558204|size:5754368|exec:1|csum:EF00E91BAA13FCD84C7D68B353143F73

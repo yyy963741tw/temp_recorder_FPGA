@@ -1,0 +1,30 @@
+@N: Setting default value for generic input_clk to 2080000;
+@N: Setting default value for generic bus_clk to 20000;
+@N: CD630 :"F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd":36:7:36:16|Synthesizing work.i2c_master.logic.
+@N: CD231 :"F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd":56:15:56:16|Using onehot encoding for type machine. For example, enumeration ready is mapped to "100000000".
+Post processing for work.i2c_master.logic
+Running optimization stage 1 on work_i2c_master_logic_2080000_20000_1_input_clkbus_clk .......
+@A: CL282 :"F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd":75:4:75:5|Feedback mux created for signal data_clk_prev. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd":110:4:110:5|Feedback mux created for signal data_rx[7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd":110:4:110:5|Feedback mux created for signal data_tx[7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+@A: CL282 :"F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd":110:4:110:5|Feedback mux created for signal addr_rw[7:0]. It is possible a set/reset assignment for this is signal missing. To improve timing and area, specify a set/reset value.
+Finished optimization stage 1 on work_i2c_master_logic_2080000_20000_1_input_clkbus_clk (CPU Time 0h:00m:00s, Memory Used current: 92MB peak: 92MB)
+Running optimization stage 2 on work_i2c_master_logic_2080000_20000_1_input_clkbus_clk .......
+@N: CL201 :"F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd":110:4:110:5|Trying to extract state machine for register state.
+Extracted state machine for register state
+State machine has 9 reachable states with original encodings of:
+   000000001
+   000000010
+   000000100
+   000001000
+   000010000
+   000100000
+   001000000
+   010000000
+   100000000
+Finished optimization stage 2 on work_i2c_master_logic_2080000_20000_1_input_clkbus_clk (CPU Time 0h:00m:00s, Memory Used current: 92MB peak: 93MB)
+
+For a summary of runtime and memory usage per design unit, please see file:
+==========================================================
+@L: F:\wu\LATTICE\IICxN\impl1\synwork\layer1.rt.csv
+

@@ -1,0 +1,1683 @@
+<HTML>
+<HEAD><TITLE>Project Summary</TITLE>
+<STYLE TYPE="text/css">
+<!--
+ body,pre{    font-family:'Courier New', monospace;    color: #000000;    font-size:88%;    background-color: #ffffff;}h1 {    font-weight: bold;    margin-top: 24px;    margin-bottom: 10px;    border-bottom: 3px solid #000;    font-size: 1em;}h2 {    font-weight: bold;    margin-top: 18px;    margin-bottom: 5px;    font-size: 0.90em;}h3 {    font-weight: bold;    margin-top: 12px;    margin-bottom: 5px;    font-size: 0.80em;}p {    font-size:78%;}P.Table {    margin-top: 4px;    margin-bottom: 4px;    margin-right: 4px;    margin-left: 4px;}table{    border-width: 1px 1px 1px 1px;    border-style: solid solid solid solid;    border-color: black black black black;    border-collapse: collapse;}th {    font-weight:bold;    padding: 4px;    border-width: 1px 1px 1px 1px;    border-style: solid solid solid solid;    border-color: black black black black;    vertical-align:top;    text-align:left;    font-size:78%;}td {    padding: 4px;    border-width: 1px 1px 1px 1px;    border-style: solid solid solid solid;    border-color: black black black black;    vertical-align:top;    font-size:78%;}a {    color:#013C9A;    text-decoration:none;}a:visited {    color:#013C9A;}a:hover, a:active {    text-decoration:underline;    color:#5BAFD4;}.pass{background-color: #00ff00;}.fail{background-color: #ff0000;}.comment{    font-size: 90%;    font-style: italic;}
+-->
+</STYLE>
+</HEAD>
+<PRE><A name="Mrp"></A>
+            Lattice Mapping Report File for Design Module 'Top_V'
+
+
+
+<A name="mrp_di"></A><B><U><big>Design Information</big></U></B>
+
+Command line:   map -a MachXO2 -p LCMXO2-4000HC -t TQFP144 -s 4 -oc Commercial
+     IICxN_impl1.ngd -o IICxN_impl1_map.ncd -pr IICxN_impl1.prf -mp
+     IICxN_impl1.mrp -lpf F:/wu/LATTICE/IICxN/impl1/IICxN_impl1_synplify.lpf
+     -lpf F:/wu/LATTICE/IICxN/Ver250728.lpf -c 0 -gui -msgset
+     F:/wu/LATTICE/IICxN/promote.xml 
+Target Vendor:  LATTICE
+Target Device:  LCMXO2-4000HCTQFP144
+Target Performance:   4
+Mapper:  xo2c00,  version:  Diamond (64-bit) 3.12.1.454
+Mapped on:  09/30/25  17:46:41
+
+
+<A name="mrp_ds"></A><B><U><big>Design Summary</big></U></B>
+   Number of registers:   2481 out of  4665 (53%)
+      PFU registers:         2462 out of  4320 (57%)
+      PIO registers:           19 out of   345 (6%)
+   Number of SLICEs:      1574 out of  2160 (73%)
+      SLICEs as Logic/ROM:   1574 out of  2160 (73%)
+      SLICEs as RAM:            0 out of  1620 (0%)
+      SLICEs as Carry:        208 out of  2160 (10%)
+   Number of LUT4s:        3121 out of  4320 (72%)
+      Number used as logic LUTs:        2705
+      Number used as distributed RAM:     0
+      Number used as ripple logic:      416
+      Number used as shift registers:     0
+   Number of PIO sites used: 53 + 4(JTAG) out of 115 (50%)
+   Number of block RAMs:  0 out of 10 (0%)
+   Number of GSRs:        1 out of 1 (100%)
+   EFB used :        No
+   JTAG used :       No
+   Readback used :   No
+   Oscillator used : Yes
+   Startup used :    No
+   POR :             On
+   Bandgap :         On
+   Number of Power Controller:  0 out of 1 (0%)
+   Number of Dynamic Bank Controller (BCINRD):  0 out of 6 (0%)
+   Number of Dynamic Bank Controller (BCLVDSO):  0 out of 1 (0%)
+   Number of DCCA:  0 out of 8 (0%)
+   Number of DCMA:  0 out of 2 (0%)
+   Number of PLLs:  0 out of 2 (0%)
+   Number of DQSDLLs:  0 out of 2 (0%)
+   Number of CLKDIVC:  0 out of 4 (0%)
+   Number of ECLKSYNCA:  0 out of 4 (0%)
+   Number of ECLKBRIDGECS:  0 out of 2 (0%)
+   Notes:-
+      1. Total number of LUT4s = (Number of logic LUT4s) + 2*(Number of
+     distributed RAMs) + 2*(Number of ripple logic)
+      2. Number of logic LUT4s does not include count of distributed RAM and
+     ripple logic.
+   Number of clocks:  1
+     Net osc_int: 1444 loads, 1444 rising, 0 falling (Driver: OSCH_INT )
+   Number of Clock Enables:  388
+     Net rst_c: 32 loads, 32 LSLICEs
+
+     Net data_ready[15]: 8 loads, 8 LSLICEs
+     Net data_rxce_0[7]: 1 loads, 0 LSLICEs
+     Net i2c_gen[15].i2c_inst/I2C_Master_Temp/data_rx_RNO_14[0]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[15].i2c_inst/I2C_Master_Temp/data_rd_1_sqmuxa_1: 4 loads, 4
+     LSLICEs
+     Net i2c_gen[15].i2c_inst/I2C_Master_Temp/scl_clk4: 1 loads, 1 LSLICEs
+     Net i2c_gen[15].i2c_inst/I2C_Master_Temp/un5_data_clk_14: 7 loads, 7
+     LSLICEs
+     Net i2c_gen[15].i2c_inst/I2C_Master_Temp/un47_data_clk_14: 2 loads, 2
+     LSLICEs
+     Net i2c_gen[15].i2c_inst/I2C_Master_Temp/addr_rw_0_sqmuxa: 6 loads, 6
+     LSLICEs
+     Net i2c_gen[15].i2c_inst/I2C_Master_Temp/data_rxce_14[1]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[15].i2c_inst/I2C_Master_Temp/data_rxce_14[2]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[15].i2c_inst/I2C_Master_Temp/data_rxce_14[3]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[15].i2c_inst/I2C_Master_Temp/data_rxce_14[4]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[15].i2c_inst/I2C_Master_Temp/data_rxce_14[5]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[15].i2c_inst/I2C_Master_Temp/data_rxce_14[6]: 1 loads, 1
+     LSLICEs
+     Net data_rxce_14[7]: 1 loads, 0 LSLICEs
+     Net i2c_gen[15].i2c_inst/current_state[15]: 8 loads, 8 LSLICEs
+     Net i2c_gen[15].i2c_inst/data_ready_RNO_14: 1 loads, 1 LSLICEs
+     Net i2c_gen[15].i2c_inst/rw_RNO: 1 loads, 1 LSLICEs
+     Net i2c_gen[15].i2c_inst/un1_current_state_0_sqmuxa_1_0_o2: 2 loads, 2
+     LSLICEs
+     Net i2c_gen[15].i2c_inst/temp_msb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[15].i2c_inst/temp_lsb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[15].i2c_inst/un1_current_state_7_0_0: 1 loads, 1 LSLICEs
+     Net i2c_gen[15].i2c_inst/delay_cnte: 6 loads, 6 LSLICEs
+     Net i2c_gen[15].i2c_inst/un1_ack_error_o_0_sqmuxa_0_0_0: 1 loads, 1 LSLICEs
+     
+     Net i2c_gen[15].i2c_inst/un1_current_state_3_i: 5 loads, 5 LSLICEs
+     Net i2c_gen[10].i2c_inst/I2C_Master_Temp/data_rx_RNO_13[0]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[10].i2c_inst/I2C_Master_Temp/data_rd_1_sqmuxa_1: 4 loads, 4
+     LSLICEs
+     Net i2c_gen[10].i2c_inst/I2C_Master_Temp/scl_clk4: 1 loads, 1 LSLICEs
+     Net i2c_gen[10].i2c_inst/I2C_Master_Temp/un5_data_clk_13: 7 loads, 7
+     LSLICEs
+     Net i2c_gen[10].i2c_inst/I2C_Master_Temp/un47_data_clk_13: 2 loads, 2
+     LSLICEs
+     Net i2c_gen[10].i2c_inst/I2C_Master_Temp/addr_rw_0_sqmuxa: 6 loads, 6
+     LSLICEs
+     Net i2c_gen[10].i2c_inst/I2C_Master_Temp/data_rxce_13[1]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[10].i2c_inst/I2C_Master_Temp/data_rxce_13[2]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[10].i2c_inst/I2C_Master_Temp/data_rxce_13[3]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[10].i2c_inst/I2C_Master_Temp/data_rxce_13[4]: 1 loads, 1
+
+     LSLICEs
+     Net i2c_gen[10].i2c_inst/I2C_Master_Temp/data_rxce_13[5]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[10].i2c_inst/I2C_Master_Temp/data_rxce_13[6]: 1 loads, 1
+     LSLICEs
+     Net data_rxce_13[7]: 1 loads, 0 LSLICEs
+     Net i2c_gen[10].i2c_inst/current_state[15]: 8 loads, 8 LSLICEs
+     Net i2c_gen[10].i2c_inst/data_ready_RNO_13: 1 loads, 1 LSLICEs
+     Net i2c_gen[10].i2c_inst/temp_msb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[10].i2c_inst/temp_lsb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[10].i2c_inst/un1_rw_1_sqmuxa_13: 1 loads, 1 LSLICEs
+     Net i2c_gen[10].i2c_inst/un1_current_state_7_13: 1 loads, 1 LSLICEs
+     Net i2c_gen[10].i2c_inst/delay_cnte: 6 loads, 6 LSLICEs
+     Net data_ready[10]: 8 loads, 8 LSLICEs
+     Net i2c_gen[10].i2c_inst/un1_current_state_0_sqmuxa_13: 2 loads, 2 LSLICEs
+     Net i2c_gen[10].i2c_inst/un1_ack_error_o_0_sqmuxa_0_13: 1 loads, 1 LSLICEs
+     Net i2c_gen[6].i2c_inst/I2C_Master_Temp/data_rx_RNO_12[0]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[6].i2c_inst/I2C_Master_Temp/data_rd_1_sqmuxa_1: 4 loads, 4
+     LSLICEs
+     Net i2c_gen[6].i2c_inst/I2C_Master_Temp/scl_clk4: 1 loads, 1 LSLICEs
+     Net i2c_gen[6].i2c_inst/I2C_Master_Temp/un5_data_clk_12: 7 loads, 7 LSLICEs
+     
+     Net i2c_gen[6].i2c_inst/I2C_Master_Temp/un47_data_clk_12: 2 loads, 2
+     LSLICEs
+     Net i2c_gen[6].i2c_inst/I2C_Master_Temp/addr_rw_0_sqmuxa: 6 loads, 6
+     LSLICEs
+     Net i2c_gen[6].i2c_inst/I2C_Master_Temp/data_rxce_12[1]: 1 loads, 1 LSLICEs
+     
+     Net i2c_gen[6].i2c_inst/I2C_Master_Temp/data_rxce_12[2]: 1 loads, 1 LSLICEs
+     
+     Net i2c_gen[6].i2c_inst/I2C_Master_Temp/data_rxce_12[3]: 1 loads, 1 LSLICEs
+     
+     Net i2c_gen[6].i2c_inst/I2C_Master_Temp/data_rxce_12[4]: 1 loads, 1 LSLICEs
+     
+     Net i2c_gen[6].i2c_inst/I2C_Master_Temp/data_rxce_12[5]: 1 loads, 1 LSLICEs
+     
+     Net i2c_gen[6].i2c_inst/I2C_Master_Temp/data_rxce_12[6]: 1 loads, 1 LSLICEs
+     
+     Net data_rxce_12[7]: 1 loads, 0 LSLICEs
+     Net i2c_gen[6].i2c_inst/current_state[15]: 8 loads, 8 LSLICEs
+     Net i2c_gen[6].i2c_inst/data_ready_RNO_12: 1 loads, 1 LSLICEs
+     Net i2c_gen[6].i2c_inst/temp_msb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[6].i2c_inst/temp_lsb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[6].i2c_inst/un1_rw_1_sqmuxa_12: 1 loads, 1 LSLICEs
+     Net i2c_gen[6].i2c_inst/un1_current_state_7_12: 1 loads, 1 LSLICEs
+     Net i2c_gen[6].i2c_inst/delay_cnte: 6 loads, 6 LSLICEs
+     Net data_ready[6]: 8 loads, 8 LSLICEs
+     Net i2c_gen[6].i2c_inst/un1_current_state_0_sqmuxa_12: 2 loads, 2 LSLICEs
+     Net i2c_gen[6].i2c_inst/un1_ack_error_o_0_sqmuxa_0_12: 1 loads, 1 LSLICEs
+     Net i2c_gen[14].i2c_inst/I2C_Master_Temp/data_rx_RNO_11[0]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[14].i2c_inst/I2C_Master_Temp/data_rd_1_sqmuxa_1: 4 loads, 4
+     LSLICEs
+     Net i2c_gen[14].i2c_inst/I2C_Master_Temp/scl_clk4: 1 loads, 1 LSLICEs
+     Net i2c_gen[14].i2c_inst/I2C_Master_Temp/un5_data_clk_11: 7 loads, 7
+
+     LSLICEs
+     Net i2c_gen[14].i2c_inst/I2C_Master_Temp/un47_data_clk_11: 2 loads, 2
+     LSLICEs
+     Net i2c_gen[14].i2c_inst/I2C_Master_Temp/addr_rw_0_sqmuxa: 6 loads, 6
+     LSLICEs
+     Net i2c_gen[14].i2c_inst/I2C_Master_Temp/data_rxce_11[1]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[14].i2c_inst/I2C_Master_Temp/data_rxce_11[2]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[14].i2c_inst/I2C_Master_Temp/data_rxce_11[3]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[14].i2c_inst/I2C_Master_Temp/data_rxce_11[4]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[14].i2c_inst/I2C_Master_Temp/data_rxce_11[5]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[14].i2c_inst/I2C_Master_Temp/data_rxce_11[6]: 1 loads, 1
+     LSLICEs
+     Net data_rxce_11[7]: 1 loads, 0 LSLICEs
+     Net i2c_gen[14].i2c_inst/current_state[15]: 8 loads, 8 LSLICEs
+     Net i2c_gen[14].i2c_inst/data_ready_RNO_11: 1 loads, 1 LSLICEs
+     Net i2c_gen[14].i2c_inst/temp_msb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[14].i2c_inst/temp_lsb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[14].i2c_inst/un1_rw_1_sqmuxa_11: 1 loads, 1 LSLICEs
+     Net i2c_gen[14].i2c_inst/un1_current_state_7_11: 1 loads, 1 LSLICEs
+     Net i2c_gen[14].i2c_inst/delay_cnte: 6 loads, 6 LSLICEs
+     Net data_ready[14]: 8 loads, 8 LSLICEs
+     Net i2c_gen[14].i2c_inst/un1_current_state_0_sqmuxa_11: 2 loads, 2 LSLICEs
+     Net i2c_gen[14].i2c_inst/un1_ack_error_o_0_sqmuxa_0_11: 1 loads, 1 LSLICEs
+     Net i2c_gen[7].i2c_inst/I2C_Master_Temp/data_rx_RNO_10[0]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[7].i2c_inst/I2C_Master_Temp/data_rd_1_sqmuxa_1: 4 loads, 4
+     LSLICEs
+     Net i2c_gen[7].i2c_inst/I2C_Master_Temp/scl_clk4: 1 loads, 1 LSLICEs
+     Net i2c_gen[7].i2c_inst/I2C_Master_Temp/un5_data_clk_10: 7 loads, 7 LSLICEs
+     
+     Net i2c_gen[7].i2c_inst/I2C_Master_Temp/un47_data_clk_10: 2 loads, 2
+     LSLICEs
+     Net i2c_gen[7].i2c_inst/I2C_Master_Temp/addr_rw_0_sqmuxa: 6 loads, 6
+     LSLICEs
+     Net i2c_gen[7].i2c_inst/I2C_Master_Temp/data_rxce_10[1]: 1 loads, 1 LSLICEs
+     
+     Net i2c_gen[7].i2c_inst/I2C_Master_Temp/data_rxce_10[2]: 1 loads, 1 LSLICEs
+     
+     Net i2c_gen[7].i2c_inst/I2C_Master_Temp/data_rxce_10[3]: 1 loads, 1 LSLICEs
+     
+     Net i2c_gen[7].i2c_inst/I2C_Master_Temp/data_rxce_10[4]: 1 loads, 1 LSLICEs
+     
+     Net i2c_gen[7].i2c_inst/I2C_Master_Temp/data_rxce_10[5]: 1 loads, 1 LSLICEs
+     
+     Net i2c_gen[7].i2c_inst/I2C_Master_Temp/data_rxce_10[6]: 1 loads, 1 LSLICEs
+     
+     Net data_rxce_10[7]: 1 loads, 0 LSLICEs
+     Net i2c_gen[7].i2c_inst/current_state[15]: 8 loads, 8 LSLICEs
+     Net i2c_gen[7].i2c_inst/data_ready_RNO_10: 1 loads, 1 LSLICEs
+     Net i2c_gen[7].i2c_inst/temp_msb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[7].i2c_inst/temp_lsb_1_sqmuxa: 4 loads, 4 LSLICEs
+
+     Net i2c_gen[7].i2c_inst/un1_rw_1_sqmuxa_10: 1 loads, 1 LSLICEs
+     Net i2c_gen[7].i2c_inst/un1_current_state_7_10: 1 loads, 1 LSLICEs
+     Net i2c_gen[7].i2c_inst/delay_cnte: 6 loads, 6 LSLICEs
+     Net data_ready[7]: 8 loads, 8 LSLICEs
+     Net i2c_gen[7].i2c_inst/un1_current_state_0_sqmuxa_10: 2 loads, 2 LSLICEs
+     Net i2c_gen[7].i2c_inst/un1_ack_error_o_0_sqmuxa_0_10: 1 loads, 1 LSLICEs
+     Net i2c_gen[3].i2c_inst/I2C_Master_Temp/data_rx_RNO_9[0]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[3].i2c_inst/I2C_Master_Temp/data_rd_1_sqmuxa_1: 4 loads, 4
+     LSLICEs
+     Net i2c_gen[3].i2c_inst/I2C_Master_Temp/scl_clk4: 1 loads, 1 LSLICEs
+     Net i2c_gen[3].i2c_inst/I2C_Master_Temp/un5_data_clk_9: 7 loads, 7 LSLICEs
+     Net i2c_gen[3].i2c_inst/I2C_Master_Temp/un47_data_clk_9: 2 loads, 2 LSLICEs
+     
+     Net i2c_gen[3].i2c_inst/I2C_Master_Temp/addr_rw_0_sqmuxa: 6 loads, 6
+     LSLICEs
+     Net i2c_gen[3].i2c_inst/I2C_Master_Temp/data_rxce_9[1]: 1 loads, 1 LSLICEs
+     Net i2c_gen[3].i2c_inst/I2C_Master_Temp/data_rxce_9[2]: 1 loads, 1 LSLICEs
+     Net i2c_gen[3].i2c_inst/I2C_Master_Temp/data_rxce_9[3]: 1 loads, 1 LSLICEs
+     Net i2c_gen[3].i2c_inst/I2C_Master_Temp/data_rxce_9[4]: 1 loads, 1 LSLICEs
+     Net i2c_gen[3].i2c_inst/I2C_Master_Temp/data_rxce_9[5]: 1 loads, 1 LSLICEs
+     Net i2c_gen[3].i2c_inst/I2C_Master_Temp/data_rxce_9[6]: 1 loads, 1 LSLICEs
+     Net data_rxce_9[7]: 1 loads, 0 LSLICEs
+     Net i2c_gen[3].i2c_inst/current_state[15]: 8 loads, 8 LSLICEs
+     Net i2c_gen[3].i2c_inst/data_ready_RNO_9: 1 loads, 1 LSLICEs
+     Net i2c_gen[3].i2c_inst/temp_msb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[3].i2c_inst/temp_lsb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[3].i2c_inst/un1_rw_1_sqmuxa_9: 1 loads, 1 LSLICEs
+     Net i2c_gen[3].i2c_inst/un1_current_state_7_9: 1 loads, 1 LSLICEs
+     Net i2c_gen[3].i2c_inst/delay_cnte: 6 loads, 6 LSLICEs
+     Net data_ready[3]: 8 loads, 8 LSLICEs
+     Net i2c_gen[3].i2c_inst/un1_current_state_0_sqmuxa_9: 2 loads, 2 LSLICEs
+     Net i2c_gen[3].i2c_inst/un1_ack_error_o_0_sqmuxa_0_9: 1 loads, 1 LSLICEs
+     Net i2c_gen[2].i2c_inst/I2C_Master_Temp/data_rx_RNO_8[0]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[2].i2c_inst/I2C_Master_Temp/data_rd_1_sqmuxa_1: 4 loads, 4
+     LSLICEs
+     Net i2c_gen[2].i2c_inst/I2C_Master_Temp/scl_clk4: 1 loads, 1 LSLICEs
+     Net i2c_gen[2].i2c_inst/I2C_Master_Temp/un5_data_clk_8: 7 loads, 7 LSLICEs
+     Net i2c_gen[2].i2c_inst/I2C_Master_Temp/un47_data_clk_8: 2 loads, 2 LSLICEs
+     
+     Net i2c_gen[2].i2c_inst/I2C_Master_Temp/addr_rw_0_sqmuxa: 6 loads, 6
+     LSLICEs
+     Net i2c_gen[2].i2c_inst/I2C_Master_Temp/data_rxce_8[1]: 1 loads, 1 LSLICEs
+     Net i2c_gen[2].i2c_inst/I2C_Master_Temp/data_rxce_8[2]: 1 loads, 1 LSLICEs
+     Net i2c_gen[2].i2c_inst/I2C_Master_Temp/data_rxce_8[3]: 1 loads, 1 LSLICEs
+     Net i2c_gen[2].i2c_inst/I2C_Master_Temp/data_rxce_8[4]: 1 loads, 1 LSLICEs
+     Net i2c_gen[2].i2c_inst/I2C_Master_Temp/data_rxce_8[5]: 1 loads, 1 LSLICEs
+     Net i2c_gen[2].i2c_inst/I2C_Master_Temp/data_rxce_8[6]: 1 loads, 1 LSLICEs
+     Net data_rxce_8[7]: 1 loads, 0 LSLICEs
+     Net i2c_gen[2].i2c_inst/current_state[15]: 8 loads, 8 LSLICEs
+     Net i2c_gen[2].i2c_inst/data_ready_RNO_8: 1 loads, 1 LSLICEs
+     Net i2c_gen[2].i2c_inst/temp_msb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[2].i2c_inst/temp_lsb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[2].i2c_inst/un1_rw_1_sqmuxa_8: 1 loads, 1 LSLICEs
+     Net i2c_gen[2].i2c_inst/un1_current_state_7_8: 1 loads, 1 LSLICEs
+
+     Net i2c_gen[2].i2c_inst/delay_cnte: 6 loads, 6 LSLICEs
+     Net data_ready[2]: 8 loads, 8 LSLICEs
+     Net i2c_gen[2].i2c_inst/un1_current_state_0_sqmuxa_8: 2 loads, 2 LSLICEs
+     Net i2c_gen[2].i2c_inst/un1_ack_error_o_0_sqmuxa_0_8: 1 loads, 1 LSLICEs
+     Net i2c_gen[11].i2c_inst/I2C_Master_Temp/data_rx_RNO_7[0]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[11].i2c_inst/I2C_Master_Temp/data_rd_1_sqmuxa_1: 4 loads, 4
+     LSLICEs
+     Net i2c_gen[11].i2c_inst/I2C_Master_Temp/scl_clk4: 1 loads, 1 LSLICEs
+     Net i2c_gen[11].i2c_inst/I2C_Master_Temp/un5_data_clk_7: 7 loads, 7 LSLICEs
+     
+     Net i2c_gen[11].i2c_inst/I2C_Master_Temp/un47_data_clk_7: 2 loads, 2
+     LSLICEs
+     Net i2c_gen[11].i2c_inst/I2C_Master_Temp/addr_rw_0_sqmuxa: 6 loads, 6
+     LSLICEs
+     Net i2c_gen[11].i2c_inst/I2C_Master_Temp/data_rxce_7[1]: 1 loads, 1 LSLICEs
+     
+     Net i2c_gen[11].i2c_inst/I2C_Master_Temp/data_rxce_7[2]: 1 loads, 1 LSLICEs
+     
+     Net i2c_gen[11].i2c_inst/I2C_Master_Temp/data_rxce_7[3]: 1 loads, 1 LSLICEs
+     
+     Net i2c_gen[11].i2c_inst/I2C_Master_Temp/data_rxce_7[4]: 1 loads, 1 LSLICEs
+     
+     Net i2c_gen[11].i2c_inst/I2C_Master_Temp/data_rxce_7[5]: 1 loads, 1 LSLICEs
+     
+     Net i2c_gen[11].i2c_inst/I2C_Master_Temp/data_rxce_7[6]: 1 loads, 1 LSLICEs
+     
+     Net data_rxce_7[7]: 1 loads, 0 LSLICEs
+     Net i2c_gen[11].i2c_inst/current_state[15]: 8 loads, 8 LSLICEs
+     Net i2c_gen[11].i2c_inst/data_ready_RNO_7: 1 loads, 1 LSLICEs
+     Net i2c_gen[11].i2c_inst/temp_msb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[11].i2c_inst/temp_lsb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[11].i2c_inst/un1_rw_1_sqmuxa_7: 1 loads, 1 LSLICEs
+     Net i2c_gen[11].i2c_inst/un1_current_state_7_7: 1 loads, 1 LSLICEs
+     Net i2c_gen[11].i2c_inst/delay_cnte: 6 loads, 6 LSLICEs
+     Net data_ready[11]: 8 loads, 8 LSLICEs
+     Net i2c_gen[11].i2c_inst/un1_current_state_0_sqmuxa_7: 2 loads, 2 LSLICEs
+     Net i2c_gen[11].i2c_inst/un1_ack_error_o_0_sqmuxa_0_7: 1 loads, 1 LSLICEs
+     Net i2c_gen[13].i2c_inst/I2C_Master_Temp/data_rx_RNO_6[0]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[13].i2c_inst/I2C_Master_Temp/data_rd_1_sqmuxa_1: 4 loads, 4
+     LSLICEs
+     Net i2c_gen[13].i2c_inst/I2C_Master_Temp/scl_clk4: 1 loads, 1 LSLICEs
+     Net i2c_gen[13].i2c_inst/I2C_Master_Temp/un5_data_clk_6: 7 loads, 7 LSLICEs
+     
+     Net i2c_gen[13].i2c_inst/I2C_Master_Temp/un47_data_clk_6: 2 loads, 2
+     LSLICEs
+     Net i2c_gen[13].i2c_inst/I2C_Master_Temp/addr_rw_0_sqmuxa: 6 loads, 6
+     LSLICEs
+     Net i2c_gen[13].i2c_inst/I2C_Master_Temp/data_rxce_6[1]: 1 loads, 1 LSLICEs
+     
+     Net i2c_gen[13].i2c_inst/I2C_Master_Temp/data_rxce_6[2]: 1 loads, 1 LSLICEs
+     
+     Net i2c_gen[13].i2c_inst/I2C_Master_Temp/data_rxce_6[3]: 1 loads, 1 LSLICEs
+     
+     Net i2c_gen[13].i2c_inst/I2C_Master_Temp/data_rxce_6[4]: 1 loads, 1 LSLICEs
+
+     
+     Net i2c_gen[13].i2c_inst/I2C_Master_Temp/data_rxce_6[5]: 1 loads, 1 LSLICEs
+     
+     Net i2c_gen[13].i2c_inst/I2C_Master_Temp/data_rxce_6[6]: 1 loads, 1 LSLICEs
+     
+     Net data_rxce_6[7]: 1 loads, 0 LSLICEs
+     Net i2c_gen[13].i2c_inst/current_state[15]: 8 loads, 8 LSLICEs
+     Net i2c_gen[13].i2c_inst/data_ready_RNO_6: 1 loads, 1 LSLICEs
+     Net i2c_gen[13].i2c_inst/temp_msb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[13].i2c_inst/temp_lsb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[13].i2c_inst/un1_rw_1_sqmuxa_6: 1 loads, 1 LSLICEs
+     Net i2c_gen[13].i2c_inst/un1_current_state_7_6: 1 loads, 1 LSLICEs
+     Net i2c_gen[13].i2c_inst/delay_cnte: 6 loads, 6 LSLICEs
+     Net data_ready[13]: 8 loads, 8 LSLICEs
+     Net i2c_gen[13].i2c_inst/un1_current_state_0_sqmuxa_6: 2 loads, 2 LSLICEs
+     Net i2c_gen[13].i2c_inst/un1_ack_error_o_0_sqmuxa_0_6: 1 loads, 1 LSLICEs
+     Net i2c_gen[9].i2c_inst/I2C_Master_Temp/data_rx_RNO_5[0]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[9].i2c_inst/I2C_Master_Temp/data_rd_1_sqmuxa_1: 4 loads, 4
+     LSLICEs
+     Net i2c_gen[9].i2c_inst/I2C_Master_Temp/scl_clk4: 1 loads, 1 LSLICEs
+     Net i2c_gen[9].i2c_inst/I2C_Master_Temp/un5_data_clk_5: 7 loads, 7 LSLICEs
+     Net i2c_gen[9].i2c_inst/I2C_Master_Temp/un47_data_clk_5: 2 loads, 2 LSLICEs
+     
+     Net i2c_gen[9].i2c_inst/I2C_Master_Temp/addr_rw_0_sqmuxa: 6 loads, 6
+     LSLICEs
+     Net i2c_gen[9].i2c_inst/I2C_Master_Temp/data_rxce_5[1]: 1 loads, 1 LSLICEs
+     Net i2c_gen[9].i2c_inst/I2C_Master_Temp/data_rxce_5[2]: 1 loads, 1 LSLICEs
+     Net i2c_gen[9].i2c_inst/I2C_Master_Temp/data_rxce_5[3]: 1 loads, 1 LSLICEs
+     Net i2c_gen[9].i2c_inst/I2C_Master_Temp/data_rxce_5[4]: 1 loads, 1 LSLICEs
+     Net i2c_gen[9].i2c_inst/I2C_Master_Temp/data_rxce_5[5]: 1 loads, 1 LSLICEs
+     Net i2c_gen[9].i2c_inst/I2C_Master_Temp/data_rxce_5[6]: 1 loads, 1 LSLICEs
+     Net data_rxce_5[7]: 1 loads, 0 LSLICEs
+     Net i2c_gen[9].i2c_inst/current_state[15]: 8 loads, 8 LSLICEs
+     Net i2c_gen[9].i2c_inst/data_ready_RNO_5: 1 loads, 1 LSLICEs
+     Net i2c_gen[9].i2c_inst/temp_msb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[9].i2c_inst/temp_lsb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[9].i2c_inst/un1_rw_1_sqmuxa_5: 1 loads, 1 LSLICEs
+     Net i2c_gen[9].i2c_inst/un1_current_state_7_5: 1 loads, 1 LSLICEs
+     Net i2c_gen[9].i2c_inst/delay_cnte: 6 loads, 6 LSLICEs
+     Net data_ready[9]: 8 loads, 8 LSLICEs
+     Net i2c_gen[9].i2c_inst/un1_current_state_0_sqmuxa_5: 2 loads, 2 LSLICEs
+     Net i2c_gen[9].i2c_inst/un1_ack_error_o_0_sqmuxa_0_5: 1 loads, 1 LSLICEs
+     Net i2c_gen[5].i2c_inst/I2C_Master_Temp/data_rx_RNO_4[0]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[5].i2c_inst/I2C_Master_Temp/data_rd_1_sqmuxa_1: 4 loads, 4
+     LSLICEs
+     Net i2c_gen[5].i2c_inst/I2C_Master_Temp/scl_clk4: 1 loads, 1 LSLICEs
+     Net i2c_gen[5].i2c_inst/I2C_Master_Temp/un5_data_clk_4: 7 loads, 7 LSLICEs
+     Net i2c_gen[5].i2c_inst/I2C_Master_Temp/un47_data_clk_4: 2 loads, 2 LSLICEs
+     
+     Net i2c_gen[5].i2c_inst/I2C_Master_Temp/addr_rw_0_sqmuxa: 6 loads, 6
+     LSLICEs
+     Net i2c_gen[5].i2c_inst/I2C_Master_Temp/data_rxce_4[1]: 1 loads, 1 LSLICEs
+     Net i2c_gen[5].i2c_inst/I2C_Master_Temp/data_rxce_4[2]: 1 loads, 1 LSLICEs
+     Net i2c_gen[5].i2c_inst/I2C_Master_Temp/data_rxce_4[3]: 1 loads, 1 LSLICEs
+
+     Net i2c_gen[5].i2c_inst/I2C_Master_Temp/data_rxce_4[4]: 1 loads, 1 LSLICEs
+     Net i2c_gen[5].i2c_inst/I2C_Master_Temp/data_rxce_4[5]: 1 loads, 1 LSLICEs
+     Net i2c_gen[5].i2c_inst/I2C_Master_Temp/data_rxce_4[6]: 1 loads, 1 LSLICEs
+     Net data_rxce_4[7]: 1 loads, 0 LSLICEs
+     Net i2c_gen[5].i2c_inst/current_state[15]: 8 loads, 8 LSLICEs
+     Net i2c_gen[5].i2c_inst/data_ready_RNO_4: 1 loads, 1 LSLICEs
+     Net i2c_gen[5].i2c_inst/temp_msb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[5].i2c_inst/temp_lsb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[5].i2c_inst/un1_rw_1_sqmuxa_4: 1 loads, 1 LSLICEs
+     Net i2c_gen[5].i2c_inst/un1_current_state_7_4: 1 loads, 1 LSLICEs
+     Net i2c_gen[5].i2c_inst/delay_cnte: 6 loads, 6 LSLICEs
+     Net data_ready[5]: 8 loads, 8 LSLICEs
+     Net i2c_gen[5].i2c_inst/un1_current_state_0_sqmuxa_4: 2 loads, 2 LSLICEs
+     Net i2c_gen[5].i2c_inst/un1_ack_error_o_0_sqmuxa_0_4: 1 loads, 1 LSLICEs
+     Net i2c_gen[1].i2c_inst/I2C_Master_Temp/data_rx_RNO_3[0]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[1].i2c_inst/I2C_Master_Temp/data_rd_1_sqmuxa_1: 4 loads, 4
+     LSLICEs
+     Net i2c_gen[1].i2c_inst/I2C_Master_Temp/scl_clk4: 1 loads, 1 LSLICEs
+     Net i2c_gen[1].i2c_inst/I2C_Master_Temp/un5_data_clk_3: 7 loads, 7 LSLICEs
+     Net i2c_gen[1].i2c_inst/I2C_Master_Temp/un47_data_clk_3: 2 loads, 2 LSLICEs
+     
+     Net i2c_gen[1].i2c_inst/I2C_Master_Temp/addr_rw_0_sqmuxa: 6 loads, 6
+     LSLICEs
+     Net i2c_gen[1].i2c_inst/I2C_Master_Temp/data_rxce_3[1]: 1 loads, 1 LSLICEs
+     Net i2c_gen[1].i2c_inst/I2C_Master_Temp/data_rxce_3[2]: 1 loads, 1 LSLICEs
+     Net i2c_gen[1].i2c_inst/I2C_Master_Temp/data_rxce_3[3]: 1 loads, 1 LSLICEs
+     Net i2c_gen[1].i2c_inst/I2C_Master_Temp/data_rxce_3[4]: 1 loads, 1 LSLICEs
+     Net i2c_gen[1].i2c_inst/I2C_Master_Temp/data_rxce_3[5]: 1 loads, 1 LSLICEs
+     Net i2c_gen[1].i2c_inst/I2C_Master_Temp/data_rxce_3[6]: 1 loads, 1 LSLICEs
+     Net data_rxce_3[7]: 1 loads, 0 LSLICEs
+     Net i2c_gen[1].i2c_inst/current_state[15]: 8 loads, 8 LSLICEs
+     Net i2c_gen[1].i2c_inst/data_ready_RNO_3: 1 loads, 1 LSLICEs
+     Net i2c_gen[1].i2c_inst/temp_msb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[1].i2c_inst/temp_lsb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[1].i2c_inst/un1_rw_1_sqmuxa_3: 1 loads, 1 LSLICEs
+     Net i2c_gen[1].i2c_inst/un1_current_state_7_3: 1 loads, 1 LSLICEs
+     Net i2c_gen[1].i2c_inst/delay_cnte: 6 loads, 6 LSLICEs
+     Net data_ready[1]: 8 loads, 8 LSLICEs
+     Net i2c_gen[1].i2c_inst/un1_current_state_0_sqmuxa_3: 2 loads, 2 LSLICEs
+     Net i2c_gen[1].i2c_inst/un1_ack_error_o_0_sqmuxa_0_3: 1 loads, 1 LSLICEs
+     Net i2c_gen[8].i2c_inst/I2C_Master_Temp/data_rx_RNO_2[0]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[8].i2c_inst/I2C_Master_Temp/data_rd_1_sqmuxa_1: 4 loads, 4
+     LSLICEs
+     Net i2c_gen[8].i2c_inst/I2C_Master_Temp/scl_clk4: 1 loads, 1 LSLICEs
+     Net i2c_gen[8].i2c_inst/I2C_Master_Temp/un5_data_clk_2: 7 loads, 7 LSLICEs
+     Net i2c_gen[8].i2c_inst/I2C_Master_Temp/un47_data_clk_2: 2 loads, 2 LSLICEs
+     
+     Net i2c_gen[8].i2c_inst/I2C_Master_Temp/addr_rw_0_sqmuxa: 6 loads, 6
+     LSLICEs
+     Net i2c_gen[8].i2c_inst/I2C_Master_Temp/data_rxce_2[1]: 1 loads, 1 LSLICEs
+     Net i2c_gen[8].i2c_inst/I2C_Master_Temp/data_rxce_2[2]: 1 loads, 1 LSLICEs
+     Net i2c_gen[8].i2c_inst/I2C_Master_Temp/data_rxce_2[3]: 1 loads, 1 LSLICEs
+     Net i2c_gen[8].i2c_inst/I2C_Master_Temp/data_rxce_2[4]: 1 loads, 1 LSLICEs
+     Net i2c_gen[8].i2c_inst/I2C_Master_Temp/data_rxce_2[5]: 1 loads, 1 LSLICEs
+
+     Net i2c_gen[8].i2c_inst/I2C_Master_Temp/data_rxce_2[6]: 1 loads, 1 LSLICEs
+     Net data_rxce_2[7]: 1 loads, 0 LSLICEs
+     Net i2c_gen[8].i2c_inst/current_state[15]: 8 loads, 8 LSLICEs
+     Net i2c_gen[8].i2c_inst/data_ready_RNO_2: 1 loads, 1 LSLICEs
+     Net i2c_gen[8].i2c_inst/temp_msb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[8].i2c_inst/temp_lsb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[8].i2c_inst/un1_rw_1_sqmuxa_2: 1 loads, 1 LSLICEs
+     Net i2c_gen[8].i2c_inst/un1_current_state_7_2: 1 loads, 1 LSLICEs
+     Net i2c_gen[8].i2c_inst/delay_cnte: 6 loads, 6 LSLICEs
+     Net data_ready[8]: 8 loads, 8 LSLICEs
+     Net i2c_gen[8].i2c_inst/un1_current_state_0_sqmuxa_2: 2 loads, 2 LSLICEs
+     Net i2c_gen[8].i2c_inst/un1_ack_error_o_0_sqmuxa_0_2: 1 loads, 1 LSLICEs
+     Net i2c_gen[4].i2c_inst/I2C_Master_Temp/data_rx_RNO_1[0]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[4].i2c_inst/I2C_Master_Temp/data_rd_1_sqmuxa_1: 4 loads, 4
+     LSLICEs
+     Net i2c_gen[4].i2c_inst/I2C_Master_Temp/scl_clk4: 1 loads, 1 LSLICEs
+     Net i2c_gen[4].i2c_inst/I2C_Master_Temp/un5_data_clk_1: 7 loads, 7 LSLICEs
+     Net i2c_gen[4].i2c_inst/I2C_Master_Temp/un47_data_clk_1: 2 loads, 2 LSLICEs
+     
+     Net i2c_gen[4].i2c_inst/I2C_Master_Temp/addr_rw_0_sqmuxa: 6 loads, 6
+     LSLICEs
+     Net i2c_gen[4].i2c_inst/I2C_Master_Temp/data_rxce_1[1]: 1 loads, 1 LSLICEs
+     Net i2c_gen[4].i2c_inst/I2C_Master_Temp/data_rxce_1[2]: 1 loads, 1 LSLICEs
+     Net i2c_gen[4].i2c_inst/I2C_Master_Temp/data_rxce_1[3]: 1 loads, 1 LSLICEs
+     Net i2c_gen[4].i2c_inst/I2C_Master_Temp/data_rxce_1[4]: 1 loads, 1 LSLICEs
+     Net i2c_gen[4].i2c_inst/I2C_Master_Temp/data_rxce_1[5]: 1 loads, 1 LSLICEs
+     Net i2c_gen[4].i2c_inst/I2C_Master_Temp/data_rxce_1[6]: 1 loads, 1 LSLICEs
+     Net data_rxce_1[7]: 1 loads, 0 LSLICEs
+     Net i2c_gen[4].i2c_inst/current_state[15]: 8 loads, 8 LSLICEs
+     Net i2c_gen[4].i2c_inst/data_ready_RNO_1: 1 loads, 1 LSLICEs
+     Net i2c_gen[4].i2c_inst/temp_msb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[4].i2c_inst/temp_lsb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[4].i2c_inst/un1_rw_1_sqmuxa_1: 1 loads, 1 LSLICEs
+     Net i2c_gen[4].i2c_inst/un1_current_state_7_1: 1 loads, 1 LSLICEs
+     Net i2c_gen[4].i2c_inst/delay_cnte: 6 loads, 6 LSLICEs
+     Net data_ready[4]: 8 loads, 8 LSLICEs
+     Net i2c_gen[4].i2c_inst/un1_current_state_0_sqmuxa_1_0: 2 loads, 2 LSLICEs
+     Net i2c_gen[4].i2c_inst/un1_ack_error_o_0_sqmuxa_0_1: 1 loads, 1 LSLICEs
+     Net i2c_gen[0].i2c_inst/I2C_Master_Temp/data_rx_RNO_0[0]: 1 loads, 1
+     LSLICEs
+     Net i2c_gen[0].i2c_inst/I2C_Master_Temp/data_rd_1_sqmuxa_1: 4 loads, 4
+     LSLICEs
+     Net i2c_gen[0].i2c_inst/I2C_Master_Temp/scl_clk4: 1 loads, 1 LSLICEs
+     Net i2c_gen[0].i2c_inst/I2C_Master_Temp/un5_data_clk_0: 7 loads, 7 LSLICEs
+     Net i2c_gen[0].i2c_inst/I2C_Master_Temp/un47_data_clk_0: 2 loads, 2 LSLICEs
+     
+     Net i2c_gen[0].i2c_inst/I2C_Master_Temp/addr_rw_0_sqmuxa: 6 loads, 6
+     LSLICEs
+     Net i2c_gen[0].i2c_inst/I2C_Master_Temp/data_rxce_0[1]: 1 loads, 1 LSLICEs
+     Net i2c_gen[0].i2c_inst/I2C_Master_Temp/data_rxce_0[2]: 1 loads, 1 LSLICEs
+     Net i2c_gen[0].i2c_inst/I2C_Master_Temp/data_rxce_0[3]: 1 loads, 1 LSLICEs
+     Net i2c_gen[0].i2c_inst/I2C_Master_Temp/data_rxce_0[4]: 1 loads, 1 LSLICEs
+     Net i2c_gen[0].i2c_inst/I2C_Master_Temp/data_rxce_0[5]: 1 loads, 1 LSLICEs
+     Net i2c_gen[0].i2c_inst/I2C_Master_Temp/data_rxce_0[6]: 1 loads, 1 LSLICEs
+     Net i2c_gen[0].i2c_inst/current_state[15]: 8 loads, 8 LSLICEs
+
+     Net i2c_gen[0].i2c_inst/data_ready_RNO_0: 1 loads, 1 LSLICEs
+     Net i2c_gen[0].i2c_inst/temp_msb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[0].i2c_inst/temp_lsb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[0].i2c_inst/un1_rw_1_sqmuxa_0: 1 loads, 1 LSLICEs
+     Net i2c_gen[0].i2c_inst/un1_current_state_7_0: 1 loads, 1 LSLICEs
+     Net i2c_gen[0].i2c_inst/delay_cnte: 6 loads, 6 LSLICEs
+     Net data_ready[0]: 8 loads, 8 LSLICEs
+     Net i2c_gen[0].i2c_inst/un1_current_state_0_sqmuxa_0: 2 loads, 2 LSLICEs
+     Net i2c_gen[0].i2c_inst/un1_ack_error_o_0_sqmuxa_0_0: 1 loads, 1 LSLICEs
+     Net i2c_gen[12].i2c_inst/I2C_Master_Temp/un5_data_clk: 7 loads, 7 LSLICEs
+     Net i2c_gen[12].i2c_inst/I2C_Master_Temp/data_rx_RNO[0]: 1 loads, 1 LSLICEs
+     
+     Net i2c_gen[12].i2c_inst/I2C_Master_Temp/data_rd_1_sqmuxa_1: 4 loads, 4
+     LSLICEs
+     Net i2c_gen[12].i2c_inst/I2C_Master_Temp/scl_clk4: 1 loads, 1 LSLICEs
+     Net i2c_gen[12].i2c_inst/I2C_Master_Temp/un47_data_clk: 2 loads, 2 LSLICEs
+     Net i2c_gen[12].i2c_inst/I2C_Master_Temp/addr_rw_0_sqmuxa: 6 loads, 6
+     LSLICEs
+     Net i2c_gen[12].i2c_inst/I2C_Master_Temp/data_rxce[1]: 1 loads, 1 LSLICEs
+     Net i2c_gen[12].i2c_inst/I2C_Master_Temp/data_rxce[2]: 1 loads, 1 LSLICEs
+     Net i2c_gen[12].i2c_inst/I2C_Master_Temp/data_rxce[3]: 1 loads, 1 LSLICEs
+     Net i2c_gen[12].i2c_inst/I2C_Master_Temp/data_rxce[4]: 1 loads, 1 LSLICEs
+     Net i2c_gen[12].i2c_inst/I2C_Master_Temp/data_rxce[5]: 1 loads, 1 LSLICEs
+     Net i2c_gen[12].i2c_inst/I2C_Master_Temp/data_rxce[6]: 1 loads, 1 LSLICEs
+     Net data_rxce[7]: 1 loads, 0 LSLICEs
+     Net i2c_gen[12].i2c_inst/current_state[15]: 8 loads, 8 LSLICEs
+     Net i2c_gen[12].i2c_inst/data_ready_RNO: 1 loads, 1 LSLICEs
+     Net i2c_gen[12].i2c_inst/temp_msb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[12].i2c_inst/temp_lsb_1_sqmuxa: 4 loads, 4 LSLICEs
+     Net i2c_gen[12].i2c_inst/un1_rw_1_sqmuxa: 1 loads, 1 LSLICEs
+     Net i2c_gen[12].i2c_inst/un1_current_state_7: 1 loads, 1 LSLICEs
+     Net i2c_gen[12].i2c_inst/delay_cnte: 6 loads, 6 LSLICEs
+     Net data_ready[12]: 8 loads, 8 LSLICEs
+     Net i2c_gen[12].i2c_inst/un1_current_state_0_sqmuxa: 2 loads, 2 LSLICEs
+     Net i2c_gen[12].i2c_inst/un1_ack_error_o_0_sqmuxa_0: 1 loads, 1 LSLICEs
+     Net SPI1/N_1166_i: 16 loads, 16 LSLICEs
+     Net SPI1/I2C_ADDR_REGS[4].addr_inst/DataOut_ns_1_sqmuxa_i_0_0_14: 4 loads,
+     4 LSLICEs
+     Net SPI1/I2C_ADDR_REGS[3].addr_inst/DataOut_ns_1_sqmuxa_i_0_0_13: 4 loads,
+     4 LSLICEs
+     Net SPI1/I2C_ADDR_REGS[15].addr_inst/DataOut_ns_1_sqmuxa_i_0_0_12: 4 loads,
+     4 LSLICEs
+     Net SPI1/I2C_ADDR_REGS[10].addr_inst/DataOut_ns_1_sqmuxa_i_0_0: 4 loads, 4
+     LSLICEs
+     Net SPI1/I2C_ADDR_REGS[14].addr_inst/DataOut_ns_1_sqmuxa_i_0_0_11: 4 loads,
+     4 LSLICEs
+     Net SPI1/I2C_ADDR_REGS[13].addr_inst/DataOut_ns_1_sqmuxa_i_0_0_0: 4 loads,
+     4 LSLICEs
+     Net SPI1/I2C_ADDR_REGS[6].addr_inst/DataOut_ns_1_sqmuxa_i_0_0_10: 4 loads,
+     4 LSLICEs
+     Net SPI1/I2C_ADDR_REGS[12].addr_inst/DataOut_ns_1_sqmuxa_i_0_0_9: 4 loads,
+     4 LSLICEs
+     Net SPI1/temp_data_index_6_i_0_0_a11_RNIV75M[0]: 1 loads, 1 LSLICEs
+     Net SPI1/I2C_ADDR_REGS[5].addr_inst/DataOut_ns_1_sqmuxa_i_0_0_8: 4 loads, 4
+     LSLICEs
+     Net SPI1/I2C_ADDR_REGS[11].addr_inst/DataOut_ns_1_sqmuxa_i_0_0_7: 4 loads,
+
+     4 LSLICEs
+     Net SPI1/I2C_ADDR_REGS[2].addr_inst/DataOut_ns_1_sqmuxa_i_0_0_6: 4 loads, 4
+     LSLICEs
+     Net SPI1/I2C_ADDR_REGS[8].addr_inst/DataOut_ns_1_sqmuxa_i_0_0_5: 4 loads, 4
+     LSLICEs
+     Net SPI1/I2C_ADDR_REGS[1].addr_inst/DataOut_ns_1_sqmuxa_i_0_0_4: 4 loads, 4
+     LSLICEs
+     Net SPI1/I2C_ADDR_REGS[9].addr_inst/DataOut_ns_1_sqmuxa_i_0_0_3: 4 loads, 4
+     LSLICEs
+     Net SPI1/I2C_ADDR_REGS[0].addr_inst/DataOut_ns_1_sqmuxa_i_0_0_2: 4 loads, 4
+     LSLICEs
+     Net SPI1/I2C_ADDR_REGS[7].addr_inst/DataOut_ns_1_sqmuxa_i_0_0_1: 4 loads, 4
+     LSLICEs
+   Number of local set/reset loads for net rst_c merged into GSR:  1930
+   Number of LSRs:  3
+     Net rst_c: 40 loads, 37 LSLICEs
+     Net SPI1/temp_data_index_6_i_0_0_a11_RNIU8FO[0]: 4 loads, 4 LSLICEs
+     Net SPI1/DOXP_rst/un1_rst_i: 3 loads, 3 LSLICEs
+   Number of nets driven by tri-state buffers:  0
+   Top 10 highest fanout non-clock nets:
+     Net SPI1/data_in[3]: 138 loads
+     Net rst_c: 130 loads
+     Net SPI1/data_in[2]: 91 loads
+     Net SPI1/data_in[1]: 59 loads
+     Net SPI1/data_in[0]: 47 loads
+     Net SPI1/I2C_ADDR_REGS[12].addr_inst/N_1168: 31 loads
+     Net SPI1/I2C_ADDR_REGS[12].addr_inst/N_1577: 31 loads
+     Net SPI1/I2C_ADDR_REGS[12].addr_inst/N_1579: 31 loads
+     Net SPI1/I2C_ADDR_REGS[12].addr_inst/N_1580: 31 loads
+     Net SPI1/I2C_ADDR_REGS[12].addr_inst/N_1581: 31 loads
+
+
+
+
+   Number of warnings:  1
+   Number of errors:    0
+     
+
+
+
+
+<A name="mrp_dwe"></A><B><U><big>Design Errors/Warnings</big></U></B>
+
+WARNING - map: Using local reset signal 'rst_c' to infer global GSR net.
+
+
+
+<A name="mrp_ioa"></A><B><U><big>IO (PIO) Attributes</big></U></B>
+
++---------------------+-----------+-----------+------------+
+| IO Name             | Direction | Levelmode | IO         |
+|                     |           |  IO_TYPE  | Register   |
++---------------------+-----------+-----------+------------+
+| SDA[0]              | BIDIR     | LVCMOS33  | IN         |
++---------------------+-----------+-----------+------------+
+| MISO                | OUTPUT    | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| rst                 | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+
+| CS                  | INPUT     | LVCMOS33  | IN         |
++---------------------+-----------+-----------+------------+
+| SCLK                | INPUT     | LVCMOS33  | IN         |
++---------------------+-----------+-----------+------------+
+| MOSI                | INPUT     | LVCMOS33  | IN         |
++---------------------+-----------+-----------+------------+
+| ALT[15]             | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| ALT[14]             | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| ALT[13]             | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| ALT[12]             | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| ALT[11]             | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| ALT[10]             | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| ALT[9]              | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| ALT[8]              | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| ALT[7]              | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| ALT[6]              | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| ALT[5]              | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| ALT[4]              | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| ALT[3]              | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| ALT[2]              | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| ALT[1]              | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| ALT[0]              | INPUT     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| SCL[15]             | BIDIR     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| SCL[14]             | BIDIR     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| SCL[13]             | BIDIR     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| SCL[12]             | BIDIR     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| SCL[11]             | BIDIR     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| SCL[10]             | BIDIR     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| SCL[9]              | BIDIR     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| SCL[8]              | BIDIR     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| SCL[7]              | BIDIR     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+
+| SCL[6]              | BIDIR     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| SCL[5]              | BIDIR     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| SCL[4]              | BIDIR     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| SCL[3]              | BIDIR     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| SCL[2]              | BIDIR     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| SCL[1]              | BIDIR     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| SCL[0]              | BIDIR     | LVCMOS33  |            |
++---------------------+-----------+-----------+------------+
+| SDA[15]             | BIDIR     | LVCMOS33  | IN         |
++---------------------+-----------+-----------+------------+
+| SDA[14]             | BIDIR     | LVCMOS33  | IN         |
++---------------------+-----------+-----------+------------+
+| SDA[13]             | BIDIR     | LVCMOS33  | IN         |
++---------------------+-----------+-----------+------------+
+| SDA[12]             | BIDIR     | LVCMOS33  | IN         |
++---------------------+-----------+-----------+------------+
+| SDA[11]             | BIDIR     | LVCMOS33  | IN         |
++---------------------+-----------+-----------+------------+
+| SDA[10]             | BIDIR     | LVCMOS33  | IN         |
++---------------------+-----------+-----------+------------+
+| SDA[9]              | BIDIR     | LVCMOS33  | IN         |
++---------------------+-----------+-----------+------------+
+| SDA[8]              | BIDIR     | LVCMOS33  | IN         |
++---------------------+-----------+-----------+------------+
+| SDA[7]              | BIDIR     | LVCMOS33  | IN         |
++---------------------+-----------+-----------+------------+
+| SDA[6]              | BIDIR     | LVCMOS33  | IN         |
++---------------------+-----------+-----------+------------+
+| SDA[5]              | BIDIR     | LVCMOS33  | IN         |
++---------------------+-----------+-----------+------------+
+| SDA[4]              | BIDIR     | LVCMOS33  | IN         |
++---------------------+-----------+-----------+------------+
+| SDA[3]              | BIDIR     | LVCMOS33  | IN         |
++---------------------+-----------+-----------+------------+
+| SDA[2]              | BIDIR     | LVCMOS33  | IN         |
++---------------------+-----------+-----------+------------+
+| SDA[1]              | BIDIR     | LVCMOS33  | IN         |
++---------------------+-----------+-----------+------------+
+
+
+
+<A name="mrp_rm"></A><B><U><big>Removed logic</big></U></B>
+
+Block VCC undriven or does not drive anything - clipped.
+Block SPI1/GND undriven or does not drive anything - clipped.
+Block SPI1/VCC undriven or does not drive anything - clipped.
+Block SPI1/DOXP_rst/GND undriven or does not drive anything - clipped.
+Block SPI1/DOXP_rst/VCC undriven or does not drive anything - clipped.
+Block SPI1/I2C_ADDR_REGS[7].addr_inst/GND undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[7].addr_inst/VCC undriven or does not drive anything -
+
+     clipped.
+Block SPI1/I2C_ADDR_REGS[0].addr_inst/GND undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[0].addr_inst/VCC undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[9].addr_inst/GND undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[9].addr_inst/VCC undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[1].addr_inst/GND undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[1].addr_inst/VCC undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[8].addr_inst/GND undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[8].addr_inst/VCC undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[2].addr_inst/GND undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[2].addr_inst/VCC undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[11].addr_inst/GND undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[11].addr_inst/VCC undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[5].addr_inst/GND undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[5].addr_inst/VCC undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[12].addr_inst/VCC undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[12].addr_inst/GND undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[6].addr_inst/GND undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[6].addr_inst/VCC undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[13].addr_inst/VCC undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[13].addr_inst/GND undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[14].addr_inst/GND undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[14].addr_inst/VCC undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[10].addr_inst/GND undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[10].addr_inst/VCC undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[15].addr_inst/GND undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[15].addr_inst/VCC undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[3].addr_inst/VCC undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[3].addr_inst/GND undriven or does not drive anything -
+
+     clipped.
+Block SPI1/I2C_ADDR_REGS[4].addr_inst/VCC undriven or does not drive anything -
+     clipped.
+Block SPI1/I2C_ADDR_REGS[4].addr_inst/GND undriven or does not drive anything -
+     clipped.
+Block i2c_gen[12].i2c_inst/VCC undriven or does not drive anything - clipped.
+Block i2c_gen[12].i2c_inst/I2C_Master_Temp/VCC undriven or does not drive
+     anything - clipped.
+Block i2c_gen[0].i2c_inst/VCC undriven or does not drive anything - clipped.
+Block i2c_gen[0].i2c_inst/I2C_Master_Temp/VCC undriven or does not drive
+     anything - clipped.
+Block i2c_gen[4].i2c_inst/VCC undriven or does not drive anything - clipped.
+Block i2c_gen[4].i2c_inst/I2C_Master_Temp/VCC undriven or does not drive
+     anything - clipped.
+Block i2c_gen[8].i2c_inst/VCC undriven or does not drive anything - clipped.
+Block i2c_gen[8].i2c_inst/I2C_Master_Temp/VCC undriven or does not drive
+     anything - clipped.
+Block i2c_gen[1].i2c_inst/VCC undriven or does not drive anything - clipped.
+Block i2c_gen[1].i2c_inst/I2C_Master_Temp/VCC undriven or does not drive
+     anything - clipped.
+Block i2c_gen[5].i2c_inst/VCC undriven or does not drive anything - clipped.
+Block i2c_gen[5].i2c_inst/I2C_Master_Temp/VCC undriven or does not drive
+     anything - clipped.
+Block i2c_gen[9].i2c_inst/VCC undriven or does not drive anything - clipped.
+Block i2c_gen[9].i2c_inst/I2C_Master_Temp/VCC undriven or does not drive
+     anything - clipped.
+Block i2c_gen[13].i2c_inst/VCC undriven or does not drive anything - clipped.
+Block i2c_gen[13].i2c_inst/I2C_Master_Temp/VCC undriven or does not drive
+     anything - clipped.
+Block i2c_gen[11].i2c_inst/VCC undriven or does not drive anything - clipped.
+Block i2c_gen[11].i2c_inst/I2C_Master_Temp/VCC undriven or does not drive
+     anything - clipped.
+Block i2c_gen[2].i2c_inst/VCC undriven or does not drive anything - clipped.
+Block i2c_gen[2].i2c_inst/I2C_Master_Temp/VCC undriven or does not drive
+     anything - clipped.
+Block i2c_gen[3].i2c_inst/VCC undriven or does not drive anything - clipped.
+Block i2c_gen[3].i2c_inst/I2C_Master_Temp/VCC undriven or does not drive
+     anything - clipped.
+Block i2c_gen[7].i2c_inst/VCC undriven or does not drive anything - clipped.
+Block i2c_gen[7].i2c_inst/I2C_Master_Temp/VCC undriven or does not drive
+     anything - clipped.
+Block i2c_gen[14].i2c_inst/VCC undriven or does not drive anything - clipped.
+Block i2c_gen[14].i2c_inst/I2C_Master_Temp/VCC undriven or does not drive
+     anything - clipped.
+Block i2c_gen[6].i2c_inst/VCC undriven or does not drive anything - clipped.
+Block i2c_gen[6].i2c_inst/I2C_Master_Temp/VCC undriven or does not drive
+     anything - clipped.
+Block i2c_gen[10].i2c_inst/VCC undriven or does not drive anything - clipped.
+Block i2c_gen[10].i2c_inst/I2C_Master_Temp/VCC undriven or does not drive
+     anything - clipped.
+Block i2c_gen[15].i2c_inst/VCC undriven or does not drive anything - clipped.
+Block i2c_gen[15].i2c_inst/I2C_Master_Temp/VCC undriven or does not drive
+     anything - clipped.
+Signal rst_c_i was merged into signal rst_c
+Signal i2c_gen[12].i2c_inst/GND undriven or does not drive anything - clipped.
+Signal i2c_gen[12].i2c_inst/I2C_Master_Temp/GND undriven or does not drive
+
+     anything - clipped.
+Signal i2c_gen[0].i2c_inst/GND undriven or does not drive anything - clipped.
+Signal i2c_gen[0].i2c_inst/I2C_Master_Temp/GND undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[4].i2c_inst/GND undriven or does not drive anything - clipped.
+Signal i2c_gen[4].i2c_inst/I2C_Master_Temp/GND undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[8].i2c_inst/GND undriven or does not drive anything - clipped.
+Signal i2c_gen[8].i2c_inst/I2C_Master_Temp/GND undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[1].i2c_inst/GND undriven or does not drive anything - clipped.
+Signal i2c_gen[1].i2c_inst/I2C_Master_Temp/GND undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[5].i2c_inst/GND undriven or does not drive anything - clipped.
+Signal i2c_gen[5].i2c_inst/I2C_Master_Temp/GND undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[9].i2c_inst/GND undriven or does not drive anything - clipped.
+Signal i2c_gen[9].i2c_inst/I2C_Master_Temp/GND undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[13].i2c_inst/GND undriven or does not drive anything - clipped.
+Signal i2c_gen[13].i2c_inst/I2C_Master_Temp/GND undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[11].i2c_inst/GND undriven or does not drive anything - clipped.
+Signal i2c_gen[11].i2c_inst/I2C_Master_Temp/GND undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[2].i2c_inst/GND undriven or does not drive anything - clipped.
+Signal i2c_gen[2].i2c_inst/I2C_Master_Temp/GND undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[3].i2c_inst/GND undriven or does not drive anything - clipped.
+Signal i2c_gen[3].i2c_inst/I2C_Master_Temp/GND undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[7].i2c_inst/GND undriven or does not drive anything - clipped.
+Signal i2c_gen[7].i2c_inst/I2C_Master_Temp/GND undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[14].i2c_inst/GND undriven or does not drive anything - clipped.
+Signal i2c_gen[14].i2c_inst/I2C_Master_Temp/GND undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[6].i2c_inst/GND undriven or does not drive anything - clipped.
+Signal i2c_gen[6].i2c_inst/I2C_Master_Temp/GND undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[10].i2c_inst/GND undriven or does not drive anything - clipped.
+Signal i2c_gen[10].i2c_inst/I2C_Master_Temp/GND undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[15].i2c_inst/GND undriven or does not drive anything - clipped.
+Signal i2c_gen[15].i2c_inst/I2C_Master_Temp/GND undriven or does not drive
+     anything - clipped.
+Signal VCC undriven or does not drive anything - clipped.
+Signal i2c_gen[12].i2c_inst/delay_cnt_s_0_S1[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[12].i2c_inst/delay_cnt_s_0_COUT[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[12].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_14 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[12].i2c_inst/I2C_Master_Temp/N_1 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[12].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_14 undriven
+
+     or does not drive anything - clipped.
+Signal i2c_gen[12].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[12].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[12].i2c_inst/I2C_Master_Temp/N_2 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[12].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[12].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[12].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[12].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[12].i2c_inst/delay_cnt_cry_0_S0[0] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[12].i2c_inst/N_1 undriven or does not drive anything - clipped.
+Signal i2c_gen[0].i2c_inst/delay_cnt_cry_0_S0_0[0] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[0].i2c_inst/N_1 undriven or does not drive anything - clipped.
+Signal i2c_gen[0].i2c_inst/delay_cnt_s_0_S1_0[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[0].i2c_inst/delay_cnt_s_0_COUT_0[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[0].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_13 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[0].i2c_inst/I2C_Master_Temp/N_1 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[0].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_13 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[0].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_0 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[0].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_0 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[0].i2c_inst/I2C_Master_Temp/N_2 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[0].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_0 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[0].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_0 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[0].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_0 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[0].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_0
+     undriven or does not drive anything - clipped.
+Signal i2c_gen[4].i2c_inst/delay_cnt_cry_0_S0_1[0] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[4].i2c_inst/N_1 undriven or does not drive anything - clipped.
+Signal i2c_gen[4].i2c_inst/delay_cnt_s_0_S1_1[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[4].i2c_inst/delay_cnt_s_0_COUT_1[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[4].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_12 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[4].i2c_inst/I2C_Master_Temp/N_1 undriven or does not drive
+     anything - clipped.
+
+Signal i2c_gen[4].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_12 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[4].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_1 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[4].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_1 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[4].i2c_inst/I2C_Master_Temp/N_2 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[4].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_1 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[4].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_1 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[4].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_1 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[4].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_1
+     undriven or does not drive anything - clipped.
+Signal i2c_gen[8].i2c_inst/delay_cnt_cry_0_S0_2[0] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[8].i2c_inst/N_1 undriven or does not drive anything - clipped.
+Signal i2c_gen[8].i2c_inst/delay_cnt_s_0_S1_2[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[8].i2c_inst/delay_cnt_s_0_COUT_2[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[8].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_11 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[8].i2c_inst/I2C_Master_Temp/N_1 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[8].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_11 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[8].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_2 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[8].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_2 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[8].i2c_inst/I2C_Master_Temp/N_2 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[8].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_2 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[8].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_2 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[8].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_2 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[8].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_2
+     undriven or does not drive anything - clipped.
+Signal i2c_gen[1].i2c_inst/delay_cnt_cry_0_S0_3[0] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[1].i2c_inst/N_1 undriven or does not drive anything - clipped.
+Signal i2c_gen[1].i2c_inst/delay_cnt_s_0_S1_3[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[1].i2c_inst/delay_cnt_s_0_COUT_3[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[1].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_10 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[1].i2c_inst/I2C_Master_Temp/N_1 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[1].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_10 undriven or
+     does not drive anything - clipped.
+
+Signal i2c_gen[1].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_3 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[1].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_3 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[1].i2c_inst/I2C_Master_Temp/N_2 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[1].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_3 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[1].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_3 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[1].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_3 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[1].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_3
+     undriven or does not drive anything - clipped.
+Signal i2c_gen[5].i2c_inst/delay_cnt_cry_0_S0_4[0] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[5].i2c_inst/N_1 undriven or does not drive anything - clipped.
+Signal i2c_gen[5].i2c_inst/delay_cnt_s_0_S1_4[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[5].i2c_inst/delay_cnt_s_0_COUT_4[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[5].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_9 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[5].i2c_inst/I2C_Master_Temp/N_1 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[5].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_9 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[5].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_4 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[5].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_4 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[5].i2c_inst/I2C_Master_Temp/N_2 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[5].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_4 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[5].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_4 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[5].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_4 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[5].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_4
+     undriven or does not drive anything - clipped.
+Signal i2c_gen[9].i2c_inst/delay_cnt_cry_0_S0_5[0] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[9].i2c_inst/N_1 undriven or does not drive anything - clipped.
+Signal i2c_gen[9].i2c_inst/delay_cnt_s_0_S1_5[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[9].i2c_inst/delay_cnt_s_0_COUT_5[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[9].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_8 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[9].i2c_inst/I2C_Master_Temp/N_1 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[9].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_8 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[9].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_5 undriven
+     or does not drive anything - clipped.
+
+Signal i2c_gen[9].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_5 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[9].i2c_inst/I2C_Master_Temp/N_2 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[9].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_5 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[9].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_5 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[9].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_5 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[9].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_5
+     undriven or does not drive anything - clipped.
+Signal i2c_gen[13].i2c_inst/delay_cnt_cry_0_S0_6[0] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[13].i2c_inst/N_1 undriven or does not drive anything - clipped.
+Signal i2c_gen[13].i2c_inst/delay_cnt_s_0_S1_6[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[13].i2c_inst/delay_cnt_s_0_COUT_6[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[13].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_7 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[13].i2c_inst/I2C_Master_Temp/N_1 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[13].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_7 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[13].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_6 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[13].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_6 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[13].i2c_inst/I2C_Master_Temp/N_2 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[13].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_6 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[13].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_6 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[13].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_6 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[13].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_6
+     undriven or does not drive anything - clipped.
+Signal i2c_gen[11].i2c_inst/delay_cnt_cry_0_S0_7[0] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[11].i2c_inst/N_1 undriven or does not drive anything - clipped.
+Signal i2c_gen[11].i2c_inst/delay_cnt_s_0_S1_7[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[11].i2c_inst/delay_cnt_s_0_COUT_7[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[11].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_6 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[11].i2c_inst/I2C_Master_Temp/N_1 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[11].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_6 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[11].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_7 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[11].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_7 undriven
+     or does not drive anything - clipped.
+
+Signal i2c_gen[11].i2c_inst/I2C_Master_Temp/N_2 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[11].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_7 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[11].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_7 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[11].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_7 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[11].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_7
+     undriven or does not drive anything - clipped.
+Signal i2c_gen[2].i2c_inst/delay_cnt_cry_0_S0_8[0] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[2].i2c_inst/N_1 undriven or does not drive anything - clipped.
+Signal i2c_gen[2].i2c_inst/delay_cnt_s_0_S1_8[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[2].i2c_inst/delay_cnt_s_0_COUT_8[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[2].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_5 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[2].i2c_inst/I2C_Master_Temp/N_1 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[2].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_5 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[2].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_8 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[2].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_8 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[2].i2c_inst/I2C_Master_Temp/N_2 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[2].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_8 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[2].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_8 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[2].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_8 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[2].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_8
+     undriven or does not drive anything - clipped.
+Signal i2c_gen[3].i2c_inst/delay_cnt_cry_0_S0_9[0] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[3].i2c_inst/N_1 undriven or does not drive anything - clipped.
+Signal i2c_gen[3].i2c_inst/delay_cnt_s_0_S1_9[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[3].i2c_inst/delay_cnt_s_0_COUT_9[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[3].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_4 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[3].i2c_inst/I2C_Master_Temp/N_1 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[3].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_4 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[3].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_9 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[3].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_9 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[3].i2c_inst/I2C_Master_Temp/N_2 undriven or does not drive
+     anything - clipped.
+
+Signal i2c_gen[3].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_9 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[3].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_9 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[3].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_9 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[3].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_9
+     undriven or does not drive anything - clipped.
+Signal i2c_gen[7].i2c_inst/delay_cnt_cry_0_S0_10[0] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[7].i2c_inst/N_1 undriven or does not drive anything - clipped.
+Signal i2c_gen[7].i2c_inst/delay_cnt_s_0_S1_10[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[7].i2c_inst/delay_cnt_s_0_COUT_10[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[7].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_3 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[7].i2c_inst/I2C_Master_Temp/N_1 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[7].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_3 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[7].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_10 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[7].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_10 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[7].i2c_inst/I2C_Master_Temp/N_2 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[7].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_10 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[7].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_10 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[7].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_10 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[7].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_10
+     undriven or does not drive anything - clipped.
+Signal i2c_gen[14].i2c_inst/delay_cnt_cry_0_S0_11[0] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[14].i2c_inst/N_1 undriven or does not drive anything - clipped.
+Signal i2c_gen[14].i2c_inst/delay_cnt_s_0_S1_11[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[14].i2c_inst/delay_cnt_s_0_COUT_11[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[14].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_2 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[14].i2c_inst/I2C_Master_Temp/N_1 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[14].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_2 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[14].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_11 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[14].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_11 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[14].i2c_inst/I2C_Master_Temp/N_2 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[14].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_11 undriven
+     or does not drive anything - clipped.
+
+Signal i2c_gen[14].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_11 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[14].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_11
+     undriven or does not drive anything - clipped.
+Signal i2c_gen[14].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_11
+     undriven or does not drive anything - clipped.
+Signal i2c_gen[6].i2c_inst/delay_cnt_cry_0_S0_12[0] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[6].i2c_inst/N_1 undriven or does not drive anything - clipped.
+Signal i2c_gen[6].i2c_inst/delay_cnt_s_0_S1_12[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[6].i2c_inst/delay_cnt_s_0_COUT_12[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[6].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_1 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[6].i2c_inst/I2C_Master_Temp/N_1 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[6].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_1 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[6].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_12 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[6].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_12 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[6].i2c_inst/I2C_Master_Temp/N_2 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[6].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_12 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[6].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_12 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[6].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_12 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[6].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_12
+     undriven or does not drive anything - clipped.
+Signal i2c_gen[10].i2c_inst/delay_cnt_cry_0_S0_13[0] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[10].i2c_inst/N_1 undriven or does not drive anything - clipped.
+Signal i2c_gen[10].i2c_inst/delay_cnt_s_0_S1_13[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[10].i2c_inst/delay_cnt_s_0_COUT_13[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[10].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0_0 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[10].i2c_inst/I2C_Master_Temp/N_1 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[10].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT_0 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[10].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_13 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[10].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_13 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[10].i2c_inst/I2C_Master_Temp/N_2 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[10].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_13 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[10].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_13 undriven
+     or does not drive anything - clipped.
+
+Signal i2c_gen[10].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_13
+     undriven or does not drive anything - clipped.
+Signal i2c_gen[10].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_13
+     undriven or does not drive anything - clipped.
+Signal i2c_gen[15].i2c_inst/delay_cnt_cry_0_S0_14[0] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[15].i2c_inst/N_1 undriven or does not drive anything - clipped.
+Signal i2c_gen[15].i2c_inst/delay_cnt_s_0_S1_14[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[15].i2c_inst/delay_cnt_s_0_COUT_14[9] undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[15].i2c_inst/I2C_Master_Temp/un1_count_cry_0_0_S0 undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[15].i2c_inst/I2C_Master_Temp/N_1 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[15].i2c_inst/I2C_Master_Temp/un1_count_cry_5_0_COUT undriven or
+     does not drive anything - clipped.
+Signal i2c_gen[15].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S1_14 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[15].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_1_0_S0_14 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[15].i2c_inst/I2C_Master_Temp/N_2 undriven or does not drive
+     anything - clipped.
+Signal i2c_gen[15].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S1_14 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[15].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_9_0_S0_14 undriven
+     or does not drive anything - clipped.
+Signal i2c_gen[15].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_S0_14
+     undriven or does not drive anything - clipped.
+Signal i2c_gen[15].i2c_inst/I2C_Master_Temp/un28_data_clk_0_I_21_0_COUT_14
+     undriven or does not drive anything - clipped.
+Signal OSCH_INT_SEDSTDBY undriven or does not drive anything - clipped.
+Block rst_pad_RNIDGQ2 was optimized away.
+Block i2c_gen[12].i2c_inst/GND was optimized away.
+Block i2c_gen[12].i2c_inst/I2C_Master_Temp/GND was optimized away.
+Block i2c_gen[0].i2c_inst/GND was optimized away.
+Block i2c_gen[0].i2c_inst/I2C_Master_Temp/GND was optimized away.
+Block i2c_gen[4].i2c_inst/GND was optimized away.
+Block i2c_gen[4].i2c_inst/I2C_Master_Temp/GND was optimized away.
+Block i2c_gen[8].i2c_inst/GND was optimized away.
+Block i2c_gen[8].i2c_inst/I2C_Master_Temp/GND was optimized away.
+Block i2c_gen[1].i2c_inst/GND was optimized away.
+Block i2c_gen[1].i2c_inst/I2C_Master_Temp/GND was optimized away.
+Block i2c_gen[5].i2c_inst/GND was optimized away.
+Block i2c_gen[5].i2c_inst/I2C_Master_Temp/GND was optimized away.
+Block i2c_gen[9].i2c_inst/GND was optimized away.
+Block i2c_gen[9].i2c_inst/I2C_Master_Temp/GND was optimized away.
+Block i2c_gen[13].i2c_inst/GND was optimized away.
+Block i2c_gen[13].i2c_inst/I2C_Master_Temp/GND was optimized away.
+Block i2c_gen[11].i2c_inst/GND was optimized away.
+Block i2c_gen[11].i2c_inst/I2C_Master_Temp/GND was optimized away.
+Block i2c_gen[2].i2c_inst/GND was optimized away.
+Block i2c_gen[2].i2c_inst/I2C_Master_Temp/GND was optimized away.
+Block i2c_gen[3].i2c_inst/GND was optimized away.
+Block i2c_gen[3].i2c_inst/I2C_Master_Temp/GND was optimized away.
+Block i2c_gen[7].i2c_inst/GND was optimized away.
+
+Block i2c_gen[7].i2c_inst/I2C_Master_Temp/GND was optimized away.
+Block i2c_gen[14].i2c_inst/GND was optimized away.
+Block i2c_gen[14].i2c_inst/I2C_Master_Temp/GND was optimized away.
+Block i2c_gen[6].i2c_inst/GND was optimized away.
+Block i2c_gen[6].i2c_inst/I2C_Master_Temp/GND was optimized away.
+Block i2c_gen[10].i2c_inst/GND was optimized away.
+Block i2c_gen[10].i2c_inst/I2C_Master_Temp/GND was optimized away.
+Block i2c_gen[15].i2c_inst/GND was optimized away.
+Block i2c_gen[15].i2c_inst/I2C_Master_Temp/GND was optimized away.
+
+     
+
+OSC Summary
+-----------
+
+OSC 1:                                     Pin/Node Value
+  OSC Instance Name:                                OSCH_INT
+  OSC Type:                                         OSCH
+  STDBY Input:                                      NONE
+  OSC Output:                              NODE     osc_int
+  OSC Nominal Frequency (MHz):                      2.08
+
+
+
+<A name="mrp_asic"></A><B><U><big>ASIC Components</big></U></B>
+---------------
+
+Instance Name: OSCH_INT
+         Type: OSCH
+
+
+
+<A name="mrp_gsr"></A><B><U><big>GSR Usage</big></U></B>
+---------
+
+GSR Component:
+   The local reset signal 'rst_c' of the design has been inferred as Global Set
+        Reset (GSR). The reset signal used for GSR control is 'rst_c'.
+        
+
+     GSR Property:
+   The design components with GSR property set to ENABLED will respond to global
+        set reset while the components with GSR property set to DISABLED will
+        not.
+        
+
+     Components on inferred reset domain with GSR Property disabled
+--------------------------------------------------------------
+
+     These components have the GSR property set to DISABLED and are on the
+     inferred reset domain. The components will respond to the reset signal
+     'rst_c' via the local reset on the component and not the GSR component.
+
+     Type and number of components of the type: 
+   Register = 124 
+
+     Type and instance name of component: 
+   Register : SPI1_CSrio[0]
+   Register : SPI1/CSr[2]
+   Register : SPI1/data_in[31]
+
+   Register : SPI1/temp_data_mode
+   Register : SPI1/temp_data_index[0]
+   Register : SPI1/temp_data_index[1]
+   Register : SPI1/temp_data_index[2]
+   Register : SPI1/data_out[0]
+   Register : SPI1/data_out[1]
+   Register : SPI1/data_out[2]
+   Register : SPI1/data_out[3]
+   Register : SPI1/data_out[4]
+   Register : SPI1/data_out[5]
+   Register : SPI1/data_out[6]
+   Register : SPI1/data_out[7]
+   Register : SPI1/data_out[8]
+   Register : SPI1/data_out[9]
+   Register : SPI1/data_out[10]
+   Register : SPI1/data_out[11]
+   Register : SPI1/data_out[12]
+   Register : SPI1/data_out[13]
+   Register : SPI1/data_out[14]
+   Register : SPI1/data_out[15]
+   Register : SPI1/data_out[16]
+   Register : SPI1/data_out[17]
+   Register : SPI1/data_out[18]
+   Register : SPI1/data_out[19]
+   Register : SPI1/data_out[20]
+   Register : SPI1/data_out[21]
+   Register : SPI1/data_out[22]
+   Register : SPI1/data_out[23]
+   Register : SPI1/data_out[24]
+   Register : SPI1/data_out[25]
+   Register : SPI1/data_out[26]
+   Register : SPI1/data_out[27]
+   Register : SPI1/data_out[28]
+   Register : SPI1/data_out[29]
+   Register : SPI1/data_out[30]
+   Register : SPI1/data_out[31]
+   Register : SPI1/data_in[0]
+   Register : SPI1/data_in[1]
+   Register : SPI1/data_in[2]
+   Register : SPI1/data_in[3]
+   Register : SPI1/data_in[4]
+   Register : SPI1/data_in[5]
+   Register : SPI1/data_in[6]
+   Register : SPI1/data_in[7]
+   Register : SPI1/data_in[8]
+   Register : SPI1/data_in[9]
+   Register : SPI1/data_in[10]
+   Register : SPI1/data_in[11]
+   Register : SPI1/data_in[12]
+   Register : SPI1/data_in[13]
+   Register : SPI1/data_in[14]
+   Register : SPI1/data_in[15]
+   Register : SPI1/data_in[16]
+   Register : SPI1/data_in[17]
+   Register : SPI1/data_in[18]
+   Register : SPI1/data_in[19]
+
+   Register : SPI1/data_in[20]
+   Register : SPI1/data_in[21]
+   Register : SPI1/data_in[22]
+   Register : SPI1/data_in[23]
+   Register : SPI1/data_in[24]
+   Register : SPI1/data_in[25]
+   Register : SPI1/data_in[26]
+   Register : SPI1/data_in[27]
+   Register : SPI1/data_in[28]
+   Register : SPI1/data_in[29]
+   Register : SPI1/data_in[30]
+   Register : SPI1/SCLKr[1]
+   Register : SPI1/SCLKr[2]
+   Register : SPI1/MOSIr[1]
+   Register : SPI1/CSr[1]
+   Register : SPI1_SCLKrio[0]
+   Register : SPI1_MOSIrio[0]
+   Register : i2c_gen[12].i2c_inst/I2C_Master_Temp/data_clk
+   Register : i2c_gen[12].i2c_inst/I2C_Master_Temp/data_clk_prev
+   Register : i2c_gen[12].i2c_inst/I2C_Master_Temp/scl_clk
+   Register : i2c_gen[0].i2c_inst/I2C_Master_Temp/data_clk
+   Register : i2c_gen[0].i2c_inst/I2C_Master_Temp/data_clk_prev
+   Register : i2c_gen[0].i2c_inst/I2C_Master_Temp/scl_clk
+   Register : i2c_gen[4].i2c_inst/I2C_Master_Temp/data_clk
+   Register : i2c_gen[4].i2c_inst/I2C_Master_Temp/data_clk_prev
+   Register : i2c_gen[4].i2c_inst/I2C_Master_Temp/scl_clk
+   Register : i2c_gen[8].i2c_inst/I2C_Master_Temp/data_clk
+   Register : i2c_gen[8].i2c_inst/I2C_Master_Temp/data_clk_prev
+   Register : i2c_gen[8].i2c_inst/I2C_Master_Temp/scl_clk
+   Register : i2c_gen[1].i2c_inst/I2C_Master_Temp/data_clk
+   Register : i2c_gen[1].i2c_inst/I2C_Master_Temp/data_clk_prev
+   Register : i2c_gen[1].i2c_inst/I2C_Master_Temp/scl_clk
+   Register : i2c_gen[5].i2c_inst/I2C_Master_Temp/data_clk
+   Register : i2c_gen[5].i2c_inst/I2C_Master_Temp/data_clk_prev
+   Register : i2c_gen[5].i2c_inst/I2C_Master_Temp/scl_clk
+   Register : i2c_gen[9].i2c_inst/I2C_Master_Temp/data_clk
+   Register : i2c_gen[9].i2c_inst/I2C_Master_Temp/data_clk_prev
+   Register : i2c_gen[9].i2c_inst/I2C_Master_Temp/scl_clk
+   Register : i2c_gen[13].i2c_inst/I2C_Master_Temp/data_clk
+   Register : i2c_gen[13].i2c_inst/I2C_Master_Temp/data_clk_prev
+   Register : i2c_gen[13].i2c_inst/I2C_Master_Temp/scl_clk
+   Register : i2c_gen[11].i2c_inst/I2C_Master_Temp/data_clk
+   Register : i2c_gen[11].i2c_inst/I2C_Master_Temp/data_clk_prev
+   Register : i2c_gen[11].i2c_inst/I2C_Master_Temp/scl_clk
+   Register : i2c_gen[2].i2c_inst/I2C_Master_Temp/data_clk
+   Register : i2c_gen[2].i2c_inst/I2C_Master_Temp/data_clk_prev
+   Register : i2c_gen[2].i2c_inst/I2C_Master_Temp/scl_clk
+   Register : i2c_gen[3].i2c_inst/I2C_Master_Temp/data_clk
+   Register : i2c_gen[3].i2c_inst/I2C_Master_Temp/data_clk_prev
+   Register : i2c_gen[3].i2c_inst/I2C_Master_Temp/scl_clk
+   Register : i2c_gen[7].i2c_inst/I2C_Master_Temp/data_clk
+   Register : i2c_gen[7].i2c_inst/I2C_Master_Temp/data_clk_prev
+   Register : i2c_gen[7].i2c_inst/I2C_Master_Temp/scl_clk
+   Register : i2c_gen[14].i2c_inst/I2C_Master_Temp/data_clk
+   Register : i2c_gen[14].i2c_inst/I2C_Master_Temp/data_clk_prev
+   Register : i2c_gen[14].i2c_inst/I2C_Master_Temp/scl_clk
+
+   Register : i2c_gen[6].i2c_inst/I2C_Master_Temp/data_clk
+   Register : i2c_gen[6].i2c_inst/I2C_Master_Temp/data_clk_prev
+   Register : i2c_gen[6].i2c_inst/I2C_Master_Temp/scl_clk
+   Register : i2c_gen[10].i2c_inst/I2C_Master_Temp/data_clk
+   Register : i2c_gen[10].i2c_inst/I2C_Master_Temp/data_clk_prev
+   Register : i2c_gen[10].i2c_inst/I2C_Master_Temp/scl_clk
+   Register : i2c_gen[15].i2c_inst/I2C_Master_Temp/data_clk
+   Register : i2c_gen[15].i2c_inst/I2C_Master_Temp/data_clk_prev
+   Register : i2c_gen[15].i2c_inst/I2C_Master_Temp/scl_clk
+
+
+
+<A name="mrp_runtime"></A><B><U><big>Run Time and Memory Usage</big></U></B>
+-------------------------
+
+   Total CPU Time: 0 secs  
+   Total REAL Time: 2 secs  
+   Peak Memory Usage: 79 MB
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Copyright (c) 1991-1994 by NeoCAD Inc. All rights reserved.
+     Copyright (c) 1995 AT&T Corp.   All rights reserved.
+     Copyright (c) 1995-2001 Lucent Technologies Inc.  All rights reserved.
+     Copyright (c) 2001 Agere Systems   All rights reserved.
+     Copyright (c) 2002-2020 Lattice Semiconductor Corporation,  All rights
+     reserved.
+
+
+
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+<BR>
+</PRE></FONT>
+</BODY>
+</HTML>

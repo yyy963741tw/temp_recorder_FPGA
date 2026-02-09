@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BaliProject version="3.2" title="IICxN" device="LCMXO2-4000HC-4TG144C" default_implementation="impl1">
+    <Options/>
+    <Implementation title="impl1" dir="impl1" description="impl1" synthesis="synplify" default_strategy="Strategy1">
+        <Options def_top="Top_V"/>
+        <Source name="CY22150/clk_src.vhd" type="VHDL" type_short="VHDL" excluded="TRUE">
+            <Options/>
+        </Source>
+        <Source name="CY22150/i2c_master.vhd" type="VHDL" type_short="VHDL">
+            <Options/>
+        </Source>
+        <Source name="CY22150/i2c_top.vhd" type="VHDL" type_short="VHDL" excluded="TRUE">
+            <Options/>
+        </Source>
+        <Source name="Top.v" type="Verilog" type_short="Verilog">
+            <Options top_module="Top_V"/>
+        </Source>
+        <Source name="impl1/source/One_Shot_Rst.v" type="Verilog" type_short="Verilog" excluded="TRUE">
+            <Options/>
+        </Source>
+        <Source name="impl1/source/spi.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="impl1/source/SPI_Data_Get.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="i2c_top.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="One_Shot_Rst_V2.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="IICxN.lpf" type="Logic Preference" type_short="LPF" excluded="TRUE">
+            <Options/>
+        </Source>
+        <Source name="impl1/impl1.xcf" type="Programming Project File" type_short="Programming">
+            <Options/>
+        </Source>
+        <Source name="Ver250728.lpf" type="Logic Preference" type_short="LPF">
+            <Options/>
+        </Source>
+    </Implementation>
+    <Strategy name="Strategy1" file="IICxN1.sty"/>
+</BaliProject>

@@ -1,0 +1,61 @@
+
+Copyright (C) 1994-2021 Synopsys, Inc.
+This Synopsys software and all associated documentation are proprietary to Synopsys, Inc.
+and may only be used pursuant to the terms and conditions of a written license agreement
+with Synopsys, Inc. All other use, reproduction, modification, or distribution of the
+Synopsys software or the associated documentation is strictly prohibited.
+Tool: Synplify Pro (R)
+Build: R-2021.03L-SP1
+Install: C:\lscc\diamond\3.12\synpbase
+OS: Windows 6.2
+
+Hostname: WOONDER-PC
+
+Implementation : impl1
+Synopsys HDL compiler and linker, Version comp202103synp2, Build 093R, Built Aug 10 2021 09:15:36, @
+
+Modified Files: 1
+FID:  path (prevtimestamp, timestamp)
+19       F:\wu\LATTICE\IICxN\impl1\source\spi.v (2025-09-30 17:20:39, 2025-09-30 17:45:53)
+
+*******************************************************************
+Modules that may have changed as a result of file changes: 3
+MID:  lib.cell.view
+12       work.One_Shot_Rst_V2.verilog may have changed because the following files changed:
+                        F:\wu\LATTICE\IICxN\impl1\source\spi.v (2025-09-30 17:20:39, 2025-09-30 17:45:53) <-- (may instantiate this module)
+6        work.SPI.verilog may have changed because the following files changed:
+                        F:\wu\LATTICE\IICxN\impl1\source\spi.v (2025-09-30 17:20:39, 2025-09-30 17:45:53) <-- (module definition)
+9        work.SPI_Data_Get.verilog may have changed because the following files changed:
+                        F:\wu\LATTICE\IICxN\impl1\source\spi.v (2025-09-30 17:20:39, 2025-09-30 17:45:53) <-- (may instantiate this module)
+
+*******************************************************************
+Unmodified files: 20
+FID:  path (timestamp)
+12       C:\lscc\diamond\3.12\synpbase\lib\lucent\machxo2.v (2021-08-10 09:11:08)
+13       C:\lscc\diamond\3.12\synpbase\lib\lucent\pmi_def.v (2021-08-10 09:11:08)
+0        C:\lscc\diamond\3.12\synpbase\lib\vhd\arith.vhd (2021-08-10 09:07:02)
+1        C:\lscc\diamond\3.12\synpbase\lib\vhd\hyperents.vhd (2021-08-10 09:07:02)
+2        C:\lscc\diamond\3.12\synpbase\lib\vhd\location.map (2021-08-10 09:07:02)
+3        C:\lscc\diamond\3.12\synpbase\lib\vhd\numeric.vhd (2021-08-10 09:07:02)
+4        C:\lscc\diamond\3.12\synpbase\lib\vhd\snps_haps_pkg.vhd (2021-08-10 09:07:02)
+5        C:\lscc\diamond\3.12\synpbase\lib\vhd\std.vhd (2021-08-10 09:07:02)
+6        C:\lscc\diamond\3.12\synpbase\lib\vhd\std1164.vhd (2021-08-10 09:07:02)
+7        C:\lscc\diamond\3.12\synpbase\lib\vhd\umr_capim.vhd (2021-08-10 09:07:02)
+8        C:\lscc\diamond\3.12\synpbase\lib\vhd\unsigned.vhd (2021-08-10 09:07:02)
+14       C:\lscc\diamond\3.12\synpbase\lib\vlog\hypermods.v (2021-08-10 09:07:02)
+15       C:\lscc\diamond\3.12\synpbase\lib\vlog\scemi_objects.v (2021-08-10 09:07:02)
+16       C:\lscc\diamond\3.12\synpbase\lib\vlog\scemi_pipes.svh (2021-08-10 09:07:02)
+17       C:\lscc\diamond\3.12\synpbase\lib\vlog\umr_capim.v (2021-08-10 09:07:02)
+10       F:\wu\LATTICE\IICxN\CY22150\i2c_master.vhd (2018-05-11 17:53:07)
+23       F:\wu\LATTICE\IICxN\One_Shot_Rst_V2.v (2025-08-22 10:16:51)
+18       F:\wu\LATTICE\IICxN\Top.v (2025-09-08 09:59:44)
+22       F:\wu\LATTICE\IICxN\i2c_top.v (2025-09-26 17:07:22)
+21       F:\wu\LATTICE\IICxN\impl1\source\SPI_Data_Get.v (2021-12-22 17:43:50)
+
+*******************************************************************
+Unchanged modules: 4
+MID:  lib.cell.view
+7        work.Top_V.verilog
+2        work.i2c_master.logic
+3        work.i2c_master.vhdl
+11       work.i2c_temp_sensor.verilog
